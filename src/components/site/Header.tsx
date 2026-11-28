@@ -39,7 +39,8 @@ export function Header() {
     <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled ? "bg-[#fdf6e6]/95 shadow-sm backdrop-blur-md" : "bg-[#fdf6e6]"}`}>
       <div className="container-luxe flex h-[76px] items-center justify-between">
         <Link to="/" onClick={() => setOpen(false)} className="flex items-center gap-3">
-          <img src="/draft-zenith-logo.jpg" alt="Draft Zenith" width="58" height="58" className="h-14 w-14 shrink-0 object-contain" />
+          <span aria-hidden="true" className="grid size-11 shrink-0 place-items-center border border-[#c08848] bg-[#001220] font-serif text-xl text-[#fdf6e6]">DZ</span>
+          <span className="flex flex-col leading-none"><span className="font-serif text-lg font-semibold tracking-[0.12em] text-[#001220]">DRAFT ZENITH</span><span className="mt-1 text-[9px] uppercase tracking-[0.22em] text-[#806b4d]">Author & creative services</span></span>
         </Link>
         <nav aria-label="Main navigation" className="hidden xl:flex items-center gap-4 text-sm 2xl:gap-6">
           {NAV.map((n) => <Link key={n.to} to={n.to} activeOptions={{ exact: n.to === "/" }} activeProps={{ className: "text-[#c08848]" }} className="text-[#001220] transition-colors hover:text-[#c08848]">{n.label}</Link>)}
