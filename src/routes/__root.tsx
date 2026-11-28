@@ -99,6 +99,8 @@ function RootShell({ children }: { children: React.ReactNode }) {
     <html lang="en">
       <head>
         <HeadContent />
+        {/* Keep the production stylesheet explicitly linked in the document shell. */}
+        <link rel="stylesheet" href={appCss} />
       </head>
       <body>
         {children}
