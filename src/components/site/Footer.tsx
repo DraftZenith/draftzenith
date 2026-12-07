@@ -17,7 +17,7 @@ export function Footer() {
     <div className="container-luxe grid gap-12 py-14 md:grid-cols-12 md:py-20">
       <div className="space-y-5 md:col-span-4">
         <Link to="/" className="inline-flex items-center gap-3">
-          <img src="/draft-zenith-logo.jpg" alt="Draft Zenith" width="54" height="54" className="h-12 w-12 object-contain" />
+          <img src="/draft-zenith-logo.jpg" alt="Draft Zenith official logo" width="64" height="64" className="h-14 w-14 rounded-full object-contain" />
           <span className="font-serif text-2xl tracking-tight">Draft Zenith</span>
         </Link>
         <p className="max-w-sm text-sm leading-[1.85] text-[#c7c5bc]">Author services and creative visibility support for authors and artists. We bring branding, digital presentation, audience discovery and professional outreach together around your goals.</p>
