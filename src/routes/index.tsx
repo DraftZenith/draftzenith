@@ -11,7 +11,7 @@ const photos=[
 ["/dz-home/service-book-trailer.jpg","Camera and editing equipment for book trailer production"],
 ["/dz-home/service-book-discovery.jpg","Books arranged on library shelves for reader discovery"],
 ["/dz-home/service-media-recognition.jpg","Newspaper and editorial media coverage"],
-["/dz-home/hero-editorial.jpg","Book and laptop workspace for ongoing author visibility"]
+["/dz-home/service-ongoing-visibility.jpg","Laptop workspace for ongoing author visibility management"]
 ];
 const projectPhotos=[
 "/dz-home/portfolio-women-gone-wild.jpg",
