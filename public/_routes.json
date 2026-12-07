@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "include": ["/*"],
+  "exclude": [
+    "/assets/*",
+    "/dz-home/*",
+    "/draft-zenith-logo.jpg",
+    "/draft-zenith-mark.svg",
+    "/favicon.ico",
+    "/llms.txt",
+    "/robots.txt"
+  ]
+}
