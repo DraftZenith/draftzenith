@@ -1,6 +1,6 @@
-import portraitData1 from "@/assets/team-portrait-b64.txt?raw";
-import portraitData2 from "@/assets/team-portrait-b64-2.txt?raw";
-import portraitData3 from "@/assets/team-portrait-b64-3.txt?raw";
+import portraitData1 from "@/assets/team-portrait-b64-1";
+import portraitData2 from "@/assets/team-portrait-b64-2";
+import portraitData3 from "@/assets/team-portrait-b64-3";
 
 const teamPortraits = `data:image/webp;base64,${portraitData1}${portraitData2}${portraitData3}`;
 
