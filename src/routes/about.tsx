@@ -1,12 +1,13 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight } from "lucide-react";
+import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout, SectionEyebrow } from "@/components/site/Layout";
 import { AssessmentCta } from "@/components/site/AgencyPage";
+import { TEAM_MEMBERS } from "@/data/team";
+import { TeamPortrait } from "@/components/site/TeamPortrait";
 
 export const Route = createFileRoute("/about")({
   head: () => ({ meta: [
-    { title: "About Draft Zenith | Author Services Team" },
-    { name: "description", content: "Meet Draft Zenith, an author services team working across websites, branding, visual promotion and book discovery." },
+    { title: "About Draft Zenith | Meet Our Author Services Team" },
+    { name: "description", content: "Meet Draft Zenith and the distributed team of specialists supporting author branding, websites, reader engagement, book discovery and translation." },
     { property: "og:title", content: "About Draft Zenith" },
     { property: "og:description", content: "A team for the work that helps authors present their books and reach readers." },
     { property: "og:type", content: "website" },
@@ -50,10 +51,27 @@ function AboutPage() {
         </div>
       </div>
     </section>
-    <section className="bg-[#f1dfd5]">
-      <div className="container-luxe flex flex-col gap-5 py-14 md:flex-row md:items-center md:justify-between md:py-16">
-        <div><SectionEyebrow>Meet the people</SectionEyebrow><h2 className="mt-3 font-serif text-3xl">Get to know the team behind the work.</h2></div>
-        <Link to="/team" className="inline-flex items-center gap-3 border-b border-[#a45d47] pb-1 text-sm font-medium text-[#4a302b]">Meet our team <ArrowRight size={15}/></Link>
+    <section id="our-team" className="scroll-mt-24 bg-[#FBF4E5] text-[#03111E]">
+      <div className="container-luxe py-16 md:py-24">
+        <div className="mx-auto mb-12 max-w-3xl text-center">
+          <SectionEyebrow>Meet the people behind Draft Zenith</SectionEyebrow>
+          <h2 className="mt-5 font-serif text-4xl leading-tight md:text-5xl">Specialist Minds. Coordinated Support. A Shared Commitment to Authors.</h2>
+          <p className="mt-5 text-base leading-relaxed text-[#344452] md:text-lg">Behind Draft Zenith is a coordinated team of creative, marketing, publishing and reader-engagement specialists working together to help authors and artists strengthen their professional presence and reach their goals.</p>
+        </div>
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {TEAM_MEMBERS.map((member) => (
+            <article key={member.name} className="overflow-hidden border border-[#B8895A]/60 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-md">
+              <TeamPortrait index={member.portraitIndex} alt={`Portrait of ${member.name}`} className="border-b border-[#B8895A]/40" />
+              <div className="p-6 md:p-7">
+                <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#B8895A]">Draft Zenith Specialist</span>
+                <h3 className="mt-3 font-serif text-2xl text-[#03111E]">{member.name}</h3>
+                <p className="mt-2 text-sm font-semibold leading-relaxed text-[#725337]">{member.title}</p>
+                <p className="mt-4 text-sm leading-[1.8] text-[#455360]">{member.description}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+        <p className="mx-auto mt-8 max-w-3xl text-center text-xs leading-relaxed text-[#596572]">Draft Zenith works with a distributed team of specialists. The people involved in each project depend on the services and scope agreed with the author.</p>
       </div>
     </section>
     <AssessmentCta title="Tell us about the book you are working on."/>
