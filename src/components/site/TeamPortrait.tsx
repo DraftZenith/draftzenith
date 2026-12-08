@@ -1,3 +1,5 @@
+import teamPortraits from "@/assets/draft-zenith-team-portraits.webp";
+
 type TeamPortraitProps = {
   index: number;
   alt: string;
@@ -13,11 +15,11 @@ export function TeamPortrait({ index, alt, className = "" }: TeamPortraitProps) 
       className={`relative aspect-square w-full overflow-hidden bg-[#E9E0D2] ${className}`}
     >
       <img
-        src="/team-portraits.webp"
+        src={teamPortraits}
         alt={alt}
-        width={840}
-        height={120}
-        loading="eager"
+        width={2240}
+        height={320}
+        loading="lazy"
         decoding="async"
         draggable={false}
         className="absolute left-0 top-0 block h-full max-w-none"
