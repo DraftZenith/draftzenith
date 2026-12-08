@@ -34,13 +34,13 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
     name: "Funmi K.",
     title: "Author Relations & Publishing Specialist",
     description: "Supports author enquiries and coordinates publishing-related information and assistance.",
-    portraitIndex: 5,
+    portraitIndex: 4,
   },
   {
     name: "Serah Brian A.",
     title: "Book Discovery & Recommendations Coordinator",
     description: "Coordinates book recommendations and researches relevant reading categories and discovery channels.",
-    portraitIndex: 4,
+    portraitIndex: 5,
   },
   {
     name: "Brandon Lee",
