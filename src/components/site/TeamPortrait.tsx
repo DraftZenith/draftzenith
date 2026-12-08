@@ -1,4 +1,8 @@
-import teamPortraits from "@/assets/draft-zenith-team-portraits.webp";
+import portraitData1 from "@/assets/team-portrait-b64-1";
+import portraitData2 from "@/assets/team-portrait-b64-2";
+import portraitData3 from "@/assets/team-portrait-b64-3";
+
+const teamPortraits = `data:image/webp;base64,${portraitData1}${portraitData2}${portraitData3}`;
 
 type TeamPortraitProps = {
   index: number;
@@ -17,8 +21,8 @@ export function TeamPortrait({ index, alt, className = "" }: TeamPortraitProps) 
       <img
         src={teamPortraits}
         alt={alt}
-        width={2240}
-        height={320}
+        width={1120}
+        height={160}
         loading="lazy"
         decoding="async"
         draggable={false}
