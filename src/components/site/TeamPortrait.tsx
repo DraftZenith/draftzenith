@@ -1,8 +1,6 @@
-import portraitData1 from "@/assets/team-portrait-b64-1";
-import portraitData2 from "@/assets/team-portrait-b64-2";
-import portraitData3 from "@/assets/team-portrait-b64-3";
+import portraitData from "@/assets/team-portrait-hires";
 
-const teamPortraits = `data:image/webp;base64,${portraitData1}${portraitData2}${portraitData3}`;
+const teamPortraits = `data:image/webp;base64,${portraitData}`;
 
 type TeamPortraitProps = {
   index: number;
@@ -16,13 +14,13 @@ export function TeamPortrait({ index, alt, className = "" }: TeamPortraitProps) 
 
   return (
     <div
-      className={`relative aspect-square w-full overflow-hidden bg-[#E9E0D2] ${className}`}
+      className={`relative mx-auto aspect-square w-full max-w-[288px] overflow-hidden bg-[#EBE0D2] ${className}`}
     >
       <img
         src={teamPortraits}
         alt={alt}
-        width={1120}
-        height={160}
+        width={2016}
+        height={288}
         loading="lazy"
         decoding="async"
         draggable={false}
