@@ -17,8 +17,7 @@ export const Route = createFileRoute("/get-started")({
     { property: "og:title", content: "Request a Free Assessment | Draft Zenith" },
     { property: "og:description", content: "Share your project and goals to begin a free initial assessment." },
     { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" },
-  ], links: [{ rel: "canonical", href: "https://draftzenith.authorbloomcircle.workers.dev/get-started" }]
-  ] }),
+  ], links: [{ rel: "canonical", href: "https://draftzenith.authorbloomcircle.workers.dev/get-started" }] }),
   component: GetStartedPage,
 });
 
