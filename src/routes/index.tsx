@@ -5,7 +5,7 @@ import { SiteLayout, SectionEyebrow } from "@/components/site/Layout";
 import { SERVICES, PORTFOLIO_PROJECTS } from "@/data/services";
 import { TEAM_MEMBERS } from "@/data/team";
 import { TeamPortrait } from "@/components/site/TeamPortrait";
-export const Route=createFileRoute("/")({head:()=>({meta:[{title:"Draft Zenith | Author Branding, Book Visibility and Creative Services"},{name:"description",content:"Professional author branding, digital presentation, reader discovery and creative visibility support."}]}),component:HomePage});
+export const Route=createFileRoute("/")({head:()=>({meta:[{title:"Draft Zenith | Author Branding & Book Visibility"},{name:"description",content:"Professional author branding, digital presentation, reader discovery and creative visibility support."}]}),component:HomePage});
 const slug=(s:string)=>s.toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 const photos=[
 ["/dz-home/service-author-branding.jpg","Author planning a book and professional online presence"],

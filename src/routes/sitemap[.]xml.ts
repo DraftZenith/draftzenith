@@ -27,7 +27,6 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/services/ongoing-author-visibility-management", changefreq: "monthly", priority: "0.8" },
           { path: "/portfolio", changefreq: "monthly", priority: "0.8" },
           { path: "/how-it-works", changefreq: "monthly", priority: "0.8" },
-          { path: "/get-started", changefreq: "monthly", priority: "0.8" },
           { path: "/privacy", changefreq: "monthly", priority: "0.3" },
         ];
 
