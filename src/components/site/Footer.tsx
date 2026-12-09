@@ -7,6 +7,7 @@ const exploreLinks = [
   ["Home", "/"],
   ["About", "/about"],
   ["Services", "/services"],
+  ["Pricing", "/pricing"],
   ["Portfolio", "/portfolio"],
   ["How It Works", "/how-it-works"],
   ["Contact", "/get-started"],

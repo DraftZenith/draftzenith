@@ -9,10 +9,21 @@ const slugify = (value: string) => value.toLowerCase().replace(/&/g, "and").repl
 export const Route = createFileRoute("/services/$slug")({
   head: ({ params }) => {
     const service = SERVICES.find((item) => slugify(item.category) === params.slug);
-    return { meta: [
-      { title: service ? `${service.category} | Draft Zenith` : "Author Services | Draft Zenith" },
-      { name: "description", content: service ? service.intro : "Explore author and book visibility services from Draft Zenith." },
-    ] };
+    const descriptions: Record<string, string> = {
+      "Author Branding & Digital Presence": "Build a clear author identity and professional website that bring your books, biography and contact details together.",
+      "Pinterest Marketing & Book Visibility": "Build book visibility on Pinterest with keyword research, organised boards, custom pins and managed campaigns.",
+      "Book Trailers & Visual Promotion": "Introduce your book with a professionally produced trailer shaped around its genre, themes and tone.",
+      "Book Discovery & Audience Development": "Research relevant readers, communities and discovery channels to guide a focused book visibility plan.",
+      "Media & Professional Recognition": "Prepare press materials and research relevant publications for transparent, professionally managed editorial outreach.",
+      "Ongoing Author Visibility Management": "Maintain your author presence with planned Pinterest content, publishing, monitoring and regular performance reviews.",
+    };
+    return {
+      meta: [
+        { title: service ? `${service.category} | Draft Zenith` : "Author Services | Draft Zenith" },
+        { name: "description", content: service ? descriptions[service.category] ?? service.intro.slice(0, 155) : "Explore author and book visibility services from Draft Zenith." },
+      ],
+      links: [{ rel: "canonical", href: `https://draftzenith.authorbloomcircle.workers.dev/services/${params.slug}` }],
+    };
   },
   component: ServiceDetailPage,
 });
