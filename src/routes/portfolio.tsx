@@ -7,7 +7,7 @@ import { PORTFOLIO_PROJECTS } from "@/data/services";
 export const Route = createFileRoute("/portfolio")({
   head: () => ({ meta: [
     { title: "Selected Work | Draft Zenith" },
-    { name: "description", content: "Explore Draft Zenith author websites, Pinterest campaign work and Goodreads reader discussions." },
+    { name: "description", content: "Explore Draft Zenith author websites, Pinterest campaigns, Goodreads book discovery case studies and reader engagement examples." },
     { property: "og:title", content: "Selected Work | Draft Zenith" },
     { property: "og:description", content: "Examples of author presentation, book visibility and reader engagement work." },
     { property: "og:type", content: "website" },
