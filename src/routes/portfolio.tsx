@@ -64,13 +64,11 @@ function PortfolioPage() {
               <a href="/dz-home/goodreads-photography-design-before.png" target="_blank" rel="noopener noreferrer" aria-label="Open original Goodreads shelf before screenshot">
                 <img src="/dz-home/goodreads-photography-design-before.png" width="853" height="266" alt="Original Goodreads Photography and Design Books shelf screenshot before" loading="lazy" decoding="async" className="block h-auto w-full object-contain"/>
               </a>
-              
             </figure>
             <figure className="min-w-0 border border-[#d7cbb7] bg-white p-3">
               <a href="/dz-home/goodreads-photography-design-after.png" target="_blank" rel="noopener noreferrer" aria-label="Open original Goodreads shelf after screenshot">
                 <img src="/dz-home/goodreads-photography-design-after.png" width="1234" height="652" alt="Original Goodreads Photography and Design Books shelf screenshot after" loading="lazy" decoding="async" className="block h-auto w-full object-contain"/>
               </a>
-              
             </figure>
           </div>
         </div>
@@ -92,13 +90,11 @@ function PortfolioPage() {
               <a href="/dz-home/goodreads-photobook-before.png" target="_blank" rel="noopener noreferrer" aria-label="Open original photo-book list before screenshot">
                 <img src="/dz-home/goodreads-photobook-before.png" width="1160" height="146" alt="Original Goodreads list screenshot for Through the Lens before" loading="lazy" decoding="async" className="block h-auto w-full object-contain"/>
               </a>
-              
             </figure>
             <figure className="min-w-0 border border-[#c7d0c4] bg-white p-3">
               <a href="/dz-home/goodreads-photobook-after.png" target="_blank" rel="noopener noreferrer" aria-label="Open original photo-book list after screenshot">
                 <img src="/dz-home/goodreads-photobook-after.png" width="1156" height="159" alt="Original Goodreads list screenshot for Through the Lens after" loading="lazy" decoding="async" className="block h-auto w-full object-contain"/>
               </a>
-              
             </figure>
           </div>
         </div>
