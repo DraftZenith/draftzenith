@@ -23,7 +23,7 @@ export const Route = createFileRoute("/services/$slug")({
         { title: service ? `${service.category} | Draft Zenith` : "Author Services | Draft Zenith" },
         { name: "description", content: service ? descriptions[service.category] ?? service.intro.slice(0, 155) : "Explore author and book visibility services from Draft Zenith." },
       ],
-      links: [{ rel: "canonical", href: `https://draftzenith.authorbloomcircle.workers.dev/services/${params.slug}` }],
+      links: [{ rel: "canonical", href: service?.category === "Book Translation" ? "https://draftzenith.authorbloomcircle.workers.dev/book-translation" : `https://draftzenith.authorbloomcircle.workers.dev/services/${params.slug}` }],
     };
   },
   component: ServiceDetailPage,
@@ -188,7 +188,7 @@ function ServiceDetailPage() {
 }
 
 
-function BookTranslationPage() {
+export function BookTranslationPage() {
   const faqs: [string, string][] = [
     ["Do you use AI or machine translation?", "No. We do not use AI-generated or machine translation to produce your book, and we do not create a machine-translated draft and simply polish it afterward. The translation itself is carried out by human language specialists who understand the source and target languages."],
     ["Can you translate from any language into any language?", "We welcome requests for every source and target language combination. Tell us the exact pair in your enquiry so we can confirm the appropriate specialist, project scope and availability before accepting the work."],
