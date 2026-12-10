@@ -23,6 +23,7 @@ import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as RobotsDottxtRouteImport } from './routes/robots[.]txt'
 import { Route as SubmitRouteImport } from './routes/submit'
 import { Route as TeamRouteImport } from './routes/team'
+import { Route as BookTranslationRouteImport } from './routes/book-translation'
 import { Route as ServicesSlugRouteImport } from './routes/services.$slug'
 import { Route as AuthorsSlugRouteImport } from './routes/authors.$slug'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
@@ -97,6 +98,11 @@ const TeamRoute = TeamRouteImport.update({
   path: '/team',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BookTranslationRoute = BookTranslationRouteImport.update({
+  id: '/book-translation',
+  path: '/book-translation',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ServicesSlugRoute = ServicesSlugRouteImport.update({
   id: '/$slug',
   path: '/$slug',
@@ -128,6 +134,7 @@ export interface FileRoutesByFullPath {
   '/robots.txt': typeof RobotsDottxtRoute
   '/submit': typeof SubmitRoute
   '/team': typeof TeamRoute
+  '/book-translation': typeof BookTranslationRoute
   '/services/$slug': typeof ServicesSlugRoute
   '/authors/$slug': typeof AuthorsSlugRoute
   '/blog/$slug': typeof BlogSlugRoute
@@ -188,6 +195,7 @@ export interface FileRouteTypes {
     | '/robots.txt'
     | '/submit'
     | '/team'
+    | '/book-translation'
     | '/services/$slug'
     | '/authors/$slug'
     | '/blog/$slug'
@@ -246,6 +254,7 @@ export interface RootRouteChildren {
   RobotsDottxtRoute: typeof RobotsDottxtRoute
   SubmitRoute: typeof SubmitRoute
   TeamRoute: typeof TeamRoute
+  BookTranslationRoute: typeof BookTranslationRoute
   ServicesSlugRoute: typeof ServicesSlugRoute
 }
 
@@ -356,6 +365,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TeamRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/book-translation': {
+      id: '/book-translation'
+      path: '/book-translation'
+      fullPath: '/book-translation'
+      preLoaderRoute: typeof BookTranslationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/services/$slug': {
       id: '/services/$slug'
       path: '/$slug'
@@ -426,6 +442,7 @@ const rootRouteChildren: RootRouteChildren = {
   RobotsDottxtRoute: RobotsDottxtRoute,
   SubmitRoute: SubmitRoute,
   TeamRoute: TeamRoute,
+  BookTranslationRoute: BookTranslationRoute,
   ServicesSlugRoute: ServicesSlugRoute,
 }
 export const routeTree = rootRouteImport
