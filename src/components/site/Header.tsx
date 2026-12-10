@@ -53,7 +53,7 @@ export function Header() {
             </summary>
             <div className="absolute left-0 top-full z-50 mt-3 hidden min-w-52 border border-[#B8895A]/50 bg-[#FBF4E5] p-2 shadow-lg group-open:block">
               <Link to="/services" className="block px-3 py-2.5 text-sm text-[#03111E] hover:bg-[#f4e8d0]" activeProps={{ className: "font-semibold text-[#8a613a]" }}>All Services</Link>
-              <Link to="/services/book-translation" className="block px-3 py-2.5 text-sm text-[#03111E] hover:bg-[#f4e8d0]" activeProps={{ className: "font-semibold text-[#8a613a]" }}>Book Translation</Link>
+              <Link to="/services/$slug" params={{ slug: "book-translation" }} className="block px-3 py-2.5 text-sm text-[#03111E] hover:bg-[#f4e8d0]" activeProps={{ className: "font-semibold text-[#8a613a]" }}>Book Translation</Link>
             </div>
           </details>
           {AFTER_SERVICES.map((n) => <Link key={n.to} to={n.to} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E] transition-colors hover:text-[#B8895A]">{n.label}</Link>)}
@@ -74,7 +74,7 @@ export function Header() {
             </summary>
             <div className="mt-3 flex flex-col gap-4 border-l border-[#B8895A]/50 pl-4">
               <Link to="/services" onClick={() => setOpen(false)} className="text-[#03111E]">All Services</Link>
-              <Link to="/services/book-translation" onClick={() => setOpen(false)} className="text-[#03111E]">Book Translation</Link>
+              <Link to="/services/$slug" params={{ slug: "book-translation" }} onClick={() => setOpen(false)} className="text-[#03111E]">Book Translation</Link>
             </div>
           </details>
           {AFTER_SERVICES.map((n) => <Link key={n.to} to={n.to} onClick={() => setOpen(false)} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E]">{n.label}</Link>)}
