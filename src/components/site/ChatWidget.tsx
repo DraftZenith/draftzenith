@@ -31,9 +31,7 @@ const AMBIENT_NUDGES = [
   "Exploring ways to improve book discoverability?",
 ];
 
-const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL;
-const CHAT_URL = SUPABASE_URL ? `${SUPABASE_URL}/functions/v1/chat` : "";
-const ANON = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
+const CHAT_URL = "https://draftzenith-chat.authorbloomcircle.workers.dev";
 
 export function ChatWidget() {
   const [open, setOpen] = useState(false);
@@ -94,7 +92,7 @@ export function ChatWidget() {
     // Keep the most recent context within the Edge Function's message and
     // total-payload limits, while always retaining the visitor's latest turn.
     const recentMessages = next
-      .filter((m) => m !== GREETING && m.role === "user")
+      .filter((m) => m !== GREETING)
       .slice(-20);
     let remainingCharacters = 10000;
     const boundedMessages: Msg[] = [];
@@ -110,67 +108,19 @@ export function ChatWidget() {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          Authorization: `Bearer ${ANON}`,
-          apikey: ANON,
         },
         body: JSON.stringify({
           messages: boundedMessages.map((m) => ({ role: m.role, content: m.content })),
         }),
       });
 
-      if (!resp.ok || !resp.body) {
-        let msg = "Something went wrong. Please try again.";
-        try {
-          const j = await resp.json();
-          if (j?.error) msg = j.error;
-        } catch {
-          // Keep the generic fallback message when the response is not JSON.
-        }
-        setMessages((m) => [...m, { role: "assistant", content: msg }]);
+      const data = await resp.json().catch(() => ({}));
+      if (!resp.ok || typeof data.reply !== "string" || !data.reply.trim()) {
+        const message = typeof data.error === "string" ? data.error : "Something went wrong. Please try again.";
+        setMessages((m) => [...m, { role: "assistant", content: message }]);
         return;
       }
-
-      const reader = resp.body.getReader();
-      const decoder = new TextDecoder();
-      let buffer = "";
-      let assistantSoFar = "";
-      setMessages((m) => [...m, { role: "assistant", content: "" }]);
-      let done = false;
-
-      while (!done) {
-        const { done: d, value } = await reader.read();
-        if (d) break;
-        buffer += decoder.decode(value, { stream: true });
-
-        let idx: number;
-        while ((idx = buffer.indexOf("\n")) !== -1) {
-          let line = buffer.slice(0, idx);
-          buffer = buffer.slice(idx + 1);
-          if (line.endsWith("\r")) line = line.slice(0, -1);
-          if (!line || line.startsWith(":")) continue;
-          if (!line.startsWith("data: ")) continue;
-          const payload = line.slice(6).trim();
-          if (payload === "[DONE]") {
-            done = true;
-            break;
-          }
-          try {
-            const parsed = JSON.parse(payload);
-            const delta = parsed.choices?.[0]?.delta?.content as string | undefined;
-            if (delta) {
-              assistantSoFar += delta;
-              setMessages((m) => {
-                const copy = m.slice();
-                copy[copy.length - 1] = { role: "assistant", content: assistantSoFar };
-                return copy;
-              });
-            }
-          } catch {
-            buffer = line + "\n" + buffer;
-            break;
-          }
-        }
-      }
+      setMessages((m) => [...m, { role: "assistant", content: data.reply }]);
     } catch (err) {
       console.error(err);
       setMessages((m) => [...m, { role: "assistant", content: "Connection issue. Please try again." }]);
@@ -178,9 +128,6 @@ export function ChatWidget() {
       setLoading(false);
     }
   }
-
-  // Keep the launcher hidden until the public Supabase endpoint and key are configured.
-  if (!SUPABASE_URL || !ANON) return null;
 
   return (
     <>
