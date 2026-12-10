@@ -352,9 +352,33 @@ export const SERVICES: readonly Service[] = [
       "Additional books, content, platforms, video production and separate campaigns are quoted separately.",
     ],
   },
+  {
+    category: "Book Translation",
+    intro: "Bring your book to readers in other languages without losing the voice, meaning or personality that make it yours. Every translation is handled by human language specialists, never by AI or machine translation.",
+    benefit: "A thoughtful human translation helps readers experience the meaning, tone, character voices and emotional intent of your book in another language. The goal is not to rewrite your work, but to carry what you meant to say into a language readers can genuinely connect with.",
+    deliverables: [
+      "Review of the book, source language, requested target language and genre to confirm an appropriate human language specialist for the project.",
+      "Human-led translation by team members who understand the source and target languages and the context of the work. AI-generated and machine translation are not used to produce the manuscript.",
+      "A translation brief informed by the author's voice, tone, intended readership, narrative perspective and any preferred terminology.",
+      "Careful treatment of dialogue, character voice, idioms, humour, metaphors, cultural references, emotional nuance and literary style.",
+      "Consistent handling of character names, places, recurring phrases, specialist terms and story details throughout the manuscript.",
+      "Author queries where a phrase, reference or passage has more than one plausible meaning, rather than silently guessing or changing the message.",
+      "Human review for accuracy, completeness, consistency, grammar, spelling and natural readability in the target language.",
+      "Final translated files in the format agreed for the project, with layout or formatting requirements confirmed before work begins.",
+    ],
+    packages: [],
+    quote: "Book translation is quoted individually after reviewing the source and target language pair, manuscript word count, genre, complexity, file condition, formatting needs, review scope and requested schedule. We confirm suitable human specialist availability, deliverables, fees and timing before accepting the project. No fixed price or turnaround is implied before assessment.",
+    cta: "Request a book translation assessment",
+    notes: [
+      "Human translation only: Draft Zenith does not use AI-generated or machine translation to produce your book.",
+      "Manuscripts are treated as confidential and are not used in our portfolio or promotional materials without the author's written permission.",
+      "The agreed scope identifies review arrangements, delivery format, timeline and how corrections or author feedback will be handled.",
+    ],
+  },
 ];
 
 export const SERVICE_OPTIONS = [
+  "Book Translation",
   "Author Brand Elevation",
   "Author Branding & Digital Presence",
   "Pinterest Marketing & Book Visibility",
