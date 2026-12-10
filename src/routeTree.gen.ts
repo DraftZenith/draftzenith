@@ -154,6 +154,7 @@ export interface FileRoutesByTo {
   '/robots.txt': typeof RobotsDottxtRoute
   '/submit': typeof SubmitRoute
   '/team': typeof TeamRoute
+  '/book-translation': typeof BookTranslationRoute
   '/services/$slug': typeof ServicesSlugRoute
   '/authors/$slug': typeof AuthorsSlugRoute
   '/blog/$slug': typeof BlogSlugRoute
@@ -174,6 +175,7 @@ export interface FileRoutesById {
   '/robots.txt': typeof RobotsDottxtRoute
   '/submit': typeof SubmitRoute
   '/team': typeof TeamRoute
+  '/book-translation': typeof BookTranslationRoute
   '/services/$slug': typeof ServicesSlugRoute
   '/authors/$slug': typeof AuthorsSlugRoute
   '/blog/$slug': typeof BlogSlugRoute
@@ -215,6 +217,7 @@ export interface FileRouteTypes {
     | '/robots.txt'
     | '/submit'
     | '/team'
+    | '/book-translation'
     | '/services/$slug'
     | '/authors/$slug'
     | '/blog/$slug'
@@ -234,6 +237,7 @@ export interface FileRouteTypes {
     | '/robots.txt'
     | '/submit'
     | '/team'
+    | '/book-translation'
     | '/services/$slug'
     | '/authors/$slug'
     | '/blog/$slug'
