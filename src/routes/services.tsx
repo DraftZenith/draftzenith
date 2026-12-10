@@ -23,6 +23,7 @@ const tones = [
   { wrap: "bg-[#e0e8ed] text-[#263744]", muted: "text-[#5d6870]", line: "border-[#c4d0d7]", number: "text-[#344e62]", price: "bg-[#f3f7f9]" },
   { wrap: "bg-[#243c39] text-[#f7f1e7]", muted: "text-[#d3dfd6]", line: "border-[#59736a]", number: "text-[#e1bd83]", price: "bg-[#304b46]" },
   { wrap: "bg-[#001220] text-[#fdf6e6]", muted: "text-[#e8ddc7]", line: "border-[#c08848]", number: "text-[#c08848]", price: "bg-[#142c40]" },
+  { wrap: "bg-[#f1dfd5] text-[#4a302b]", muted: "text-[#715b53]", line: "border-[#dfbfb0]", number: "text-[#a45d47]", price: "bg-[#fbf2ec]" },
 ];
 
 function ServicesPage() {
@@ -33,7 +34,7 @@ function ServicesPage() {
           <SectionEyebrow tone="light">Our services</SectionEyebrow>
           <h1 className="max-w-4xl font-serif text-4xl leading-[1.04] text-balance sm:text-5xl md:text-7xl">Services to help authors present and promote their books.</h1>
         </div>
-        <p className="max-w-xl leading-relaxed text-[#dce4dc] md:col-span-4">Our team works on author websites, brand design, book trailers, Pinterest campaigns and reader research. You can hire us for one service or combine several.</p>
+        <p className="max-w-xl leading-relaxed text-[#dce4dc] md:col-span-4">Our team works on author websites, brand design, human-led book translation, book trailers, Pinterest campaigns and reader research. You can hire us for one service or combine several.</p>
       </div>
     </section>
 
@@ -113,7 +114,7 @@ function ServicesPage() {
       <div className="container-luxe grid gap-8 py-14 md:grid-cols-12 md:gap-12 md:py-16">
         <div className="md:col-span-4"><SectionEyebrow>Pricing and project terms</SectionEyebrow><h2 className="mt-3 font-serif text-2xl md:text-3xl">We agree on the work before it begins.</h2></div>
         <div className="space-y-4 md:col-span-8">
-          <p className="leading-relaxed text-[#4f5d53]">Prices are shown with each service, including one-time project fees and recurring monthly management fees. Package cards on the individual service pages set out the inclusions before you enquire. You can commission one service on its own or combine relevant work through an Author Brand Elevation plan.</p>
+          <p className="leading-relaxed text-[#4f5d53]">Where fixed prices are available, they are shown with the service. Book translation and other individually scoped work are quoted after assessment. Package cards on individual service pages set out inclusions before you enquire. You can commission one service on its own or combine relevant work through an Author Brand Elevation plan.</p>
           <p className="text-sm leading-relaxed text-[#5d625e]">One-time projects are paid {PROJECT_TERMS.oneTimeDepositPercent}% upfront, with the remaining {PROJECT_TERMS.oneTimeBalancePercent}% due before final delivery or handover. Monthly management fees are paid {PROJECT_TERMS.monthlyRetainerDue}. Work begins {PROJECT_TERMS.timelineStarts}. Work outside the agreed scope is quoted separately. Domain registration, hosting, premium software licences, advertising spend, external publication charges, actors, voice talent and other third-party costs are separate where applicable unless expressly included in the agreement.</p>
         </div>
       </div>
