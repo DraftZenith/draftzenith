@@ -55,46 +55,40 @@ function HomePage(){const [open,setOpen]=useState<number|null>(0);return <SiteLa
     <div className="mb-5">
       <SectionEyebrow>Goodreads · Before &amp; after</SectionEyebrow>
       <h3 className="mt-3 font-serif text-2xl text-[#03111E]">Goodreads Photobook Transformation</h3>
-      <p className="mt-2 text-sm leading-relaxed text-[#53606b]">Improving Book Discovery Through Goodreads. These unchanged screenshots record how <em>Atlas of Brutalist Architecture</em> appeared on the Photography and Design Books shelf at two points in time. Goodreads ratings and listing figures are platform data, not an attributed or guaranteed outcome.</p>
+      <p className="mt-2 text-sm leading-relaxed text-[#53606b]">Improving Book Discovery Through Goodreads. In the earlier screenshot, <em>Atlas of Brutalist Architecture</em> showed an average rating of 3.60 from 11 ratings. In the later screenshot, it showed 4.50 from 131 ratings on the Photography and Design Books shelf. These are the Goodreads figures visible in the supplied captures, not a claim that this work caused changes to reader ratings.</p>
     </div>
     <div className="grid grid-cols-2 gap-3">
       <figure className="min-w-0">
-        <figcaption className="mb-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#725337]">Before · 853 × 266 px</figcaption>
         <a href="/dz-home/goodreads-photography-design-before.png" target="_blank" rel="noopener noreferrer" aria-label="Open original before screenshot">
           <img src="/dz-home/goodreads-photography-design-before.png" width="853" height="266" alt="Original Goodreads Photography and Design Books shelf screenshot before" loading="lazy" decoding="async" className="block h-auto w-full object-contain"/>
         </a>
       </figure>
       <figure className="min-w-0">
-        <figcaption className="mb-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#725337]">After · 1234 × 652 px</figcaption>
         <a href="/dz-home/goodreads-photography-design-after.png" target="_blank" rel="noopener noreferrer" aria-label="Open original after screenshot">
           <img src="/dz-home/goodreads-photography-design-after.png" width="1234" height="652" alt="Original Goodreads Photography and Design Books shelf screenshot after" loading="lazy" decoding="async" className="block h-auto w-full object-contain"/>
         </a>
       </figure>
     </div>
-    <p className="mt-4 text-xs text-[#65675f]">Original screenshots are preserved at their supplied pixel dimensions. Select either image to view it at full size.</p>
-  </article>
+    </article>
   <article className="border border-[#B8895A]/35 bg-white p-5 md:p-6">
     <div className="mb-5">
       <SectionEyebrow>Goodreads · Photo-book example</SectionEyebrow>
       <h3 className="mt-3 font-serif text-2xl text-[#03111E]">Through the Lens: National Geographic Greatest Photographs</h3>
-      <p className="mt-2 text-sm leading-relaxed text-[#53606b]">A second photo-book discovery example. The supplied screenshots show the title at position #11 in both captures, with different Goodreads score and vote counts at the two points in time.</p>
+      <p className="mt-2 text-sm leading-relaxed text-[#53606b]">The title appears at position #11 in both captures. The earlier screenshot shows an average rating of 3.20 from 101 ratings, with a list score of 23 and 1 vote. The later screenshot shows an average rating of 4.19 from 1,198 ratings, with a list score of 251 and 3 votes. These are the figures displayed in the supplied Goodreads screenshots, not guaranteed or independently attributable results.</p>
     </div>
     <div className="grid gap-4">
       <figure className="min-w-0">
-        <figcaption className="mb-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#725337]">Before · 1160 × 146 px</figcaption>
         <a href="/dz-home/goodreads-photobook-before.png" target="_blank" rel="noopener noreferrer" aria-label="Open original photo-book before screenshot">
           <img src="/dz-home/goodreads-photobook-before.png" width="1160" height="146" alt="Original Goodreads list screenshot for Through the Lens before" loading="lazy" decoding="async" className="block h-auto w-full object-contain"/>
         </a>
       </figure>
       <figure className="min-w-0">
-        <figcaption className="mb-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#725337]">After · 1156 × 159 px</figcaption>
         <a href="/dz-home/goodreads-photobook-after.png" target="_blank" rel="noopener noreferrer" aria-label="Open original photo-book after screenshot">
           <img src="/dz-home/goodreads-photobook-after.png" width="1156" height="159" alt="Original Goodreads list screenshot for Through the Lens after" loading="lazy" decoding="async" className="block h-auto w-full object-contain"/>
         </a>
       </figure>
     </div>
-    <p className="mt-4 text-xs text-[#65675f]">Original screenshots are preserved without cropping or resizing. Select either image to view it at full size.</p>
-  </article>
+    </article>
 </div>
 <small className="dz-caption">Project links lead to the referenced work. No performance outcome is presented as a guarantee of future results.</small></div></section>
 <section className="dz-dark"><div className="container-luxe dz-split"><div><SectionEyebrow tone="light">A connected presence</SectionEyebrow><h2>Your Online Presence Should Work as Hard as Your Work Does.</h2><p>A clear, coordinated presence makes it easier for readers, media contacts and professional partners to understand what you create and where to explore next.</p></div><div className="dz-benefits">{[["Present Your Work Professionally","A consistent identity helps people understand what you create."],["Give Readers a Place to Explore","A well-structured website brings essential details and links together."],["Improve Routes to Discovery","Relevant content and audience research create more ways to encounter your work."],["Build a Professional Record","Press materials and verified coverage can support proposals and portfolios."]].map((x,i)=><article key={x[0]}><em>0{i+1}</em><div><h3>{x[0]}</h3><p>{x[1]}</p></div></article>)}</div></div></section>
