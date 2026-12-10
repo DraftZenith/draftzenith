@@ -64,13 +64,6 @@ export function Header() {
               <Link to="/get-started" search={{ service: "Book Translation" }} className="block px-3 py-2.5 text-sm text-[#03111E] hover:bg-[#f4e8d0]">Request a quote</Link>
             </div>
           </details>
-          <details className="group">
-            <summary className="flex cursor-pointer list-none items-center justify-between text-[#03111E]">Book Translation <ChevronDown size={16} className="transition-transform group-open:rotate-180" aria-hidden="true"/></summary>
-            <div className="mt-3 flex flex-col gap-4 border-l border-[#B8895A]/50 pl-4">
-              <Link to="/book-translation" onClick={() => setOpen(false)} className="text-[#03111E]">Translation service</Link>
-              <Link to="/get-started" search={{ service: "Book Translation" }} onClick={() => setOpen(false)} className="text-[#03111E]">Request a quote</Link>
-            </div>
-          </details>
           {AFTER_SERVICES.map((n) => <Link key={n.to} to={n.to} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E] transition-colors hover:text-[#B8895A]">{n.label}</Link>)}
         </nav>
         <div className="hidden xl:block">
@@ -89,6 +82,15 @@ export function Header() {
             </summary>
             <div className="mt-3 flex flex-col gap-4 border-l border-[#B8895A]/50 pl-4">
               <Link to="/services" onClick={() => setOpen(false)} className="text-[#03111E]">All Services</Link>
+            </div>
+          </details>
+          <details className="group">
+            <summary className="flex cursor-pointer list-none items-center justify-between text-[#03111E]">
+              Book Translation <ChevronDown size={16} className="transition-transform group-open:rotate-180" aria-hidden="true"/>
+            </summary>
+            <div className="mt-3 flex flex-col gap-4 border-l border-[#B8895A]/50 pl-4">
+              <Link to="/book-translation" onClick={() => setOpen(false)} className="text-[#03111E]">Translation service</Link>
+              <Link to="/get-started" search={{ service: "Book Translation" }} onClick={() => setOpen(false)} className="text-[#03111E]">Request a quote</Link>
             </div>
           </details>
           {AFTER_SERVICES.map((n) => <Link key={n.to} to={n.to} onClick={() => setOpen(false)} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E]">{n.label}</Link>)}
