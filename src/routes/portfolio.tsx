@@ -57,22 +57,20 @@ function PortfolioPage() {
             <h2 className="mt-4 font-serif text-3xl leading-tight md:text-4xl">Goodreads Photobook Transformation</h2>
             <p className="mt-3 text-sm font-medium text-[#725337]">Before &amp; After · Goodreads Portfolio Project</p>
             <h3 className="mt-6 font-serif text-xl">Improving Book Discovery Through Goodreads</h3>
-            <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#555f59]">These original screenshots document how <em>Atlas of Brutalist Architecture</em> appeared on the Photography and Design Books shelf at two points in time. The screenshots are presented as supplied. Goodreads ratings and listing figures are platform-reported information, not an outcome attributed to this project or a guarantee of future results.</p>
+            <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#555f59]">The earlier screenshot shows <em>Atlas of Brutalist Architecture</em> with an average rating of 3.60 from 11 ratings. In the later screenshot, it shows an average rating of 4.50 from 131 ratings on the Photography and Design Books shelf. These are the Goodreads figures visible in the supplied captures; they are not presented as changes caused by this project.</p>
           </div>
           <div className="grid min-w-0 gap-5 sm:grid-cols-2">
             <figure className="min-w-0 border border-[#d7cbb7] bg-white p-3">
-              <figcaption className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#725337]">Before · 853 × 266 px</figcaption>
               <a href="/dz-home/goodreads-photography-design-before.png" target="_blank" rel="noopener noreferrer" aria-label="Open original Goodreads shelf before screenshot">
                 <img src="/dz-home/goodreads-photography-design-before.png" width="853" height="266" alt="Original Goodreads Photography and Design Books shelf screenshot before" loading="lazy" decoding="async" className="block h-auto w-full object-contain"/>
               </a>
-              <p className="mt-3 text-xs text-[#65675f]">View original-size image</p>
+              
             </figure>
             <figure className="min-w-0 border border-[#d7cbb7] bg-white p-3">
-              <figcaption className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#725337]">After · 1234 × 652 px</figcaption>
               <a href="/dz-home/goodreads-photography-design-after.png" target="_blank" rel="noopener noreferrer" aria-label="Open original Goodreads shelf after screenshot">
                 <img src="/dz-home/goodreads-photography-design-after.png" width="1234" height="652" alt="Original Goodreads Photography and Design Books shelf screenshot after" loading="lazy" decoding="async" className="block h-auto w-full object-contain"/>
               </a>
-              <p className="mt-3 text-xs text-[#65675f]">View original-size image</p>
+              
             </figure>
           </div>
         </div>
@@ -87,22 +85,20 @@ function PortfolioPage() {
             <h2 className="mt-4 font-serif text-3xl leading-tight md:text-4xl">Through the Lens: National Geographic Greatest Photographs</h2>
             <p className="mt-3 text-sm font-medium text-[#5c675e]">Before &amp; After · Goodreads Portfolio Project</p>
             <h3 className="mt-6 font-serif text-xl">A Second Photo-Book Discovery Example</h3>
-            <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#536056]">The supplied screenshots show <em>Through the Lens: National Geographic Greatest Photographs</em> at position #11 in both captures. The displayed score and vote counts differ between the two points in time; they are shown as recorded in the original screenshots, not presented as guaranteed or independently attributable results.</p>
+            <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#536056]">The title appears at position #11 in both captures. The earlier screenshot shows an average rating of 3.20 from 101 ratings, with a list score of 23 and 1 vote. The later screenshot shows an average rating of 4.19 from 1,198 ratings, with a list score of 251 and 3 votes. These figures are transcribed from the supplied Goodreads screenshots and are not presented as guaranteed or independently attributable results.</p>
           </div>
           <div className="grid min-w-0 gap-5">
             <figure className="min-w-0 border border-[#c7d0c4] bg-white p-3">
-              <figcaption className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#5c675e]">Before · 1160 × 146 px</figcaption>
               <a href="/dz-home/goodreads-photobook-before.png" target="_blank" rel="noopener noreferrer" aria-label="Open original photo-book list before screenshot">
                 <img src="/dz-home/goodreads-photobook-before.png" width="1160" height="146" alt="Original Goodreads list screenshot for Through the Lens before" loading="lazy" decoding="async" className="block h-auto w-full object-contain"/>
               </a>
-              <p className="mt-3 text-xs text-[#65675f]">View original-size image</p>
+              
             </figure>
             <figure className="min-w-0 border border-[#c7d0c4] bg-white p-3">
-              <figcaption className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#5c675e]">After · 1156 × 159 px</figcaption>
               <a href="/dz-home/goodreads-photobook-after.png" target="_blank" rel="noopener noreferrer" aria-label="Open original photo-book list after screenshot">
                 <img src="/dz-home/goodreads-photobook-after.png" width="1156" height="159" alt="Original Goodreads list screenshot for Through the Lens after" loading="lazy" decoding="async" className="block h-auto w-full object-contain"/>
               </a>
-              <p className="mt-3 text-xs text-[#65675f]">View original-size image</p>
+              
             </figure>
           </div>
         </div>
