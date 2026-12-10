@@ -190,7 +190,7 @@ function ServiceDetailPage() {
 
 function BookTranslationPage() {
   const faqs: [string, string][] = [
-    ["Do you use AI or machine translation?", "No. We do not use AI-generated or machine translation to produce your book. Your manuscript is translated by human language specialists who understand the source and target languages."],
+    ["Do you use AI or machine translation?", "No. We do not use AI-generated or machine translation to produce your book, and we do not create a machine-translated draft and simply polish it afterward. The translation itself is carried out by human language specialists who understand the source and target languages."],
     ["Can you translate from any language into any language?", "We welcome requests for every source and target language combination. Tell us the exact pair in your enquiry so we can confirm the appropriate specialist, project scope and availability before accepting the work."],
     ["Will my author's voice or the meaning of my book change?", "Our aim is to carry your voice and message into the target language, not to rewrite your book. We pay attention to tone, point of view, character voices, rhythm, humour, idioms, imagery and cultural context. We raise questions where a passage is ambiguous instead of making a significant interpretive change without you."],
     ["Does preserving my voice mean translating every word literally?", "No. A word-for-word rendering can sound unnatural or distort an idiom. We translate the meaning, intention and effect in clear, natural target-language prose while respecting your original style and message. Any substantial adaptation is discussed with you first."],
@@ -388,6 +388,7 @@ function BookTranslationPage() {
         <SectionEyebrow tone="light">The next step</SectionEyebrow>
         <h2 className="mx-auto mt-5 max-w-4xl font-serif text-3xl leading-tight md:text-5xl">Your book can speak to new readers without losing what makes it yours.</h2>
         <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-[#e8ddc7]">Tell us about your book and the languages you have in mind. We will review the request, confirm the appropriate human translation support and share a clear quote before you decide.</p>
+        <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-[#deb580]">Your satisfaction is our priority. We listen carefully to your feedback and review concerns against the original manuscript and agreed translation brief, so your voice and message remain central throughout the process.</p>
         <Link to="/get-started" search={{ service: "Book Translation" }} className="mt-8 inline-flex min-h-12 items-center gap-3 bg-[#c08848] px-6 py-3 text-sm font-semibold text-[#001220]">Start your book translation enquiry <ArrowRight size={16}/></Link>
       </div>
     </section>
