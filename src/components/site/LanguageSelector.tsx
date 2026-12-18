@@ -28,11 +28,20 @@ export function useSiteLocale() {
     setLocale(next);
   }, []);
   useEffect(() => {
+    const syncLocale = (event: Event) => {
+      const next = (event as CustomEvent<Locale>).detail;
+      if (LOCALE_DEFINITIONS.some((item) => item.code === next)) setLocale(next);
+    };
+    window.addEventListener("draftzenith:locale-change", syncLocale);
+    return () => window.removeEventListener("draftzenith:locale-change", syncLocale);
+  }, []);
+  useEffect(() => {
     document.documentElement.lang = locale;
     document.documentElement.dir = locale === "ar" ? "rtl" : "ltr";
   }, [locale]);
   const changeLocale = (next: Locale) => {
     setLocale(next);
+    window.dispatchEvent(new CustomEvent("draftzenith:locale-change", { detail: next }));
     try { localStorage.setItem(STORAGE_KEY, next); } catch { /* Selection still applies for this visit. */ }
   };
   const t = (key: string) => LABELS[locale][key] ?? LABELS.en[key] ?? key;
