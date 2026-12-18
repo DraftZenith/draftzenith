@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { LOCALE_DEFINITIONS, resolvePreferredLocale, type Locale } from "@/lib/i18n";
+import { LOCALE_DEFINITIONS, normalizeLocale, resolvePreferredLocale, type Locale } from "@/lib/i18n";
 
 const STORAGE_KEY = "draft-zenith-locale";
 
@@ -21,8 +21,9 @@ export function useSiteLocale() {
   useEffect(() => {
     let selected: Locale | null = null;
     try {
+      selected = normalizeLocale(new URLSearchParams(window.location.search).get("lang"));
       const stored = localStorage.getItem(STORAGE_KEY);
-      if (stored && LOCALE_DEFINITIONS.some((item) => item.code === stored)) selected = stored as Locale;
+      if (!selected && stored && LOCALE_DEFINITIONS.some((item) => item.code === stored)) selected = stored as Locale;
     } catch { /* Storage may be unavailable. */ }
     const next = selected ?? resolvePreferredLocale(navigator.languages?.length ? navigator.languages : [navigator.language]);
     setLocale(next);
@@ -42,7 +43,12 @@ export function useSiteLocale() {
   const changeLocale = (next: Locale) => {
     setLocale(next);
     window.dispatchEvent(new CustomEvent("draftzenith:locale-change", { detail: next }));
-    try { localStorage.setItem(STORAGE_KEY, next); } catch { /* Selection still applies for this visit. */ }
+    try {
+      localStorage.setItem(STORAGE_KEY, next);
+      const url = new URL(window.location.href);
+      url.searchParams.set("lang", next);
+      window.history.replaceState(window.history.state, "", url);
+    } catch { /* Selection still applies for this visit. */ }
   };
   const t = (key: string) => LABELS[locale][key] ?? LABELS.en[key] ?? key;
   return { locale, changeLocale, t };
