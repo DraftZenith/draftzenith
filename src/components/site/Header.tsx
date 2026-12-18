@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { ChevronDown, Menu, X } from "lucide-react";
+import { LanguageSelector } from "./LanguageSelector";
 
 const BEFORE_SERVICES = [
   { to: "/", label: "Home" },
@@ -74,7 +75,7 @@ export function Header() {
         </button>
       </div>
       {open && <div id="mobile-primary-navigation" className="border-t border-[#B8895A] bg-[#FBF4E5] xl:hidden">
-        <nav aria-label="Mobile navigation" className="container-luxe flex flex-col gap-5 py-6 text-sm">
+        <nav aria-label="Mobile navigation" className="container-luxe flex flex-col gap-5 py-6 text-sm">\n          <LanguageSelector />
           {BEFORE_SERVICES.map((n) => <Link key={n.to} to={n.to} onClick={() => setOpen(false)} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E]">{n.label}</Link>)}
           <details className="group">
             <summary className="flex cursor-pointer list-none items-center justify-between text-[#03111E]">
