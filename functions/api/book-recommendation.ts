@@ -19,7 +19,10 @@ function json(data: unknown, status = 200): Response {
 
 export const onRequestPost = async ({ request, env }: { request: Request; env: Env }) => {
   const requestOrigin = request.headers.get("origin");
-  if (requestOrigin) {
+  if (!requestOrigin) {
+    return json({ ok: false, error: "This request could not be verified. Please use the website form." }, 403);
+  }
+  {
     try {
       const origin = new URL(requestOrigin).origin;
       const sameOrigin = new URL(request.url).origin;
@@ -61,7 +64,7 @@ export const onRequestPost = async ({ request, env }: { request: Request; env: E
   const bookReference = typeof data.book_reference === "string" ? data.book_reference.trim() : "";
   const goal = typeof data.goal === "string" ? data.goal.trim() : "";
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254 ||
-      !bookReference || bookReference.length > 2048 || !goal || goal.length > 1200) {
+      !bookReference || bookReference.length > 2048 || !goal || goal.length > 1200 || data.consent !== true) {
     return json({ ok: false, error: "Please check your email, book details and goal, then try again." }, 400);
   }
 
@@ -86,7 +89,7 @@ export const onRequestPost = async ({ request, env }: { request: Request; env: E
         email,
         book_reference: bookReference,
         reader_reach_goal: goal,
-        consent: true,
+        consent: data.consent === true,
         source: "website_popup",
       }),
     });
