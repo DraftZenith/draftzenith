@@ -87,3 +87,38 @@ export function getLocaleDirection(locale: Locale): TextDirection {
   return LOCALE_DEFINITIONS.find((definition) => definition.code === locale)
     ?.direction ?? "ltr";
 }
+
+
+/**
+ * Read a locale prefix from a pathname. Returns null when the first segment
+ * is not one of the supported locale codes.
+ */
+export function getLocaleFromPathname(pathname: string): Locale | null {
+  const firstSegment = pathname.split("/").filter(Boolean)[0];
+  return normalizeLocale(firstSegment);
+}
+
+/**
+ * Remove a supported locale prefix while preserving the rest of the path.
+ * The root path remains "/".
+ */
+export function stripLocalePrefix(pathname: string): string {
+  const segments = pathname.split("/").filter(Boolean);
+  if (!segments.length || !normalizeLocale(segments[0])) return pathname || "/";
+  const remainder = segments.slice(1).join("/");
+  return remainder ? `/${remainder}` : "/";
+}
+
+/**
+ * Build a locale-prefixed URL path. English is also prefixed so every
+ * language has a consistent, explicit URL namespace.
+ */
+export function getLocalizedPathname(locale: Locale, pathname: string): string {
+  const unlocalizedPath = stripLocalePrefix(pathname);
+  const normalizedPath = unlocalizedPath.startsWith("/")
+    ? unlocalizedPath
+    : `/${unlocalizedPath}`;
+  return normalizedPath === "/"
+    ? `/${locale}`
+    : `/${locale}${normalizedPath}`;
+}
