@@ -111,7 +111,7 @@ export function BookRecommendationPopup() {
       `}</style>
       <aside
         aria-label="Free 14-day targeted book recommendation"
-        className="dz-breathe fixed bottom-4 right-4 z-[90] w-[min( calc(100vw - 2rem), 410px)] sm:bottom-7 sm:right-7"
+        className="dz-breathe fixed bottom-4 right-4 z-[90] w-[min(410px,calc(100vw-2rem))] sm:bottom-7 sm:right-7"
         style={{ animation: "dz-breathe 3.8s ease-in-out infinite" }}
       >
         <div className="relative rounded-2xl border border-[#d9b477]/70 bg-[#111a2b] p-5 text-white shadow-2xl sm:p-6">
