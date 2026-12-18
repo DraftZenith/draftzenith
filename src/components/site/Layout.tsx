@@ -1,5 +1,6 @@
 import { Header } from "./Header";
 import { Footer } from "./Footer";
+import { BookRecommendationPopup } from "./BookRecommendationPopup";
 
 export function SiteLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -13,6 +14,7 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
       <Header />
       <main id="main-content" tabIndex={-1} className="flex-1">{children}</main>
       <Footer />
+      <BookRecommendationPopup />
     </div>
   );
 }
