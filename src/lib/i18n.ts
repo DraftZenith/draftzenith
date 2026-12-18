@@ -48,7 +48,7 @@ const localeSet: ReadonlySet<string> = new Set(SUPPORTED_LOCALES);
 
 /** Return true only for a locale code supported by this release. */
 export function isSupportedLocale(value: string | null | undefined): value is Locale {
-  return typeof value === "string" && localeSet.has(value.toLowerCase());
+  return typeof value === "string" && localeSet.has(value);
 }
 
 /**
