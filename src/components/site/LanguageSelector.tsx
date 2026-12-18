@@ -20,8 +20,8 @@ export function useSiteLocale() {
   const [locale, setLocale] = useState<Locale>("en");
   useEffect(() => {
     let selected: Locale | null = null;
+    selected = normalizeLocale(new URLSearchParams(window.location.search).get("lang"));
     try {
-      selected = normalizeLocale(new URLSearchParams(window.location.search).get("lang"));
       const stored = localStorage.getItem(STORAGE_KEY);
       if (!selected && stored && LOCALE_DEFINITIONS.some((item) => item.code === stored)) selected = stored as Locale;
     } catch { /* Storage may be unavailable. */ }
@@ -43,8 +43,8 @@ export function useSiteLocale() {
   const changeLocale = (next: Locale) => {
     setLocale(next);
     window.dispatchEvent(new CustomEvent("draftzenith:locale-change", { detail: next }));
+    try { localStorage.setItem(STORAGE_KEY, next); } catch { /* URL selection still applies. */ }
     try {
-      localStorage.setItem(STORAGE_KEY, next);
       const url = new URL(window.location.href);
       url.searchParams.set("lang", next);
       window.history.replaceState(window.history.state, "", url);
