@@ -7,7 +7,6 @@ const DISMISS_DAYS = 14;
 
 export function BookRecommendationPopup() {
   const [visible, setVisible] = useState(false);
-  const [minimized, setMinimized] = useState(false);
   const [busy, setBusy] = useState(false);
   const [success, setSuccess] = useState(false);
   const [error, setError] = useState("");
@@ -16,7 +15,6 @@ export function BookRecommendationPopup() {
     try {
       const until = Number(window.localStorage.getItem(DISMISSED_KEY) || 0);
       if (until > Date.now()) {
-        setMinimized(true);
         return;
       }
     } catch {
@@ -29,7 +27,6 @@ export function BookRecommendationPopup() {
 
   function closePopup() {
     setVisible(false);
-    setMinimized(true);
     try {
       window.localStorage.setItem(
         DISMISSED_KEY,
@@ -51,6 +48,7 @@ export function BookRecommendationPopup() {
       book_reference: String(form.get("book_reference") ?? "").trim(),
       goal: String(form.get("goal") ?? "").trim(),
       company_website: String(form.get("company_website") ?? "").trim(),
+      consent: form.get("consent") === "on",
     };
 
     if (!payload.email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(payload.email)) {
@@ -60,6 +58,11 @@ export function BookRecommendationPopup() {
     }
     if (!payload.book_reference || payload.book_reference.length > 2048) {
       setError("Please add your book link or book title.");
+      setBusy(false);
+      return;
+    }
+    if (!payload.consent) {
+      setError("Please confirm that we may contact you about this request.");
       setBusy(false);
       return;
     }
@@ -96,7 +99,7 @@ export function BookRecommendationPopup() {
     }
   }
 
-  if (!visible && !minimized) return null;
+  if (!visible) return null;
 
   return (
     <>
@@ -197,6 +200,10 @@ export function BookRecommendationPopup() {
                   <input id="dz-company-website" name="company_website" tabIndex={-1} autoComplete="off" />
                 </div>
 
+                <label className="flex items-start gap-2 text-[11px] leading-relaxed text-white/70">
+                  <input name="consent" type="checkbox" required className="mt-0.5 size-4 shrink-0 accent-[#d9b477]" />
+                  <span>I agree that Draft Zenith may use these details to review my book and contact me about this recommendation request.</span>
+                </label>
                 <p className="text-[11px] leading-relaxed text-white/55">
                   By submitting, you agree that Draft Zenith may contact you about this request. Your details will be handled according to our{" "}
                   <a href="/privacy" target="_blank" rel="noreferrer" className="text-[#e2bd82] underline underline-offset-2">Privacy Notice</a>.
