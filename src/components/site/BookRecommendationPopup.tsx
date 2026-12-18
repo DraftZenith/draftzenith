@@ -7,6 +7,7 @@ const DISMISS_DAYS = 14;
 
 export function BookRecommendationPopup() {
   const [visible, setVisible] = useState(false);
+  const [minimized, setMinimized] = useState(false);
   const [busy, setBusy] = useState(false);
   const [success, setSuccess] = useState(false);
   const [error, setError] = useState("");
@@ -15,6 +16,7 @@ export function BookRecommendationPopup() {
     try {
       const until = Number(window.localStorage.getItem(DISMISSED_KEY) || 0);
       if (until > Date.now()) {
+        setMinimized(true);
         return;
       }
     } catch {
@@ -27,6 +29,7 @@ export function BookRecommendationPopup() {
 
   function closePopup() {
     setVisible(false);
+    setMinimized(true);
     try {
       window.localStorage.setItem(
         DISMISSED_KEY,
@@ -93,7 +96,7 @@ export function BookRecommendationPopup() {
     }
   }
 
-  if (!visible) return null;
+  if (!visible && !minimized) return null;
 
   return (
     <>
