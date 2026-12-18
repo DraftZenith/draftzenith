@@ -15,7 +15,7 @@ const AFTER_SERVICES = [
   { to: "/get-started", label: "Contact" },
 ] as const;
 
-export function Header() {
+export function Header() {\n  const { t } = useSiteLocale();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const menuButtonRef = useRef<HTMLButtonElement>(null);
@@ -65,9 +65,9 @@ export function Header() {
               <Link to="/get-started" search={{ service: "Book Translation" }} className="block px-3 py-2.5 text-sm text-[#03111E] hover:bg-[#f4e8d0]">{t("quote")}</Link>
             </div>
           </details>
-          {AFTER_SERVICES.map((n) => <Link key={n.to} to={n.to} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E] transition-colors hover:text-[#B8895A]">{n.label}</Link>)}
+          {AFTER_SERVICES.map((n) => <Link key={n.to} to={n.to} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E] transition-colors hover:text-[#B8895A]">{t(n.to === "/" ? "home" : n.to === "/about" ? "about" : n.to === "/pricing" ? "pricing" : n.to === "/portfolio" ? "portfolio" : n.to === "/how-it-works" ? "process" : "contact")}</Link>)}
         </nav>
-        <div className="hidden xl:block">
+        <div className="hidden xl:flex items-center gap-3">\n          <LanguageSelector />
           <Link to="/get-started" className="inline-flex items-center gap-2 bg-[#03111E] px-5 py-2.5 text-sm font-medium text-[#FBF4E5] transition hover:bg-[#03111E]">{t("assessment")}</Link>
         </div>
         <button ref={menuButtonRef} type="button" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} aria-controls="mobile-primary-navigation" className="p-2 text-[#03111E] xl:hidden" onClick={() => setOpen((o) => !o)}>
@@ -76,25 +76,25 @@ export function Header() {
       </div>
       {open && <div id="mobile-primary-navigation" className="border-t border-[#B8895A] bg-[#FBF4E5] xl:hidden">
         <nav aria-label="Mobile navigation" className="container-luxe flex flex-col gap-5 py-6 text-sm">\n          <LanguageSelector />
-          {BEFORE_SERVICES.map((n) => <Link key={n.to} to={n.to} onClick={() => setOpen(false)} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E]">{n.label}</Link>)}
+          {BEFORE_SERVICES.map((n) => <Link key={n.to} to={n.to} onClick={() => setOpen(false)} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E]">{t(n.to === "/" ? "home" : n.to === "/about" ? "about" : n.to === "/pricing" ? "pricing" : n.to === "/portfolio" ? "portfolio" : n.to === "/how-it-works" ? "process" : "contact")}</Link>)}
           <details className="group">
             <summary className="flex cursor-pointer list-none items-center justify-between text-[#03111E]">
-              Services <ChevronDown size={16} className="transition-transform group-open:rotate-180" aria-hidden="true"/>
+              {t("services")} <ChevronDown size={16} className="transition-transform group-open:rotate-180" aria-hidden="true"/>
             </summary>
             <div className="mt-3 flex flex-col gap-4 border-l border-[#B8895A]/50 pl-4">
-              <Link to="/services" onClick={() => setOpen(false)} className="text-[#03111E]">All Services</Link>
+              <Link to="/services" onClick={() => setOpen(false)} className="text-[#03111E]">{t("allServices")}</Link>
             </div>
           </details>
           <details className="group">
             <summary className="flex cursor-pointer list-none items-center justify-between text-[#03111E]">
-              Book Translation <ChevronDown size={16} className="transition-transform group-open:rotate-180" aria-hidden="true"/>
+              {t("translation")} <ChevronDown size={16} className="transition-transform group-open:rotate-180" aria-hidden="true"/>
             </summary>
             <div className="mt-3 flex flex-col gap-4 border-l border-[#B8895A]/50 pl-4">
-              <Link to="/book-translation" onClick={() => setOpen(false)} className="text-[#03111E]">Translation service</Link>
-              <Link to="/get-started" search={{ service: "Book Translation" }} onClick={() => setOpen(false)} className="text-[#03111E]">Request a quote</Link>
+              <Link to="/book-translation" onClick={() => setOpen(false)} className="text-[#03111E]">{t("translationService")}</Link>
+              <Link to="/get-started" search={{ service: "Book Translation" }} onClick={() => setOpen(false)} className="text-[#03111E]">{t("quote")}</Link>
             </div>
           </details>
-          {AFTER_SERVICES.map((n) => <Link key={n.to} to={n.to} onClick={() => setOpen(false)} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E]">{n.label}</Link>)}
+          {AFTER_SERVICES.map((n) => <Link key={n.to} to={n.to} onClick={() => setOpen(false)} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E]">{t(n.to === "/" ? "home" : n.to === "/about" ? "about" : n.to === "/pricing" ? "pricing" : n.to === "/portfolio" ? "portfolio" : n.to === "/how-it-works" ? "process" : "contact")}</Link>)}
           <Link to="/get-started" onClick={() => setOpen(false)} className="inline-flex items-center justify-center bg-[#03111E] px-5 py-3 text-sm font-medium text-[#FBF4E5]">{t("assessment")}</Link>
         </nav>
       </div>}
