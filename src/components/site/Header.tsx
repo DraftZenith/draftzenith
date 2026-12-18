@@ -15,7 +15,8 @@ const AFTER_SERVICES = [
   { to: "/get-started", label: "Contact" },
 ] as const;
 
-export function Header() {\n  const { t } = useSiteLocale();
+export function Header() {
+  const { t } = useSiteLocale();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const menuButtonRef = useRef<HTMLButtonElement>(null);
@@ -67,7 +68,8 @@ export function Header() {\n  const { t } = useSiteLocale();
           </details>
           {AFTER_SERVICES.map((n) => <Link key={n.to} to={n.to} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E] transition-colors hover:text-[#B8895A]">{t(n.to === "/" ? "home" : n.to === "/about" ? "about" : n.to === "/pricing" ? "pricing" : n.to === "/portfolio" ? "portfolio" : n.to === "/how-it-works" ? "process" : "contact")}</Link>)}
         </nav>
-        <div className="hidden xl:flex items-center gap-3">\n          <LanguageSelector />
+        <div className="hidden xl:flex items-center gap-3">
+          <LanguageSelector />
           <Link to="/get-started" className="inline-flex items-center gap-2 bg-[#03111E] px-5 py-2.5 text-sm font-medium text-[#FBF4E5] transition hover:bg-[#03111E]">{t("assessment")}</Link>
         </div>
         <button ref={menuButtonRef} type="button" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} aria-controls="mobile-primary-navigation" className="p-2 text-[#03111E] xl:hidden" onClick={() => setOpen((o) => !o)}>
@@ -75,7 +77,8 @@ export function Header() {\n  const { t } = useSiteLocale();
         </button>
       </div>
       {open && <div id="mobile-primary-navigation" className="border-t border-[#B8895A] bg-[#FBF4E5] xl:hidden">
-        <nav aria-label="Mobile navigation" className="container-luxe flex flex-col gap-5 py-6 text-sm">\n          <LanguageSelector />
+        <nav aria-label="Mobile navigation" className="container-luxe flex flex-col gap-5 py-6 text-sm">
+          <LanguageSelector />
           {BEFORE_SERVICES.map((n) => <Link key={n.to} to={n.to} onClick={() => setOpen(false)} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E]">{t(n.to === "/" ? "home" : n.to === "/about" ? "about" : n.to === "/pricing" ? "pricing" : n.to === "/portfolio" ? "portfolio" : n.to === "/how-it-works" ? "process" : "contact")}</Link>)}
           <details className="group">
             <summary className="flex cursor-pointer list-none items-center justify-between text-[#03111E]">
