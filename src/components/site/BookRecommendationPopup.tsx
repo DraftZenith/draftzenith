@@ -1,6 +1,7 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { ArrowUpRight, BookOpen, CheckCircle2, LoaderCircle, X } from "lucide-react";
 
+const FORM_ENABLED = import.meta.env.VITE_BOOK_RECOMMENDATION_FORM_ENABLED === "true";
 const DISMISSED_KEY = "dz-book-recommendation-dismissed-until";
 const DELAY_MS = 5_000;
 const DISMISS_DAYS = 14;
@@ -12,6 +13,7 @@ export function BookRecommendationPopup() {
   const [error, setError] = useState("");
 
   useEffect(() => {
+    if (!FORM_ENABLED) return;
     try {
       const until = Number(window.localStorage.getItem(DISMISSED_KEY) || 0);
       if (until > Date.now()) {
