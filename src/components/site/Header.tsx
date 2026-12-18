@@ -48,7 +48,7 @@ export function Header() {
           <span className="flex flex-col leading-none"><span className="font-serif text-lg font-semibold tracking-[0.12em] text-[#03111E]">DRAFT ZENITH</span><span className="mt-1 text-[9px] uppercase tracking-[0.22em] text-[#B8895A]">Author &amp; creative services</span></span>
         </Link>
         <nav aria-label="Main navigation" className="hidden xl:flex items-center gap-4 text-sm 2xl:gap-6">
-          {BEFORE_SERVICES.map((n) => <Link key={n.to} to={n.to} activeOptions={{ exact: n.to === "/" }} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E] transition-colors hover:text-[#B8895A]">{t(n.to === "/" ? "home" : n.to === "/about" ? "about" : n.to === "/pricing" ? "pricing" : n.to === "/portfolio" ? "portfolio" : n.to === "/how-it-works" ? "process" : "contact")}</Link>)}
+          <Link to="/" activeOptions={{ exact: true }} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E] transition-colors hover:text-[#B8895A]">{t("home")}</Link><Link to="/about" activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E] transition-colors hover:text-[#B8895A]">{t("about")}</Link>
           <details className="group relative">
             <summary className="flex cursor-pointer list-none items-center gap-1.5 text-[#03111E] transition-colors hover:text-[#B8895A]">
               {t("services")} <ChevronDown size={14} className="transition-transform group-open:rotate-180" aria-hidden="true"/>
@@ -66,7 +66,7 @@ export function Header() {
               <Link to="/get-started" search={{ service: "Book Translation" }} className="block px-3 py-2.5 text-sm text-[#03111E] hover:bg-[#f4e8d0]">{t("quote")}</Link>
             </div>
           </details>
-          {AFTER_SERVICES.map((n) => <Link key={n.to} to={n.to} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E] transition-colors hover:text-[#B8895A]">{t(n.to === "/" ? "home" : n.to === "/about" ? "about" : n.to === "/pricing" ? "pricing" : n.to === "/portfolio" ? "portfolio" : n.to === "/how-it-works" ? "process" : "contact")}</Link>)}
+          <Link to="/pricing" activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E] transition-colors hover:text-[#B8895A]">{t("pricing")}</Link><Link to="/portfolio" activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E] transition-colors hover:text-[#B8895A]">{t("portfolio")}</Link><Link to="/how-it-works" activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E] transition-colors hover:text-[#B8895A]">{t("process")}</Link><Link to="/get-started" activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E] transition-colors hover:text-[#B8895A]">{t("contact")}</Link>
         </nav>
         <div className="hidden xl:flex items-center gap-3">
           <LanguageSelector />
@@ -79,7 +79,7 @@ export function Header() {
       {open && <div id="mobile-primary-navigation" className="border-t border-[#B8895A] bg-[#FBF4E5] xl:hidden">
         <nav aria-label="Mobile navigation" className="container-luxe flex flex-col gap-5 py-6 text-sm">
           <LanguageSelector />
-          {BEFORE_SERVICES.map((n) => <Link key={n.to} to={n.to} onClick={() => setOpen(false)} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E]">{t(n.to === "/" ? "home" : n.to === "/about" ? "about" : n.to === "/pricing" ? "pricing" : n.to === "/portfolio" ? "portfolio" : n.to === "/how-it-works" ? "process" : "contact")}</Link>)}
+          <Link to="/" onClick={() => setOpen(false)} activeOptions={{ exact: true }} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E]">{t("home")}</Link><Link to="/about" onClick={() => setOpen(false)} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E]">{t("about")}</Link>
           <details className="group">
             <summary className="flex cursor-pointer list-none items-center justify-between text-[#03111E]">
               {t("services")} <ChevronDown size={16} className="transition-transform group-open:rotate-180" aria-hidden="true"/>
@@ -97,7 +97,7 @@ export function Header() {
               <Link to="/get-started" search={{ service: "Book Translation" }} onClick={() => setOpen(false)} className="text-[#03111E]">{t("quote")}</Link>
             </div>
           </details>
-          {AFTER_SERVICES.map((n) => <Link key={n.to} to={n.to} onClick={() => setOpen(false)} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E]">{t(n.to === "/" ? "home" : n.to === "/about" ? "about" : n.to === "/pricing" ? "pricing" : n.to === "/portfolio" ? "portfolio" : n.to === "/how-it-works" ? "process" : "contact")}</Link>)}
+          <Link to="/pricing" onClick={() => setOpen(false)} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E]">{t("pricing")}</Link><Link to="/portfolio" onClick={() => setOpen(false)} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E]">{t("portfolio")}</Link><Link to="/how-it-works" onClick={() => setOpen(false)} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E]">{t("process")}</Link><Link to="/get-started" onClick={() => setOpen(false)} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E]">{t("contact")}</Link>
           <Link to="/get-started" onClick={() => setOpen(false)} className="inline-flex items-center justify-center bg-[#03111E] px-5 py-3 text-sm font-medium text-[#FBF4E5]">{t("assessment")}</Link>
         </nav>
       </div>}
