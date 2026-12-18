@@ -5,13 +5,13 @@ import { useSiteLocale } from "./LanguageSelector";
 
 const slugify = (value: string) => value.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const exploreLinks = [
-  ["Home", "/"],
-  ["About", "/about"],
-  ["Services", "/services"],
-  ["Pricing", "/pricing"],
-  ["Portfolio", "/portfolio"],
-  ["How It Works", "/how-it-works"],
-  ["Contact", "/get-started"],
+  ["home", "/"],
+  ["about", "/about"],
+  ["services", "/services"],
+  ["pricing", "/pricing"],
+  ["portfolio", "/portfolio"],
+  ["process", "/how-it-works"],
+  ["contact", "/get-started"],
 ] as const;
 
 export function Footer() {
@@ -29,7 +29,7 @@ export function Footer() {
       <div className="md:col-span-1">
         <h2 className="text-[10px] uppercase tracking-[0.2em] text-[#DEB580]">{t("explore")}</h2>
         <ul className="mt-5 space-y-3 text-sm text-[#FBF4E5]">
-          {exploreLinks.map(([label,href])=><li key={href}><Link to={href} className="transition hover:text-[#DEB580]">{label}</Link></li>)}
+          {exploreLinks.map(([label,href])=><li key={href}><Link to={href} className="transition hover:text-[#DEB580]">{t(label)}</Link></li>)}
         </ul>
       </div>
       <div className="md:col-span-3">
