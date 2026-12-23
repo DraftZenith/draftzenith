@@ -47,7 +47,7 @@ function PortfolioPage() {
         </div>
         <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
           <p className="text-xs leading-relaxed text-[#626660]">Browse all nine pages in the embedded portfolio. The full presentation can also be opened separately.</p>
-          <a href="https://www.canva.com/d/QN6R0ekR9Ib4bQ6" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 border-b border-[#a45d47] pb-1 text-sm font-medium text-[#4a302b] hover:text-[#a45d47]">Open full graphics portfolio <ArrowUpRight size={15}/></a>
+          <a href="https://www.canva.com/d/lg9qNvHg4QvT_Pd" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 border-b border-[#a45d47] pb-1 text-sm font-medium text-[#4a302b] hover:text-[#a45d47]">Open full graphics portfolio <ArrowUpRight size={15}/></a>
         </div>
       </div>
     </section>
