@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { LOCALE_DEFINITIONS, normalizeLocale, resolvePreferredLocale, type Locale } from "@/lib/i18n";
+import { HOME_COPY } from "@/lib/home-copy";
 
 const STORAGE_KEY = "draft-zenith-locale";
 
@@ -50,7 +51,7 @@ export function useSiteLocale() {
       window.history.replaceState(window.history.state, "", url);
     } catch { /* Selection still applies for this visit. */ }
   };
-  const t = (key: string) => LABELS[locale][key] ?? LABELS.en[key] ?? key;
+  const t = (key: string) => HOME_COPY[locale]?.[key] ?? LABELS[locale][key] ?? LABELS.en[key] ?? key;
   return { locale, changeLocale, t };
 }
 
