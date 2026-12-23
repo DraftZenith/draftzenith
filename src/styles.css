@@ -199,3 +199,44 @@
 /* Official Draft Zenith identity tokens */
 :root{--background:#FBF4E5;--foreground:#03111E;--card:#FFFFFF;--card-foreground:#03111E;--popover:#FFFFFF;--popover-foreground:#03111E;--primary:#B8895A;--primary-foreground:#03111E;--secondary:#FBF4E5;--secondary-foreground:#03111E;--muted:#FBF4E5;--muted-foreground:#344452;--accent:#DEB580;--accent-foreground:#03111E;--border:#B8895A;--input:#B8895A;--ring:#B8895A;--gold:#B8895A;--gold-soft:#DEB580;--cream:#FBF4E5;--ink:#03111E}
 body{font-family:'DM Sans',ui-sans-serif,system-ui,sans-serif}
+
+
+/* Locale-aware presentation. Arabic uses RTL flow and a system Arabic typeface. */
+html[dir="rtl"] body {
+  direction: rtl;
+  font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif;
+}
+html[dir="rtl"] .dz-hero-grid,
+html[dir="rtl"] .dz-intro .container-luxe,
+html[dir="rtl"] .dz-heading,
+html[dir="rtl"] .dz-split,
+html[dir="rtl"] .dz-faq-grid {
+  direction: rtl;
+}
+html[dir="rtl"] .dz-note,
+html[dir="rtl"] .dz-link,
+html[dir="rtl"] .dz-btn {
+  direction: rtl;
+}
+html[dir="rtl"] .dz-card-image span {
+  right: auto;
+  left: 12px;
+}
+html[dir="rtl"] .dz-hero-photo {
+  padding: 0 0 20px 14px;
+}
+html[dir="rtl"] .dz-hero-photo:before {
+  inset: 18px 18px 0 0;
+}
+html[dir="rtl"] .dz-hero-photo > div {
+  left: auto;
+  right: -20px;
+}
+html[dir="rtl"] .dz-note b {
+  margin: 0 8px;
+}
+@media (max-width: 767px) {
+  html[dir="rtl"] .dz-hero-photo > div {
+    right: 0;
+  }
+}
