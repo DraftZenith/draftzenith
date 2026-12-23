@@ -7,9 +7,9 @@ import { PORTFOLIO_PROJECTS } from "@/data/services";
 export const Route = createFileRoute("/portfolio")({
   head: () => ({ meta: [
     { title: "Selected Work | Draft Zenith" },
-    { name: "description", content: "Explore Draft Zenith author websites, Pinterest campaigns, Goodreads book discovery case studies and reader engagement examples." },
+    { name: "description", content: "Explore Draft Zenith author-support projects, reader engagement case studies, and Draft Zenith Graphics book mockups, educational cards and product presentation." },
     { property: "og:title", content: "Selected Work | Draft Zenith" },
-    { property: "og:description", content: "Examples of author presentation, book visibility and reader engagement work." },
+    { property: "og:description", content: "Selected author-support work and Draft Zenith Graphics visual design, book mockups, educational cards and product presentation." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },
   ] }),
@@ -19,6 +19,38 @@ export const Route = createFileRoute("/portfolio")({
 function PortfolioPage() {
   return <SiteLayout>
     <AgencyPageIntro eyebrow="Selected work" title="Selected project work." description="These examples show campaign design, Pinterest activity and reader discussion from selected projects. Results vary by book, audience and timing." />
+
+    <section id="draft-zenith-graphics" className="bg-[#f2ecdf]">
+      <div className="container-luxe py-14 md:py-20">
+        <div className="grid gap-8 lg:grid-cols-[0.72fr_1.28fr] lg:items-end">
+          <div>
+            <SectionEyebrow>Draft Zenith Graphics</SectionEyebrow>
+            <h2 className="mt-4 font-serif text-3xl leading-tight md:text-4xl">Thoughtful design. Clear presentation. Professional finish.</h2>
+          </div>
+          <div>
+            <p className="max-w-2xl text-sm leading-relaxed text-[#555f59]">A selected collection of visual work across book mockups and presentation, educational cards and flashcards, and coordinated card and product systems. Each example is presented as part of the Draft Zenith Graphics portfolio.</p>
+            <div className="mt-5 flex flex-wrap gap-2 text-xs text-[#5d625a]">
+              <span className="border border-[#d7cbb7] bg-[#fffaf1] px-3 py-2">Book mockups &amp; presentation</span>
+              <span className="border border-[#d7cbb7] bg-[#fffaf1] px-3 py-2">Educational cards &amp; flashcards</span>
+              <span className="border border-[#d7cbb7] bg-[#fffaf1] px-3 py-2">Card systems &amp; product presentation</span>
+            </div>
+          </div>
+        </div>
+        <div className="mt-9 overflow-hidden border border-[#d7cbb7] bg-white shadow-sm">
+          <iframe
+            src="https://www.canva.com/design/DAHekCee4zg/view?embed"
+            title="Draft Zenith Graphics and Branding Portfolio — 9-page visual portfolio"
+            loading="lazy"
+            allowFullScreen
+            className="block h-[760px] w-full md:h-[1050px]"
+          />
+        </div>
+        <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
+          <p className="text-xs leading-relaxed text-[#626660]">Browse all nine pages in the embedded portfolio. The full presentation can also be opened separately.</p>
+          <a href="https://www.canva.com/d/lg9qNvHg4QvT_Pd" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 border-b border-[#a45d47] pb-1 text-sm font-medium text-[#4a302b] hover:text-[#a45d47]">Open full graphics portfolio <ArrowUpRight size={15}/></a>
+        </div>
+      </div>
+    </section>
 
     <section className="bg-[#f2ecdf]">
       <div className="container-luxe grid gap-6 py-14 md:grid-cols-12 md:gap-10 md:py-20">
