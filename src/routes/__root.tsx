@@ -11,6 +11,7 @@ import {
 
 import appCss from "../styles.css?url";
 import { ChatWidget } from "@/components/site/ChatWidget";
+import { BookRecommendationPopup } from "@/components/site/BookRecommendationPopup";
 
 function NotFoundComponent() {
   return (
@@ -117,6 +118,7 @@ function RootComponent() {
     <QueryClientProvider client={queryClient}>
       <Outlet />
       <ChatWidget />
+      <BookRecommendationPopup />
     </QueryClientProvider>
   );
 }
