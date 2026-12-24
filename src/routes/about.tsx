@@ -25,7 +25,6 @@ function AboutPage() {
           <h1 className="max-w-4xl font-serif text-4xl leading-[1.04] text-balance sm:text-5xl md:text-7xl">A team helping authors present and promote their books.</h1>
         </div>
         <p className="max-w-xl leading-relaxed text-[#dce4dc] md:col-span-4">Draft Zenith is an author and book visibility partner. We help authors present their work clearly, build useful digital homes and create more ways for readers to encounter their books.</p>
-        <div className="md:col-span-4"><HeroPinterestLink /></div>
       </div>
     </section>
     <section className="bg-[#f2ecdf]">
