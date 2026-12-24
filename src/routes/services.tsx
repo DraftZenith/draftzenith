@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Check } from "lucide-react";
 import { SiteLayout, SectionEyebrow } from "@/components/site/Layout";
-import { AssessmentCta } from "@/components/site/AgencyPage";
+import { AssessmentCta, HeroPinterestLink } from "@/components/site/AgencyPage";
 import { SERVICES, PROJECT_TERMS } from "@/data/services";
 
 export const Route = createFileRoute("/services")({
@@ -35,6 +35,7 @@ function ServicesPage() {
           <h1 className="max-w-4xl font-serif text-4xl leading-[1.04] text-balance sm:text-5xl md:text-7xl">Services to help authors present and promote their books.</h1>
         </div>
         <p className="max-w-xl leading-relaxed text-[#dce4dc] md:col-span-4">Our team works on author websites, brand design, human-led book translation, book trailers, Pinterest campaigns and reader research. You can hire us for one service or combine several.</p>
+        <div className="md:col-span-4"><HeroPinterestLink /></div>
       </div>
     </section>
 
