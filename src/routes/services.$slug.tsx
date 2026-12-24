@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, Check } from "lucide-react";
+import { ArrowLeft, ArrowRight, BadgeCheck, Check } from "lucide-react";
 import { SiteLayout, SectionEyebrow } from "@/components/site/Layout";
 import { AssessmentCta } from "@/components/site/AgencyPage";
 import { SERVICES } from "@/data/services";
@@ -234,6 +234,15 @@ export function BookTranslationPage() {
           <h1 className="mt-5 max-w-3xl font-serif text-4xl leading-[1.04] text-balance sm:text-5xl md:text-6xl lg:text-7xl">Let your story travel. Keep your voice.</h1>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#e8ddc7] md:text-lg">Bring your book to readers in other languages through thoughtful, human translation. Our language specialists work to preserve the meaning, personality and feeling of your original manuscript, not replace it with someone else's voice.</p>
           <p className="mt-4 max-w-2xl text-sm font-semibold leading-relaxed text-[#deb580]">From any language into any language. Human translation only. No AI or machine translation.</p>
+          <div className="mt-7 inline-flex max-w-full items-center gap-4 border border-[#c08848]/70 bg-[#0b2030] px-4 py-3 shadow-[0_12px_32px_rgba(0,0,0,0.18)] sm:px-5">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center border border-[#c08848]/60 bg-[#c08848]/10 text-[#deb580]">
+              <BadgeCheck size={27} strokeWidth={1.7} aria-hidden="true" />
+            </div>
+            <div className="min-w-0">
+              <p className="font-serif text-2xl leading-none text-[#deb580] sm:text-3xl">30+ books</p>
+              <p className="mt-1 text-xs font-semibold uppercase tracking-[0.12em] text-[#fdf6e6] sm:text-sm">Successfully translated across genres</p>
+            </div>
+          </div>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link to="/get-started" search={{ service: "Book Translation" }} className="inline-flex min-h-12 items-center gap-3 bg-[#c08848] px-6 py-3 text-sm font-semibold text-[#001220]">Request a translation assessment <ArrowRight size={16}/></Link>
             <a href="#our-approach" className="inline-flex min-h-12 items-center border border-[#c08848] px-6 py-3 text-sm">How we protect your voice</a>
