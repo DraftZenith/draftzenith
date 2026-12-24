@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Check } from "lucide-react";
 import { SiteLayout, SectionEyebrow } from "@/components/site/Layout";
-import { AssessmentCta } from "@/components/site/AgencyPage";
+import { AssessmentCta, HeroPinterestLink } from "@/components/site/AgencyPage";
 import { PROJECT_TERMS, SERVICES } from "@/data/services";
 
 export const Route = createFileRoute("/pricing")({
@@ -26,6 +26,7 @@ function PricingPage() {
         <SectionEyebrow tone="light">Pricing and packages</SectionEyebrow>
         <h1 className="mt-5 max-w-4xl font-serif text-4xl leading-[1.04] text-balance sm:text-5xl md:text-7xl">Know what each service includes before you enquire.</h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#e8ddc7] md:text-lg">These prices show Draft Zenith's service fees and the work included in each package. One-time projects and monthly management are labelled separately. Where a service needs a custom scope, we explain that below.</p>
+        <div className="mt-5"><HeroPinterestLink /></div>
       </div>
     </section>
 
