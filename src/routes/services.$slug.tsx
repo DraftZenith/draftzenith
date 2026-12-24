@@ -234,13 +234,20 @@ export function BookTranslationPage() {
           <h1 className="mt-5 max-w-3xl font-serif text-4xl leading-[1.04] text-balance sm:text-5xl md:text-6xl lg:text-7xl">Let your story travel. Keep your voice.</h1>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#e8ddc7] md:text-lg">Bring your book to readers in other languages through thoughtful, human translation. Our language specialists work to preserve the meaning, personality and feeling of your original manuscript, not replace it with someone else's voice.</p>
           <p className="mt-4 max-w-2xl text-sm font-semibold leading-relaxed text-[#deb580]">From any language into any language. Human translation only. No AI or machine translation.</p>
-          <div className="mt-7 inline-flex max-w-full items-center gap-4 border border-[#c08848]/70 bg-[#0b2030] px-4 py-3 shadow-[0_12px_32px_rgba(0,0,0,0.18)] sm:px-5">
-            <div className="flex h-12 w-12 shrink-0 items-center justify-center border border-[#c08848]/60 bg-[#c08848]/10 text-[#deb580]">
-              <BadgeCheck size={27} strokeWidth={1.7} aria-hidden="true" />
+          <div className="mt-9 inline-flex max-w-full items-center gap-5 rounded-xl border border-[#d9ad62]/70 bg-gradient-to-r from-[#182b36] via-[#102330] to-[#182b36] px-4 py-4 shadow-[0_16px_42px_rgba(0,0,0,0.38)] sm:gap-6 sm:px-6 sm:py-5">
+            <div className="relative flex h-[104px] w-[88px] shrink-0 items-start justify-center">
+              <span className="absolute bottom-0 left-[13px] h-10 w-7 -rotate-[13deg] bg-gradient-to-b from-[#d9ad62] to-[#8d5b20]" aria-hidden="true" />
+              <span className="absolute bottom-0 right-[13px] h-10 w-7 rotate-[13deg] bg-gradient-to-b from-[#f1d69a] to-[#a8752d]" aria-hidden="true" />
+              <div className="relative z-10 flex h-[82px] w-[82px] flex-col items-center justify-center rounded-full border-[3px] border-double border-[#fff0bd] bg-[radial-gradient(circle_at_35%_28%,#fff2c8_0%,#e4bd70_38%,#b47a2d_72%,#744719_100%)] text-[#38240d] shadow-[0_0_0_3px_#a8752d,0_0_0_6px_rgba(217,173,98,0.22),0_8px_20px_rgba(0,0,0,0.45)]">
+                <BadgeCheck size={17} strokeWidth={2.2} aria-hidden="true" />
+                <span className="mt-0.5 font-serif text-[27px] font-bold leading-none">30+</span>
+                <span className="mt-0.5 text-[8px] font-extrabold uppercase tracking-[0.2em]">Books</span>
+              </div>
             </div>
-            <div className="min-w-0">
-              <p className="font-serif text-2xl leading-none text-[#deb580] sm:text-3xl">30+ books</p>
-              <p className="mt-1 text-xs font-semibold uppercase tracking-[0.12em] text-[#fdf6e6] sm:text-sm">Successfully translated across genres</p>
+            <div className="min-w-0 border-l border-[#d9ad62]/60 pl-4 sm:pl-5">
+              <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-[#e9c982]">Draft Zenith · Translation distinction</p>
+              <p className="mt-1 font-serif text-xl leading-tight text-[#fff0bd] sm:text-2xl">30+ books successfully translated</p>
+              <p className="mt-1.5 text-xs font-medium leading-relaxed tracking-wide text-[#fdf6e6]/90 sm:text-sm">Across genres. Every book carried into a new language with care.</p>
             </div>
           </div>
           <div className="mt-8 flex flex-wrap gap-3">
