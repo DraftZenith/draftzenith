@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">Draft Zenith animated storytelling scene</title>
+<desc id="desc">A professional woman presenter reads and turns pages of a book, then gestures to an attentive audience who applaud.</desc>
+<defs>
+ <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f8f1e6"/><stop offset="1" stop-color="#e8dcc9"/></linearGradient>
+ <linearGradient id="navy" x2="1" y2="1"><stop stop-color="#102b40"/><stop offset="1" stop-color="#03111e"/></linearGradient>
+ <linearGradient id="jacket" x2="1" y2="1"><stop stop-color="#263c4c"/><stop offset="1" stop-color="#0a1b2a"/></linearGradient>
+ <linearGradient id="skin" x2="1" y2="1"><stop stop-color="#f4c7a4"/><stop offset="1" stop-color="#c98766"/></linearGradient>
+ <linearGradient id="paper" x2="1" y2="0"><stop stop-color="#fffdf7"/><stop offset="1" stop-color="#e8dfcf"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1200" height="620" fill="url(#wall)"/>
+<rect x="0" y="0" width="1200" height="430" fill="#f5eee3"/>
+<g opacity=".92">
+ <rect x="36" y="65" width="210" height="330" rx="8" fill="url(#navy)"/>
+ <path d="M55 145H226M55 240H226M55 335H226" stroke="#b8895a" stroke-width="5"/>
+ <g fill="#b8895a"><rect x="66" y="88" width="14" height="54"/><rect x="84" y="80" width="20" height="62"/><rect x="110" y="94" width="16" height="48"/><rect x="133" y="76" width="24" height="66"/><rect x="165" y="90" width="18" height="52"/><rect x="190" y="82" width="18" height="60"/><rect x="65" y="180" width="20" height="58"/><rect x="91" y="171" width="16" height="67"/><rect x="113" y="186" width="24" height="52"/><rect x="144" y="175" width="16" height="63"/><rect x="166" y="181" width="23" height="57"/><rect x="195" y="169" width="15" height="69"/><rect x="65" y="271" width="15" height="64"/><rect x="87" y="278" width="23" height="57"/><rect x="116" y="267" width="16" height="68"/><rect x="139" y="279" width="23" height="56"/><rect x="168" y="269" width="16" height="66"/><rect x="191" y="276" width="19" height="59"/></g>
+ <rect x="956" y="65" width="208" height="330" rx="8" fill="url(#navy)"/>
+ <path d="M975 145H1145M975 240H1145M975 335H1145" stroke="#b8895a" stroke-width="5"/>
+ <g fill="#b8895a"><rect x="985" y="88" width="18" height="54"/><rect x="1008" y="80" width="23" height="62"/><rect x="1038" y="94" width="15" height="48"/><rect x="1058" y="76" width="22" height="66"/><rect x="1087" y="90" width="17" height="52"/><rect x="1111" y="82" width="20" height="60"/><rect x="984" y="180" width="22" height="58"/><rect x="1012" y="171" width="16" height="67"/><rect x="1034" y="186" width="22" height="52"/><rect x="1062" y="175" width="17" height="63"/><rect x="1086" y="181" width="23" height="57"/><rect x="1114" y="169" width="16" height="69"/><rect x="984" y="271" width="16" height="64"/><rect x="1007" y="278" width="22" height="57"/><rect x="1036" y="267" width="17" height="68"/><rect x="1060" y="279" width="23" height="56"/><rect x="1088" y="269" width="17" height="66"/><rect x="1113" y="276" width="18" height="59"/></g>
+</g>
+<rect x="280" y="54" width="640" height="84" rx="12" fill="url(#navy)"/>
+<path d="M310 121H890" stroke="#b8895a" stroke-width="2"/>
+<text x="600" y="91" text-anchor="middle" fill="#f7ead7" font-family="Georgia,serif" font-size="30" letter-spacing="5">DRAFT ZENITH</text>
+<text x="600" y="116" text-anchor="middle" fill="#d9b58a" font-family="Arial,sans-serif" font-size="11" letter-spacing="4">BOOKS  •  READERS  •  STORIES</text>
+<ellipse cx="600" cy="470" rx="410" ry="42" fill="#574b3c" opacity=".16" filter="url(#shadow)"/>
+<!-- presenter -->
+<g>
+ <path d="M465 254 Q445 174 505 145 Q596 95 686 154 Q739 190 716 276 L704 375 L482 375Z" fill="#30201d"/>
+ <ellipse cx="600" cy="220" rx="83" ry="103" fill="url(#skin)"/>
+ <path d="M516 208 Q500 125 585 123 Q687 115 690 203 Q670 164 636 160 Q587 183 526 166Z" fill="#2a1b1b"/>
+ <path d="M522 210 Q500 253 527 302 Q489 290 481 241 Q472 174 526 144Z" fill="#2a1b1b"/>
+ <path d="M678 203 Q706 249 674 306 Q718 285 721 231 Q722 172 675 147Z" fill="#2a1b1b"/>
+ <path d="M567 221 Q581 214 592 221M620 221 Q633 214 645 221" stroke="#49302a" stroke-width="4" fill="none" stroke-linecap="round"/>
+ <ellipse cx="580" cy="231" rx="4" ry="5" fill="#30231f"/><ellipse cx="632" cy="231" rx="4" ry="5" fill="#30231f"/>
+ <path d="M596 257 Q607 265 618 256" stroke="#a75f55" stroke-width="3" fill="none" stroke-linecap="round"/>
+ <path d="M589 279 Q606 289 624 278" stroke="#9c4e4b" stroke-width="4" fill="none" stroke-linecap="round"/>
+ <path d="M570 315 L566 347 L635 347 L630 315" fill="url(#skin)"/>
+ <path d="M458 380 Q470 328 548 323 L600 354 L653 323 Q733 332 744 382 L766 494 L432 494Z" fill="url(#jacket)"/>
+ <path d="M549 326 L600 381 L650 326 L629 493 L572 493Z" fill="#f4eee5"/>
+ <path d="M600 380 L572 493 M600 380 L629 493" stroke="#b8895a" stroke-width="2" opacity=".8"/>
+ <!-- left gesturing arm -->
+ <g>
+  <path d="M477 360 Q421 368 391 319 L350 278" fill="none" stroke="#172b3b" stroke-width="42" stroke-linecap="round"/>
+  <path d="M350 278 Q326 258 311 239" fill="none" stroke="url(#skin)" stroke-width="24" stroke-linecap="round"/>
+  <path d="M312 239 Q293 226 280 231 Q273 238 290 247 Q272 245 270 255 Q272 265 297 260 Q279 269 289 278 Q302 282 321 263 Q337 252 330 239Z" fill="url(#skin)"/>
+  <animateTransform attributeName="transform" type="rotate" values="-5 480 370;7 480 370;-5 480 370" dur="3.4s" repeatCount="indefinite"/>
+ </g>
+ <!-- right gesturing arm -->
+ <g>
+  <path d="M720 360 Q783 360 811 315 L852 275" fill="none" stroke="#172b3b" stroke-width="42" stroke-linecap="round"/>
+  <path d="M852 275 Q872 254 886 238" fill="none" stroke="url(#skin)" stroke-width="24" stroke-linecap="round"/>
+  <path d="M886 238 Q902 220 918 225 Q925 232 906 244 Q930 239 934 249 Q934 260 908 259 Q929 267 918 277 Q905 283 887 264 Q871 252 878 239Z" fill="url(#skin)"/>
+  <animateTransform attributeName="transform" type="rotate" values="5 720 370;-7 720 370;5 720 370" dur="3.4s" repeatCount="indefinite"/>
+ </g>
+</g>
+<!-- open book and turning page -->
+<g>
+ <path d="M472 388 Q540 360 600 393 Q661 360 728 388 L728 463 Q658 438 600 470 Q541 438 472 463Z" fill="#172c3d" stroke="#b8895a" stroke-width="4"/>
+ <path d="M486 392 Q548 374 597 399 L597 454 Q545 430 486 448Z" fill="url(#paper)"/>
+ <path d="M603 399 Q654 374 714 392 L714 448 Q655 430 603 454Z" fill="url(#paper)"/>
+ <path d="M600 399V462" stroke="#b8895a" stroke-width="3"/>
+ <path d="M506 409 Q548 398 578 411 M506 421 Q548 410 578 423 M620 411 Q657 398 694 409 M620 423 Q657 410 694 421" stroke="#b9aa95" stroke-width="2" fill="none"/>
+ <path d="M600 399 Q638 376 671 393 L603 453Z" fill="#fffdf7" stroke="#d8c9b5" stroke-width="2" transform-origin="600px 399px">
+  <animateTransform attributeName="transform" type="rotate" values="0 600 399;-26 600 399;0 600 399" dur="3.2s" repeatCount="indefinite"/>
+ </path>
+</g>
+<!-- audience silhouettes -->
+<g>
+ <path d="M0 620V520 Q34 458 108 475 Q181 492 194 620Z" fill="#1b3040"/>
+ <ellipse cx="100" cy="468" rx="45" ry="54" fill="#44352e"/>
+ <path d="M101 510 Q165 500 203 560 L220 620H35Z" fill="#294257"/>
+ <path d="M1000 620 Q1012 510 1082 485 Q1153 461 1200 525V620Z" fill="#172c3d"/>
+ <ellipse cx="1092" cy="468" rx="45" ry="54" fill="#49372f"/>
+ <path d="M1000 560 Q1042 502 1092 510 Q1160 500 1200 554V620H980Z" fill="#294257"/>
+ <path d="M275 620 Q286 530 355 515 Q420 505 454 568V620Z" fill="#7a5140"/>
+ <ellipse cx="365" cy="510" rx="39" ry="46" fill="#5b4037"/>
+ <path d="M760 620 Q780 536 845 516 Q911 505 940 566V620Z" fill="#5c6871"/>
+ <ellipse cx="850" cy="511" rx="39" ry="46" fill="#4b3830"/>
+</g>
+<!-- clapping hands, animated -->
+<g fill="url(#skin)" stroke="#9d6651" stroke-width="2">
+ <g transform="translate(90 0)">
+  <path d="M-5 565 Q-31 540 -18 522 Q-8 511 6 531 L25 551 Q37 532 48 543 Q58 556 38 575 L17 592Z"/>
+  <path d="M15 565 Q36 540 54 551 Q65 561 46 578 L27 594Z"/>
+  <animateTransform attributeName="transform" type="translate" values="90 0;90 -8;90 0" dur=".45s" repeatCount="indefinite"/>
+ </g>
+ <g transform="translate(1085 0)">
+  <path d="M-8 565 Q-31 540 -18 522 Q-8 511 6 531 L25 551 Q37 532 48 543 Q58 556 38 575 L17 592Z"/>
+  <path d="M15 565 Q36 540 54 551 Q65 561 46 578 L27 594Z"/>
+  <animateTransform attributeName="transform" type="translate" values="1085 0;1085 -8;1085 0" dur=".45s" repeatCount="indefinite"/>
+ </g>
+</g>
+<rect y="610" width="1200" height="10" fill="#b8895a"/>
+</svg>
