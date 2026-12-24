@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, BadgeCheck, Check } from "lucide-react";
 import { SiteLayout, SectionEyebrow } from "@/components/site/Layout";
-import { AssessmentCta } from "@/components/site/AgencyPage";
+import { AssessmentCta, HeroPinterestLink } from "@/components/site/AgencyPage";
 import { SERVICES } from "@/data/services";
 
 const slugify = (value: string) => value.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
