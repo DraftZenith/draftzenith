@@ -463,3 +463,101 @@ a.dz-conversion-cta:hover svg,
   .dz-actions { align-items: stretch; }
   .dz-actions a { width: 100% !important; min-width: 0 !important; }
 }
+
+
+/* BookBaby-inspired Draft Zenith palette refresh.
+   Keep every white page and section background white; update accents and dark tones only. */
+:root {
+  --dz-orange: #F79A35;
+  --dz-green: #B8CA5D;
+  --dz-blue: #6CBDD6;
+  --dz-charcoal: #2D2B26;
+  --dz-navy: #2D2B26;
+  --dz-gold: #F79A35;
+  --dz-light: #6CBDD6;
+  --dz-cta-gold: #F79A35;
+  --dz-cta-navy: #2D2B26;
+  --dz-cta-cream: #FFFFFF;
+  --background: #FFFFFF;
+  --foreground: #2D2B26;
+  --card: #FFFFFF;
+  --card-foreground: #2D2B26;
+  --popover: #FFFFFF;
+  --popover-foreground: #2D2B26;
+  --primary: #F79A35;
+  --primary-foreground: #2D2B26;
+  --secondary: #B8CA5D;
+  --secondary-foreground: #2D2B26;
+  --muted: #FFFFFF;
+  --muted-foreground: #59564F;
+  --accent: #6CBDD6;
+  --accent-foreground: #2D2B26;
+  --border: #6CBDD6;
+  --input: #6CBDD6;
+  --ring: #F79A35;
+  --gold: #F79A35;
+  --gold-soft: #B8CA5D;
+  --cream: #FFFFFF;
+  --ink: #2D2B26;
+}
+html, body { background: #FFFFFF !important; color: #2D2B26; }
+body { background-color: #FFFFFF !important; }
+.dz-hero, .dz-intro, .dz-services, .dz-process, .dz-projects, .dz-faq {
+  background: #FFFFFF !important;
+  color: #2D2B26;
+}
+.dz-trust, .dz-dark, .dz-cta {
+  background: #2D2B26 !important;
+  color: #FFFFFF;
+}
+.dz-hero h1, .dz-intro h2, .dz-heading h2, .dz-process h2, .dz-faq h2,
+.dz-cards h3, .dz-project-grid h3, .dz-link, .dz-faq-row summary {
+  color: #2D2B26;
+}
+.dz-link { border-color: #F79A35; }
+.dz-link:hover { color: #6CBDD6; }
+.dz-note b, .dz-process em, .dz-split em, .dz-benefits em,
+.dz-trust svg, .dz-faq-row svg { color: #6CBDD6; }
+.dz-hero-photo:before { border-color: #F79A35; }
+.dz-hero-photo>div { background: #2D2B26; }
+.dz-hero-photo small { color: #6CBDD6; }
+.dz-card-image span { background: #2D2B26; color: #B8CA5D; }
+.dz-split ul, .dz-benefits { border-color: #6CBDD6; }
+.dz-split li, .dz-benefits article { border-color: rgba(255,255,255,.22); }
+.dz-process ol, .dz-process li, .dz-faq-row { border-color: #B8CA5D; }
+.dz-btn.dz-primary, .dz-btn.dz-gold, .dz-conversion-cta, .dz-cta a {
+  background: #F79A35 !important;
+  border-color: #F79A35 !important;
+  color: #2D2B26 !important;
+}
+.dz-btn.dz-outline, .dz-conversion-secondary {
+  background: #FFFFFF !important;
+  border-color: #B8CA5D !important;
+  color: #2D2B26 !important;
+}
+.dz-btn.dz-primary:hover, .dz-btn.dz-gold:hover, .dz-conversion-cta:hover,
+.dz-cta a:hover {
+  background: #2D2B26 !important;
+  border-color: #6CBDD6 !important;
+  color: #FFFFFF !important;
+}
+.dz-btn.dz-outline:hover, .dz-conversion-secondary:hover {
+  background: #B8CA5D !important;
+  border-color: #B8CA5D !important;
+  color: #2D2B26 !important;
+}
+a:focus-visible, button:focus-visible { outline-color: #6CBDD6; }
+::selection { background: #B8CA5D; color: #2D2B26; }
+/* Common legacy utility colour classes now resolve to the refreshed palette. */
+:is([class~="bg-[#03111E]"], [class~="bg-[#001220]"], [class~="bg-[#071B2B]"]) {
+  background-color: #2D2B26 !important;
+}
+:is([class~="text-[#03111E]"], [class~="text-[#001220]"], [class~="text-[#071B2B]"]) {
+  color: #2D2B26 !important;
+}
+:is([class~="bg-[#B8895A]"], [class~="bg-[#C49A62]"], [class~="bg-[#c08848]"]) {
+  background-color: #F79A35 !important;
+}
+:is([class~="text-[#B8895A]"], [class~="text-[#C49A62]"], [class~="text-[#c08848]"]) {
+  color: #F79A35 !important;
+}
