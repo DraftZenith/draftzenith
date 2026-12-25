@@ -335,3 +335,51 @@ html, body { background: #FFFFFF !important; }
   background: #FFFFFF !important;
 }
 .dz-trust, .dz-dark, .dz-cta { background: #03111E !important; }
+
+
+/* High-visibility conversion CTA treatment used on primary entry points. */
+.dz-conversion-cta {
+  display: inline-flex !important;
+  min-height: 54px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 12px !important;
+  border: 1px solid #B8895A !important;
+  border-radius: 2px !important;
+  background: #B8895A !important;
+  padding: 15px 25px !important;
+  color: #03111E !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  letter-spacing: .01em !important;
+  text-decoration: none !important;
+  box-shadow: 0 5px 16px rgba(3,17,30,.12) !important;
+  transition: background-color .25s ease, color .25s ease, transform .25s ease, box-shadow .25s ease !important;
+}
+.dz-conversion-cta:hover {
+  background: #03111E !important;
+  border-color: #03111E !important;
+  color: #FFFFFF !important;
+  transform: translateY(-2px);
+  box-shadow: 0 9px 22px rgba(3,17,30,.18) !important;
+}
+.dz-conversion-cta svg { width: 16px; height: 16px; animation: dz-arrow-drift 2.8s ease-in-out infinite; }
+.dz-conversion-secondary {
+  display: inline-flex !important;
+  min-height: 54px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  border: 1px solid #03111E !important;
+  background: transparent !important;
+  padding: 15px 25px !important;
+  color: #03111E !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  transition: background-color .25s ease, color .25s ease !important;
+}
+.dz-conversion-secondary:hover { background: #03111E !important; color: #FFFFFF !important; }
+@media (prefers-reduced-motion: reduce) {
+  .dz-conversion-cta svg { animation: none !important; }
+}
