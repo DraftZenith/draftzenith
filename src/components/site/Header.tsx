@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
-import { ChevronDown, Menu, X } from "lucide-react";
+import { ArrowRight, ChevronDown, Menu, X } from "lucide-react";
 
 const BEFORE_SERVICES = [
   { to: "/", label: "Home" },
@@ -67,7 +67,7 @@ export function Header() {
           {AFTER_SERVICES.map((n) => <Link key={n.to} to={n.to} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E] transition-colors hover:text-[#B8895A]">{n.label}</Link>)}
         </nav>
         <div className="hidden xl:block">
-          <Link to="/get-started" className="inline-flex items-center gap-2 bg-[#03111E] px-5 py-2.5 text-sm font-medium text-[#FBF4E5] transition hover:bg-[#03111E]">Request a Free Assessment</Link>
+          <Link to="/get-started" className="dz-cta-button">Request a Free Assessment <ArrowRight size={14}/></Link>
         </div>
         <button ref={menuButtonRef} type="button" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} aria-controls="mobile-primary-navigation" className="p-2 text-[#03111E] xl:hidden" onClick={() => setOpen((o) => !o)}>
           {open ? <X size={22} /> : <Menu size={22} />}
@@ -94,7 +94,7 @@ export function Header() {
             </div>
           </details>
           {AFTER_SERVICES.map((n) => <Link key={n.to} to={n.to} onClick={() => setOpen(false)} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E]">{n.label}</Link>)}
-          <Link to="/get-started" onClick={() => setOpen(false)} className="inline-flex items-center justify-center bg-[#03111E] px-5 py-3 text-sm font-medium text-[#FBF4E5]">Start a Conversation</Link>
+          <Link to="/get-started" onClick={() => setOpen(false)} className="dz-cta-button">Start a Conversation <ArrowRight size={14}/></Link>
         </nav>
       </div>}
     </header>
