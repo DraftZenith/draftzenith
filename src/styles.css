@@ -217,7 +217,8 @@ button > svg.lucide-arrow-up-right {
   flex: none;
   animation: dz-arrow-drift 2.8s ease-in-out infinite;
 }
-.dz-cta-button {
+.dz-cta-button,
+a[href^="/get-started"][class*="min-h-"] {
   display: inline-flex;
   min-height: 48px;
   align-items: center;
@@ -233,12 +234,14 @@ button > svg.lucide-arrow-up-right {
   text-decoration: none;
   transition: background-color .25s ease, color .25s ease, border-color .25s ease;
 }
-.dz-cta-button:hover {
+.dz-cta-button:hover,
+a[href^="/get-started"][class*="min-h-"]:hover {
   border-color: var(--dz-navy);
   background: var(--dz-navy);
   color: var(--dz-ivory);
 }
 .dz-cta-button:focus-visible,
+a[href^="/get-started"][class*="min-h-"]:focus-visible,
 .dz-btn:focus-visible {
   outline: 2px solid var(--dz-gold);
   outline-offset: 4px;
@@ -266,7 +269,8 @@ button > svg.lucide-arrow-up-right {
   color: var(--dz-ivory);
 }
 .dz-btn:not(:has(> svg))::after,
-.dz-cta-button:not(:has(> svg))::after {
+.dz-cta-button:not(:has(> svg))::after,
+a[href^="/get-started"][class*="min-h-"]:not(:has(> svg))::after {
   content: "→";
   display: inline-block;
   font-size: 15px;
