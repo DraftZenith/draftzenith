@@ -86,11 +86,9 @@ export function BookRecommendationPopup() {
               <h2 id="dz-popup-title" className="mx-auto max-w-[410px] text-[34px] font-bold leading-[1.04] tracking-[-0.02em] sm:text-[42px]" style={{ fontFamily: '"Times New Roman", Times, serif', fontWeight: 700 }}>
                 14 Days of Free International Book Recommendations
               </h2>
-              <div 
               <p className="mx-auto max-w-[370px] text-[15px] leading-[1.35] text-[#f1e8d9] sm:text-[16px]">
                 Introduce your book to readers around the world who are interested in its subject and message.
               </p>
-            </div>
 
             <div className="px-5 pb-5 pt-4 sm:px-8 sm:pb-7 sm:pt-5">
               {status === "success" ? (
