@@ -78,7 +78,7 @@ function HomePage() {
                   <img src={index === 6 ? "/dz-home/book-translation-visual.svg" : `/dz-home/service-${["author-branding","pinterest-visibility","book-trailer","book-discovery","media-recognition","ongoing-visibility"][index]}.jpg`} alt="" loading="lazy"/>
                   <span>0{index + 1}</span>
                 </a>
-                <div><h3>{service.category.replace(/ & /g, " and ")}<p>{serviceCopy[service.category]}</p><a href={path} className="dz-link">Explore service <ArrowUpRight size={15}/></a></div>
+                <div><h3>{service.category.replace(/ & /g, " and ")}</h3><p>{serviceCopy[service.category]}</p><a href={path} className="dz-link">Explore service <ArrowUpRight size={15}/></a></div>
               </article>;
             })}
           </div>
