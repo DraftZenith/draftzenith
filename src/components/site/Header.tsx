@@ -43,7 +43,7 @@ export function Header() {
       <div className="container-luxe flex h-[76px] items-center justify-between">
         <Link to="/" onClick={() => setOpen(false)} className="flex items-center gap-3">
           <img src="/draft-zenith-logo.jpg" alt="Draft Zenith" width="48" height="48" className="size-12 shrink-0 rounded-full object-contain" />
-          <span className="flex flex-col leading-none"><span className="font-serif text-lg font-semibold tracking-[0.12em] text-[#03111E]">DRAFT ZENITH</span><span className="mt-1 text-[9px] uppercase tracking-[0.22em] text-[#B8895A]">Author &amp; creative services</span></span>
+          <span className="flex flex-col leading-none"><span className="font-serif text-lg font-semibold tracking-[0.12em] text-[#03111E]">DRAFT ZENITH</span><span className="mt-1 text-[9px] uppercase tracking-[0.22em] text-[#B8895A]">Author support &amp; book reach</span></span>
         </Link>
         <nav aria-label="Main navigation" className="hidden xl:flex items-center gap-4 text-sm 2xl:gap-6">
           {BEFORE_SERVICES.map((n) => <Link key={n.to} to={n.to} activeOptions={{ exact: n.to === "/" }} activeProps={{ className: "text-[#B8895A]" }} className="text-[#03111E] transition-colors hover:text-[#B8895A]">{n.label}</Link>)}
