@@ -21,7 +21,7 @@ export function Footer() {
           <img src="/draft-zenith-logo.jpg" alt="Draft Zenith official logo" width="64" height="64" className="h-14 w-14 rounded-full object-contain" />
           <span className="font-serif text-2xl tracking-tight">Draft Zenith</span>
         </Link>
-        <p className="max-w-sm text-sm leading-[1.85] text-[#FBF4E5]">Author services and creative visibility support for authors and artists. We bring branding, digital presentation, audience discovery and professional outreach together around your goals.</p>
+        <p className="max-w-sm text-sm leading-[1.85] text-[#FBF4E5]">Author support for stronger book presentation, human-led translation and meaningful connections with readers. We bring creative and publishing expertise together around each book's next chapter.</p>
         <Link to="/get-started" className="dz-cta-button">Request an assessment <ArrowUpRight size={14}/></Link>
       </div>
       <div className="md:col-span-1">
@@ -49,7 +49,7 @@ export function Footer() {
     <div className="border-t border-[#B8895A]">
       <div className="container-luxe flex flex-col gap-3 py-5 text-xs text-[#aeada4] sm:flex-row sm:items-center sm:justify-between">
         <p>© 2021 Draft Zenith. All rights reserved.</p>
-        <div className="flex flex-wrap items-center gap-5"><Link to="/privacy" className="transition hover:text-[#DEB580]">Privacy Notice</Link><span>Author services · Book visibility · Creative presence</span></div>
+        <div className="flex flex-wrap items-center gap-5"><Link to="/privacy" className="transition hover:text-[#DEB580]">Privacy Notice</Link><span>Author support · Book presentation · Reader reach</span></div>
       </div>
     </div>
   </footer>;
