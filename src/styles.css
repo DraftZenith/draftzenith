@@ -291,3 +291,28 @@ button[type="submit"] > svg.lucide-arrow-right {
     animation: none;
   }
 }
+
+
+/* White-led visual refresh: clean editorial white with quiet warm-neutral section contrast. */
+:root {
+  --background: #FFFFFF;
+  --foreground: #03111E;
+  --card: #FFFFFF;
+  --card-foreground: #03111E;
+  --popover: #FFFFFF;
+  --popover-foreground: #03111E;
+  --secondary: #F6F4F0;
+  --secondary-foreground: #03111E;
+  --muted: #F6F4F0;
+  --muted-foreground: #536170;
+  --accent: #F1E9DE;
+  --accent-foreground: #03111E;
+  --cream: #FFFFFF;
+  --dz-ivory: #FFFFFF;
+}
+body { background-color: #FFFFFF; }
+.band-sage, .band-clay, .band-blue { background: #F6F4F0; color: #03111E; }
+.band-paper { background: #FFFFFF; color: #03111E; }
+.dz-hero, .dz-intro, .dz-process { background: #FFFFFF; }
+.dz-services, .dz-projects, .dz-faq { background: #F6F4F0; }
+.dz-trust, .dz-dark, .dz-cta { background: #03111E; }
