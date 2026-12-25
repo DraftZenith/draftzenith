@@ -80,11 +80,9 @@ export function BookRecommendationPopup() {
 
             <div className="bg-[#17283b] px-6 pb-6 pt-7 text-center text-[#fffaf1] sm:px-9 sm:pb-7 sm:pt-8">
               <div className="mb-3 flex items-center justify-center gap-3 text-[10px] uppercase tracking-[0.24em] text-[#d7b27f]">
-                <span className="h-px w-8 bg-[#b58a55]" />
                 A Draft Zenith invitation
-                <span className="h-px w-8 bg-[#b58a55]" />
               </div>
-              <p className="mb-1 text-[13px] uppercase tracking-[0.18em] text-[#e5c99f]">Free 14-day offer</p>
+              <p className="mb-1 text-[13px] uppercase tracking-[0.18em] text-[#e5c99f]">Free offer for 14 days</p>
               <h2 id="dz-popup-title" className="mx-auto max-w-[410px] text-[34px] font-bold leading-[1.04] tracking-[-0.02em] sm:text-[42px]" style={{ fontFamily: '"Times New Roman", Times, serif', fontWeight: 700 }}>
                 14 Days of Free International Book Recommendations
               </h2>
