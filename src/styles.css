@@ -285,6 +285,9 @@ button[type="submit"] > svg.lucide-arrow-right {
   button > svg.lucide-arrow-right,
   a > svg.lucide-arrow-up-right,
   button > svg.lucide-arrow-up-right,
+  button > svg.lucide-arrow-right,
+  a > svg.lucide-arrow-up-right,
+  button > svg.lucide-arrow-up-right,
   .dz-btn:not(:has(> svg))::after,
   .dz-cta-button:not(:has(> svg))::after {
     animation: none;
