@@ -22,7 +22,7 @@ export function Footer() {
           <span className="font-serif text-2xl tracking-tight">Draft Zenith</span>
         </Link>
         <p className="max-w-sm text-sm leading-[1.85] text-[#FBF4E5]">Author services and creative visibility support for authors and artists. We bring branding, digital presentation, audience discovery and professional outreach together around your goals.</p>
-        <Link to="/get-started" className="inline-flex items-center gap-2 border border-[#B8895A] px-4 py-3 text-sm text-[#FBF4E5] transition hover:bg-[#B8895A]">Request an assessment <ArrowUpRight size={15}/></Link>
+        <Link to="/get-started" className="dz-cta-button">Request an assessment <ArrowUpRight size={14}/></Link>
       </div>
       <div className="md:col-span-1">
         <h2 className="text-[10px] uppercase tracking-[0.2em] text-[#DEB580]">Explore</h2>
