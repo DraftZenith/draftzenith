@@ -31,7 +31,7 @@ export function AssessmentCta({ title = "Tell us what you want to improve." }: {
             Tell us about your book, what is already in place and where you would like help. We will review your request and discuss sensible next steps.
           </p>
         </div>
-        <Button asChild size="lg" className="shrink-0 bg-[#d9b477] text-[#203a36] hover:bg-[#e8c994]">
+        <Button asChild size="lg" className="dz-cta-button shrink-0">
           <Link to="/get-started">Request an assessment <ArrowRight /></Link>
         </Button>
       </div>
