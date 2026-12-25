@@ -245,8 +245,7 @@ html[dir="rtl"] .dz-note b {
 /* Site-wide CTA treatment inspired by the BookBaby reference:
    long pill silhouette, generous horizontal spacing, and calm button-level
    hover feedback. Existing Draft Zenith color variants remain intact. */
-@layer components {
-  .dz-btn,
+.dz-btn,
   .dz-primary,
   .dz-gold,
   .dz-outline,
@@ -315,7 +314,6 @@ html[dir="rtl"] .dz-note b {
     transform: none;
     animation: none;
   }
-}
 
 @media (max-width: 480px) {
   .dz-btn,
