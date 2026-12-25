@@ -240,3 +240,92 @@ html[dir="rtl"] .dz-note b {
     right: 0;
   }
 }
+
+
+/* Site-wide CTA treatment inspired by the BookBaby reference:
+   long pill silhouette, generous horizontal spacing, and calm button-level
+   hover feedback. Existing Draft Zenith color variants remain intact. */
+@layer components {
+  .dz-btn,
+  .dz-primary,
+  .dz-gold,
+  .dz-outline,
+  a[class*="px-"][class*="bg-"],
+  button[class*="px-"][class*="bg-"] {
+    min-height: 52px;
+    padding: 14px 28px;
+    border-radius: 9999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.25;
+    text-decoration: none;
+    transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease, color .2s ease, border-color .2s ease;
+  }
+
+  .dz-btn:hover,
+  .dz-primary:hover,
+  .dz-gold:hover,
+  .dz-outline:hover,
+  a[class*="px-"][class*="bg-"]:hover,
+  button[class*="px-"][class*="bg-"]:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 7px 18px rgb(3 17 30 / 14%);
+  }
+
+  .dz-primary {
+    background: var(--dz-navy);
+    color: var(--dz-ivory);
+    border: 1px solid var(--dz-navy);
+  }
+
+  .dz-gold {
+    background: var(--dz-gold);
+    color: var(--dz-navy);
+    border: 1px solid var(--dz-gold);
+  }
+
+  .dz-outline {
+    background: transparent;
+    color: var(--dz-navy);
+    border: 1px solid var(--dz-gold);
+  }
+
+  .dz-btn:focus-visible,
+  .dz-primary:focus-visible,
+  .dz-gold:focus-visible,
+  .dz-outline:focus-visible,
+  a[class*="px-"][class*="bg-"]:focus-visible,
+  button[class*="px-"][class*="bg-"]:focus-visible {
+    outline: 3px solid var(--dz-light);
+    outline-offset: 3px;
+  }
+
+  /* Keep icons still: the button itself responds, not a wandering arrow. */
+  .dz-btn svg,
+  .dz-primary svg,
+  .dz-gold svg,
+  .dz-outline svg,
+  a[class*="px-"][class*="bg-"] svg,
+  button[class*="px-"][class*="bg-"] svg {
+    flex: none;
+    transform: none;
+    animation: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .dz-btn,
+  .dz-primary,
+  .dz-gold,
+  .dz-outline,
+  a[class*="px-"][class*="bg-"],
+  button[class*="px-"][class*="bg-"] {
+    min-height: 50px;
+    padding: 13px 22px;
+    max-width: 100%;
+  }
+}
