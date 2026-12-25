@@ -383,3 +383,83 @@ html, body { background: #FFFFFF !important; }
 @media (prefers-reduced-motion: reduce) {
   .dz-conversion-cta svg { animation: none !important; }
 }
+
+
+/* Draft Zenith pill CTAs — BookBaby-inspired proportions and rounded silhouette. */
+:root {
+  --dz-cta-gold: #C49A62;
+  --dz-cta-navy: #071B2B;
+  --dz-cta-cream: #FFFDF9;
+  --dz-cta-red: #A9433D;
+}
+a.dz-btn,
+a.dz-cta-button,
+a.dz-conversion-cta,
+a.dz-conversion-secondary,
+.dz-cta a,
+.dz-actions a {
+  display: inline-flex !important;
+  width: auto !important;
+  min-width: 208px !important;
+  min-height: 56px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 13px !important;
+  border-radius: 9999px !important;
+  padding: 16px 30px !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  line-height: 1.15 !important;
+  letter-spacing: .015em !important;
+  text-decoration: none !important;
+  box-shadow: 0 4px 13px rgba(7,27,43,.12) !important;
+  transition: background-color .25s ease, color .25s ease, border-color .25s ease, transform .25s ease, box-shadow .25s ease !important;
+}
+a.dz-btn.dz-primary,
+a.dz-btn.dz-gold,
+a.dz-cta-button,
+a.dz-conversion-cta,
+.dz-cta a {
+  color: var(--dz-cta-navy) !important;
+  background: var(--dz-cta-gold) !important;
+  border: 1px solid var(--dz-cta-gold) !important;
+}
+a.dz-btn.dz-outline,
+a.dz-conversion-secondary {
+  color: var(--dz-cta-navy) !important;
+  background: var(--dz-cta-cream) !important;
+  border: 1px solid var(--dz-cta-navy) !important;
+  box-shadow: none !important;
+}
+a.dz-btn.dz-primary:hover,
+a.dz-btn.dz-gold:hover,
+a.dz-cta-button:hover,
+a.dz-conversion-cta:hover,
+.dz-cta a:hover {
+  color: #FFFFFF !important;
+  background: var(--dz-cta-navy) !important;
+  border-color: var(--dz-cta-navy) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(7,27,43,.2) !important;
+}
+a.dz-btn.dz-outline:hover,
+a.dz-conversion-secondary:hover {
+  color: #FFFFFF !important;
+  background: var(--dz-cta-navy) !important;
+  border-color: var(--dz-cta-navy) !important;
+}
+a.dz-btn svg,
+a.dz-cta-button svg,
+a.dz-conversion-cta svg,
+.dz-cta a svg {
+  flex: 0 0 auto;
+  transition: transform .3s ease;
+}
+a.dz-btn:hover svg,
+a.dz-cta-button:hover svg,
+a.dz-conversion-cta:hover svg,
+.dz-cta a:hover svg { transform: translateX(4px); }
+@media (max-width: 600px) {
+  .dz-actions { align-items: stretch; }
+  .dz-actions a { width: 100% !important; min-width: 0 !important; }
+}
