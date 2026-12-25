@@ -199,3 +199,90 @@
 /* Official Draft Zenith identity tokens */
 :root{--background:#FBF4E5;--foreground:#03111E;--card:#FFFFFF;--card-foreground:#03111E;--popover:#FFFFFF;--popover-foreground:#03111E;--primary:#B8895A;--primary-foreground:#03111E;--secondary:#FBF4E5;--secondary-foreground:#03111E;--muted:#FBF4E5;--muted-foreground:#344452;--accent:#DEB580;--accent-foreground:#03111E;--border:#B8895A;--input:#B8895A;--ring:#B8895A;--gold:#B8895A;--gold-soft:#DEB580;--cream:#FBF4E5;--ink:#03111E}
 body{font-family:'DM Sans',ui-sans-serif,system-ui,sans-serif}
+
+
+/* Refined Draft Zenith calls to action: restrained BookBaby-inspired motion,
+   using the existing navy, ivory and warm-gold identity. */
+@keyframes dz-arrow-drift {
+  0%, 68%, 100% { transform: translateX(0); }
+  78% { transform: translateX(3px); }
+  88% { transform: translateX(1px); }
+}
+a > svg.lucide-arrow-right,
+button > svg.lucide-arrow-right,
+a > svg.lucide-arrow-up-right,
+button > svg.lucide-arrow-up-right {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  animation: dz-arrow-drift 2.8s ease-in-out infinite;
+}
+.dz-cta-button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 1px solid var(--dz-gold);
+  background: var(--dz-gold);
+  padding: 13px 21px;
+  color: var(--dz-navy);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color .25s ease, color .25s ease, border-color .25s ease;
+}
+.dz-cta-button:hover {
+  border-color: var(--dz-navy);
+  background: var(--dz-navy);
+  color: var(--dz-ivory);
+}
+.dz-cta-button:focus-visible,
+.dz-btn:focus-visible {
+  outline: 2px solid var(--dz-gold);
+  outline-offset: 4px;
+}
+.dz-btn.dz-primary,
+.dz-btn.dz-gold {
+  border: 1px solid var(--dz-gold);
+  background: var(--dz-gold);
+  color: var(--dz-navy);
+  transition: background-color .25s ease, color .25s ease, border-color .25s ease;
+}
+.dz-btn.dz-primary:hover,
+.dz-btn.dz-gold:hover {
+  border-color: var(--dz-navy);
+  background: var(--dz-navy);
+  color: var(--dz-ivory);
+}
+.dz-btn.dz-outline {
+  background: transparent;
+  border: 1px solid var(--dz-gold);
+  transition: background-color .25s ease, color .25s ease;
+}
+.dz-btn.dz-outline:hover {
+  background: var(--dz-navy);
+  color: var(--dz-ivory);
+}
+.dz-btn:not(:has(> svg))::after,
+.dz-cta-button:not(:has(> svg))::after {
+  content: "→";
+  display: inline-block;
+  font-size: 15px;
+  line-height: 1;
+  animation: dz-arrow-drift 2.8s ease-in-out infinite;
+}
+button[type="submit"] > svg.lucide-arrow-right {
+  animation: dz-arrow-drift 2.8s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  a > svg.lucide-arrow-right,
+  button > svg.lucide-arrow-right,
+  a > svg.lucide-arrow-up-right,
+  button > svg.lucide-arrow-up-right,
+  .dz-btn:not(:has(> svg))::after,
+  .dz-cta-button:not(:has(> svg))::after {
+    animation: none;
+  }
+}
