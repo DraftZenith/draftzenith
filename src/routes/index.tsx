@@ -74,11 +74,11 @@ function HomePage() {
             {SERVICES.map((service, index) => {
               const path = service.category === "Book Translation" ? "/book-translation" : `/services/${slug(service.category)}`;
               return <article key={service.category}>
-                <Link to={path as "/book-translation"} className="dz-card-image">
-                  <img src={`/dz-home/service-${["author-branding","pinterest-visibility","book-trailer","book-discovery","media-recognition","ongoing-visibility","book-translation-visual"][index]}.jpg`} alt="" loading="lazy"/>
+                <a href={path} className="dz-card-image">
+                  <img src={index === 6 ? "/dz-home/book-translation-visual.svg" : `/dz-home/service-${["author-branding","pinterest-visibility","book-trailer","book-discovery","media-recognition","ongoing-visibility"][index]}.jpg`} alt="" loading="lazy"/>
                   <span>0{index + 1}</span>
-                </Link>
-                <div><h3>{service.category.replace(/ & /g, " and ")}</h3><p>{serviceCopy[service.category]}</p><Link to={path as "/book-translation"} className="dz-link">Explore service <ArrowUpRight size={15}/></Link></div>
+                </a>
+                <div><h3>{service.category.replace(/ & /g, " and ")}<p>{serviceCopy[service.category]}</p><a href={path} className="dz-link">Explore service <ArrowUpRight size={15}/></a></div>
               </article>;
             })}
           </div>
