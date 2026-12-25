@@ -48,7 +48,7 @@ function ServicesPage() {
               <div className="flex items-center justify-between gap-4"><span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a8752d]">0{index + 1}</span>{startingPrice !== null && <span className="text-xs text-[#596572]">From ${startingPrice}</span>}</div>
               <h3 className="mt-5 font-serif text-2xl text-[#071b2b]">{service.category}</h3>
               <p className="mt-3 max-w-lg text-sm leading-relaxed text-[#596572]">{descriptions[service.category]}</p>
-              <div className="mt-auto pt-6"><Link to={href as "/book-translation"} className="inline-flex items-center gap-2 text-sm font-semibold text-[#071b2b] underline decoration-[#c49a62] underline-offset-4 hover:text-[#a8752d]">Explore service <ArrowUpRight size={15}/></Link></div>
+              <div className="mt-auto pt-6"><a href={href} className="inline-flex items-center gap-2 text-sm font-semibold text-[#071b2b] underline decoration-[#c49a62] underline-offset-4 hover:text-[#a8752d]">Explore service <ArrowUpRight size={15}/></a></div>
             </article>;
           })}
         </div>
