@@ -53,7 +53,7 @@ export function BookRecommendationPopup() {
     setStatus("success");
   }
 
-  const serif: React.CSSProperties = { fontFamily: '"Times New Roman", Times, serif' };
+  const serif: React.CSSProperties = { fontFamily: '"Times New Roman", Times, serif', fontWeight: 500 };
   const field = "w-full rounded-lg border border-[#c9c0b2] bg-white px-3.5 py-2.5 text-[14px] text-[#18283a] outline-none transition placeholder:text-[#8c887f] focus:border-[#a97842] focus:ring-2 focus:ring-[#a97842]/15";
   const label = "mb-1 block text-[12px] font-semibold tracking-wide text-[#29384a]";
 
@@ -67,7 +67,7 @@ export function BookRecommendationPopup() {
           style={serif}
           aria-label="Open free international book recommendation offer"
         >
-          <span className="[writing-mode:vertical-rl] rotate-180">Free 14-day offer</span>
+          <span className="[writing-mode:vertical-rl] rotate-180">Free offer for 14 days</span>
         </button>
       )}
 
@@ -85,10 +85,10 @@ export function BookRecommendationPopup() {
                 <span className="h-px w-8 bg-[#b58a55]" />
               </div>
               <p className="mb-1 text-[13px] uppercase tracking-[0.18em] text-[#e5c99f]">Free 14-day offer</p>
-              <h2 id="dz-popup-title" className="mx-auto max-w-[410px] text-[34px] font-bold leading-[0.99] tracking-[-0.035em] sm:text-[42px]">
+              <h2 id="dz-popup-title" className="mx-auto max-w-[410px] text-[34px] font-bold leading-[1.04] tracking-[-0.02em] sm:text-[42px]" style={{ fontFamily: '"Times New Roman", Times, serif', fontWeight: 700 }}>
                 14 Days of Free International Book Recommendations
               </h2>
-              <div className="mx-auto mb-3 mt-4 h-[2px] w-16 bg-[#b58a55]" />
+              <div 
               <p className="mx-auto max-w-[370px] text-[15px] leading-[1.35] text-[#f1e8d9] sm:text-[16px]">
                 Introduce your book to readers around the world who are interested in its subject and message.
               </p>
@@ -99,7 +99,7 @@ export function BookRecommendationPopup() {
                 <div className="py-7 text-center text-[#17283b]">
                   <CheckCircle2 className="mx-auto mb-3 text-[#9a713e]" size={38} />
                   <h3 className="text-[26px] font-bold">Your request is received.</h3>
-                  <p className="mx-auto mt-2 max-w-sm text-[15px] leading-6 text-[#5c5b56]">Thank you. Our team will review your book and contact you by email about the free 14-day international recommendation campaign.</p>
+                  <p className="mx-auto mt-2 max-w-sm text-[15px] leading-6 text-[#5c5b56]">Thank you. Our team will review your book and contact you by email about the free two-week international book recommendation campaign.</p>
                   <button type="button" onClick={closePopup} className="mt-5 border border-[#17283b] bg-[#17283b] px-7 py-2.5 text-[14px] font-semibold text-white transition hover:bg-[#263c53]">Close</button>
                 </div>
               ) : (
@@ -138,8 +138,8 @@ export function BookRecommendationPopup() {
                     </label>
 
                     {status === "error" && <p role="alert" className="text-[12px] text-red-700">We couldn’t submit your request. Please check the details and try again.</p>}
-                    <button type="submit" disabled={status === "sending"} className="flex w-full items-center justify-center gap-2 bg-[#a97842] px-5 py-3 text-[16px] font-bold text-white shadow-sm transition hover:bg-[#8e6337] disabled:cursor-not-allowed disabled:opacity-60">
-                      {status === "sending" ? <><Loader2 size={16} className="animate-spin" /> Sending…</> : <>Claim My Free 14-Day Campaign <ArrowRight size={17} /></>}
+                    <button type="submit" disabled={status === "sending"} className="dz-cta-button w-full disabled:cursor-not-allowed disabled:opacity-60">
+                      {status === "sending" ? <><Loader2 size={16} className="animate-spin" /> Sending…</> : <>Claim My Free Campaign <ArrowRight size={17} /></>}
                     </button>
                     <p className="text-center text-[10px] text-[#777168]">Free to request. No payment details required.</p>
                   </form>
