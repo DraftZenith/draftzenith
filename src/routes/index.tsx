@@ -7,21 +7,21 @@ import { TeamPortrait } from "@/components/site/TeamPortrait";
 
 export const Route = createFileRoute("/")({
   head: () => ({ meta: [
-    { title: "Draft Zenith | Author Support & Reader Reach" },
-    { name: "description", content: "Professional book presentation, translation and reader-reach support for authors." },
+    { title: "Draft Zenith | Author Support That Moves Books Forward" },
+    { name: "description", content: "Professional book presentation, human-led translation and thoughtful reader-reach support for authors." },
   ] }),
   component: HomePage,
 });
 
 const slug = (value: string) => value.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const serviceCopy: Record<string, string> = {
-  "Author Branding & Digital Presence": "Give your author profile and books a professional online home.",
-  "Pinterest Marketing & Book Visibility": "Reach readers browsing topics and books related to yours.",
-  "Book Trailers & Visual Promotion": "Introduce your book through engaging visual storytelling.",
-  "Book Discovery & Audience Development": "Find relevant readers, communities and places for your book.",
-  "Media & Professional Recognition": "Present your work to relevant publications and professional audiences.",
-  "Ongoing Author Visibility Management": "Keep your author presence active with planned content and support.",
-  "Book Translation": "Bring your book to readers in other languages through human translation.",
+  "Author Branding & Digital Presence": "Build a professional author identity and a clear home for your books.",
+  "Pinterest Marketing & Book Visibility": "Put your book in front of readers exploring subjects and stories like yours.",
+  "Book Trailers & Visual Promotion": "Give readers a compelling visual introduction to your book.",
+  "Book Discovery & Audience Development": "Connect your book with relevant readers, communities and conversations.",
+  "Media & Professional Recognition": "Present your work to suitable publications and professional audiences.",
+  "Ongoing Author Visibility Management": "Keep your author presence active with considered, consistent support.",
+  "Book Translation": "Carry your book's voice into another language through human-led translation.",
 };
 const projectCopy: Record<string, string> = {
   "Women Gone Wild": "Author and book presentation.",
@@ -30,91 +30,94 @@ const projectCopy: Record<string, string> = {
   "Goodreads Discovery": "Book discovery and reader engagement.",
 };
 const faqs = [
-  ["Can I choose just one service?", "Yes. Start with the service that best matches your current priority. You can add other support later."],
+  ["Can I choose just one service?", "Yes. Start with the support that matches your current priority. Other services can be added when they become useful."],
   ["Do you work with published books?", "Yes. We support both published and upcoming books."],
-  ["Can you help with translation?", "Yes. We arrange human-led book translation and can also support the book's introduction to readers in the new language."],
-  ["How do I get started?", "Tell us about your book and what you want to achieve. We'll recommend a suitable scope and confirm the fee before work begins."],
+  ["Can you help with translation?", "Yes. We arrange human-led book translation and can support the book's introduction to readers in the new language."],
+  ["How do I get started?", "Tell us about your book and what you want to achieve. We will review your request and discuss a suitable scope and fee before work begins."],
 ];
 
 function HomePage() {
   return <SiteLayout>
-    <div className="dz-home">
-      <section className="dz-hero">
-        <div className="container-luxe dz-hero-grid">
-          <div>
-            <h1>Give Your Book a Stronger Presence. Reach More Readers.</h1>
-            <p>Draft Zenith helps authors present their books professionally, reach relevant readers and expand into new language markets.</p>
-            <div className="dz-actions">
-              <Link to="/services" className="dz-btn dz-primary dz-conversion-cta">Explore Our Services <ArrowRight size={16}/></Link>
-              <Link to="/get-started" className="dz-btn dz-outline dz-conversion-secondary">Get Your Free Author Assessment</Link>
+    <div className="dz-editorial-home">
+      <section className="ed-hero">
+        <div className="container-luxe ed-hero-grid">
+          <div className="ed-hero-copy">
+            <SectionEyebrow>Author support · Book presentation · Reader reach</SectionEyebrow>
+            <h1>A good book deserves <em>a wider world.</em></h1>
+            <p>We help authors present their books with confidence, reach readers who care about their subject and take their work into new language markets.</p>
+            <div className="ed-actions">
+              <Link to="/get-started" className="ed-button ed-button-primary">Tell us about your book <ArrowRight size={16}/></Link>
+              <Link to="/portfolio" className="ed-text-link">See what we create <ArrowUpRight size={16}/></Link>
             </div>
-            <div className="dz-note">Professional presentation <b/> Reader reach <b/> International support</div>
+            <div className="ed-hero-note"><span>Thoughtful support</span><i/><span>Clear project scopes</span><i/><span>International outlook</span></div>
           </div>
-          <div className="dz-hero-photo">
+          <div className="ed-hero-visual">
             <img src="/dz-home/hero-editorial.jpg" alt="A book and laptop arranged in an editorial workspace"/>
-            <div><small>Draft Zenith</small><strong>Helping good books find their readers.</strong></div>
+            <div className="ed-image-caption"><span>Draft Zenith</span><strong>Helping meaningful books find their readers.</strong></div>
+            <div className="ed-image-index">01 <span>/</span> 04</div>
           </div>
         </div>
       </section>
 
-      <section className="dz-intro">
-        <div className="container-luxe">
-          <div><SectionEyebrow>What we do</SectionEyebrow><h2>Practical Support for Your Book's Next Stage.</h2></div>
-          <div><p>From a stronger Amazon presence to international recommendations, reader engagement and translation, we help move your book forward.</p><Link to="/about" className="dz-link">About Draft Zenith <ArrowUpRight size={16}/></Link></div>
+      <section className="ed-introduction">
+        <div className="container-luxe ed-intro-grid">
+          <div><SectionEyebrow>What we believe</SectionEyebrow><h2>Publishing a book is a milestone. <em>Reaching its readers is the next chapter.</em></h2></div>
+          <div className="ed-intro-copy"><p>A strong book deserves more than a listing online. It needs thoughtful presentation, a clear path to the right readers and the support to grow beyond its first audience.</p><p>That is where Draft Zenith comes in. We bring creative, publishing and reader-engagement capabilities together around the needs of each book.</p><Link to="/about" className="ed-text-link">Get to know Draft Zenith <ArrowUpRight size={16}/></Link></div>
         </div>
       </section>
 
-      <section className="dz-services">
+      <section className="ed-services">
         <div className="container-luxe">
-          <div className="dz-heading">
-            <div><SectionEyebrow>Our services</SectionEyebrow><h2>What Does Your Book Need Next?</h2></div>
-            <p>Choose one service or combine the support that fits your goal.</p>
+          <div className="ed-section-heading"><div><SectionEyebrow>Ways we can help</SectionEyebrow><h2>Give your book the support <em>it needs next.</em></h2></div><p>Choose one area to improve or bring several together around a bigger goal.</p></div>
+          <div className="ed-service-feature">
+            <Link to="/book-translation" className="ed-featured-service">
+              <div className="ed-featured-image"><img src="/dz-home/book-translation-visual.svg" alt="Book translation and language support illustration"/></div>
+              <div className="ed-featured-copy"><span className="ed-number">01 / LANGUAGE</span><h3>Take your book into another language.</h3><p>Human-led translation that respects your voice, meaning and the experience you want readers to have.</p><span className="ed-text-link">Explore book translation <ArrowUpRight size={16}/></span></div>
+            </Link>
+            <div className="ed-service-list">
+              {SERVICES.filter(s => s.category !== "Book Translation").map((service, index) => {
+                const path = `/services/${slug(service.category)}`;
+                return <Link to={path} className="ed-service-row" key={service.category}><span className="ed-number">0{index + 2}</span><span><strong>{service.category.replace(/ & /g, " and ")}</strong><small>{serviceCopy[service.category]}</small></span><ArrowUpRight size={17}/></Link>;
+              })}
+            </div>
           </div>
-          <div className="dz-cards">
-            {SERVICES.map((service, index) => {
-              const path = service.category === "Book Translation" ? "/book-translation" : `/services/${slug(service.category)}`;
-              return <article key={service.category}>
-                <a href={path} className="dz-card-image">
-                  <img src={index === 6 ? "/dz-home/book-translation-visual.svg" : `/dz-home/service-${["author-branding","pinterest-visibility","book-trailer","book-discovery","media-recognition","ongoing-visibility"][index]}.jpg`} alt="" loading="lazy"/>
-                  <span>0{index + 1}</span>
-                </a>
-                <div><h3>{service.category.replace(/ & /g, " and ")}</h3><p>{serviceCopy[service.category]}</p><a href={path} className="dz-link">Explore service <ArrowUpRight size={15}/></a></div>
-              </article>;
-            })}
+          <div className="ed-all-services"><Link to="/services" className="ed-text-link">Explore all services <ArrowRight size={16}/></Link></div>
+        </div>
+      </section>
+
+      <section className="ed-philosophy">
+        <div className="container-luxe ed-philosophy-grid">
+          <div><SectionEyebrow tone="light">The Draft Zenith approach</SectionEyebrow><h2>Good work starts with understanding <em>the book.</em></h2><p>We do not begin with a package and try to fit your book into it. We look at what you have, where you want to go and what kind of support will make a meaningful difference.</p><Link to="/how-it-works" className="ed-light-link">How we work <ArrowUpRight size={16}/></Link></div>
+          <div className="ed-principles">
+            <div><span>01</span><h3>Start with your goal</h3><p>Understand the book, its readers and what you want to achieve.</p></div>
+            <div><span>02</span><h3>Agree the right scope</h3><p>Clear deliverables, pricing and expectations before work begins.</p></div>
+            <div><span>03</span><h3>Build with care</h3><p>Bring the agreed work together with attention to quality and detail.</p></div>
           </div>
-          <div className="mt-10 text-center"><Link to="/services" className="dz-btn dz-primary dz-conversion-cta">View All Services <ArrowRight size={16}/></Link></div>
         </div>
       </section>
 
-      <section className="dz-dark">
-        <div className="container-luxe dz-split">
-          <div><SectionEyebrow tone="light">Why Draft Zenith</SectionEyebrow><h2>One Team. The Right Support for Your Book.</h2><p>We bring creative, publishing and reader-engagement expertise together around the work you need.</p></div>
-          <ul>{["Choose only the services you need","Clear scope and pricing before work begins","Support for local and international audiences"].map((item, index) => <li key={item}><em>0{index + 1}</em>{item}</li>)}</ul>
-        </div>
-      </section>
-
-      <section className="bg-white py-16 text-[#03111E] md:py-20">
-        <div className="container-luxe grid items-center gap-8 lg:grid-cols-[0.8fr_1.2fr]">
-          <div><SectionEyebrow>Meet the team</SectionEyebrow><h2 className="mt-4 font-serif text-4xl leading-tight md:text-5xl">Specialists Working Behind the Scenes.</h2><p className="mt-4 max-w-xl text-sm leading-relaxed text-[#53606b]">Our team brings together the skills needed to present books professionally and connect them with readers.</p><a href="/about#our-team" className="dz-link">Meet the team <ArrowUpRight size={16}/></a></div>
-          <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">{TEAM_MEMBERS.slice(0,4).map(member => <a href="/about#our-team" key={member.name} className="group block min-w-0"><TeamPortrait index={member.portraitIndex} alt={`Portrait of ${member.name}`} className="border border-[#B8895A]/50"/><span className="mt-3 block font-serif text-base">{member.name}</span><span className="mt-1 block text-xs text-[#725337]">{member.title}</span></a>)}</div>
-        </div>
-      </section>
-
-      <section className="dz-projects">
+      <section className="ed-work">
         <div className="container-luxe">
-          <div className="dz-heading"><div><SectionEyebrow>Selected projects</SectionEyebrow><h2>A Look at Our Work.</h2></div><Link to="/portfolio" className="dz-link">View portfolio <ArrowRight size={16}/></Link></div>
-          <div className="dz-project-grid">{PORTFOLIO_PROJECTS.slice(0,4).map((project, index) => <article key={project.name}><div className="dz-project-photo"><img src={`/dz-home/${["portfolio-women-gone-wild.jpg","portfolio-outback-odyssey-discussion.jpg","portfolio-kanfmatic-agency.jpg","portfolio-goodreads-discovery.jpg"][index]}`} alt={project.name} loading="lazy"/></div><div><h3>{project.name}</h3><p>{projectCopy[project.name] ?? project.description}</p>{project.href && <a href={project.href} target="_blank" rel="noopener noreferrer" className="dz-link">View project <ArrowUpRight size={15}/></a>}</div></article>)}</div>
+          <div className="ed-section-heading"><div><SectionEyebrow>Selected work</SectionEyebrow><h2>See the care behind <em>the work.</em></h2></div><Link to="/portfolio" className="ed-text-link">Visit the portfolio <ArrowRight size={16}/></Link></div>
+          <div className="ed-work-grid">{PORTFOLIO_PROJECTS.slice(0,4).map((project, index) => <article className={index === 0 ? "ed-work-card ed-work-card-large" : "ed-work-card"} key={project.name}><a href={project.href ?? "/portfolio"} target={project.href ? "_blank" : undefined} rel={project.href ? "noopener noreferrer" : undefined} className="ed-work-image"><img src={`/dz-home/${["portfolio-women-gone-wild.jpg","portfolio-outback-odyssey-discussion.jpg","portfolio-kanfmatic-agency.jpg","portfolio-goodreads-discovery.jpg"][index]}`} alt={project.name} loading="lazy"/><span>0{index + 1}</span></a><div className="ed-work-meta"><div><h3>{project.name}</h3><p>{projectCopy[project.name] ?? project.description}</p></div>{project.href && <a href={project.href} target="_blank" rel="noopener noreferrer" aria-label={`Open ${project.name}`}><ArrowUpRight size={18}/></a>}</div></article>)}</div>
         </div>
       </section>
 
-      <section className="dz-faq">
-        <div className="container-luxe dz-faq-grid">
-          <div><SectionEyebrow>Questions</SectionEyebrow><h2>Good to Know.</h2><p>Have a question about your book? Tell us about it.</p><Link to="/get-started" className="dz-link">Get started <ArrowRight size={15}/></Link></div>
-          <div>{faqs.map(([question, answer]) => <details className="dz-faq-row" key={question}><summary>{question}</summary><p>{answer}</p></details>)}</div>
+      <section className="ed-team">
+        <div className="container-luxe ed-team-grid">
+          <div className="ed-team-intro"><SectionEyebrow>People behind the work</SectionEyebrow><h2>Specialist skills. <em>One shared purpose.</em></h2><p>Our team brings together creative, publishing and audience-focused skills to help authors move their books forward.</p><Link to="/about" className="ed-text-link">Meet the team <ArrowUpRight size={16}/></Link></div>
+          <div className="ed-team-portraits">{TEAM_MEMBERS.slice(0,4).map(member => <Link to="/about" key={member.name} className="ed-person"><TeamPortrait index={member.portraitIndex} alt={`Portrait of ${member.name}`} className="ed-person-photo"/><strong>{member.name}</strong><span>{member.title}</span></Link>)}</div>
         </div>
       </section>
 
-      <section className="dz-cta"><div className="container-luxe"><SectionEyebrow tone="light">Start here</SectionEyebrow><h2>Let's Give Your Book a Clearer Route to Readers.</h2><p>Tell us about your book and the result you want to achieve.</p><Link to="/get-started" className="dz-btn dz-gold dz-conversion-cta">Get Your Free Author Assessment <ArrowRight size={16}/></Link></div></section>
+      <section className="ed-faq">
+        <div className="container-luxe ed-faq-grid">
+          <div><SectionEyebrow>Before we begin</SectionEyebrow><h2>A few things authors <em>often ask.</em></h2><p>If you have a question about your own book, we would be glad to hear from you.</p><Link to="/get-started" className="ed-text-link">Start a conversation <ArrowRight size={16}/></Link></div>
+          <div>{faqs.map(([question, answer]) => <details className="ed-faq-item" key={question}><summary>{question}<span>+</span></summary><p>{answer}</p></details>)}</div>
+        </div>
+      </section>
+
+      <section className="ed-final-cta"><div className="container-luxe ed-final-inner"><SectionEyebrow tone="light">Your book's next chapter</SectionEyebrow><h2>Let's make the next step <em>count.</em></h2><p>Tell us about your book, what is already in place and where you would like to take it.</p><Link to="/get-started" className="ed-button ed-button-gold">Start a conversation <ArrowRight size={16}/></Link></div></section>
     </div>
   </SiteLayout>;
 }
