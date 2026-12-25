@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { ArrowRight, createFileRoute } from "@tanstack/react-router";
 import { useState, type FormEvent } from "react";
 import { CheckCircle2, LoaderCircle } from "lucide-react";
 import { z } from "zod";
@@ -129,8 +129,8 @@ function GetStartedPage() {
           <div aria-hidden="true" className="absolute -left-[10000px] top-auto h-px w-px overflow-hidden"><label htmlFor="company_website">Company website</label><input id="company_website" name="company_website" type="text" tabIndex={-1} autoComplete="off" /></div>
           <label className="flex items-start gap-3 text-sm leading-relaxed text-muted-foreground"><input type="checkbox" name="consent" required className="mt-1 size-4 shrink-0 accent-primary" /><span>I agree that Draft Zenith may contact me about this assessment request. Please read the <a href={privacyNoticeUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-primary">Privacy Notice</a> before submitting. <span className="text-destructive">*</span></span></label>
           {error && <p role="alert" className="border border-destructive/40 bg-destructive/5 p-3 text-sm text-destructive">{error}</p>}
-          <Button type="submit" size="lg" disabled={busy} className="min-h-12 w-full sm:w-auto">
-            {busy && <LoaderCircle size={16} className="animate-spin" aria-hidden="true" />}{busy ? "Sending request…" : "Submit Assessment Request"}
+          <Button type="submit" size="lg" disabled={busy} className="dz-cta-button min-h-12 w-full sm:w-auto">
+            {busy && <LoaderCircle size={16} className="animate-spin" aria-hidden="true" />}{busy ? "Sending request…" : <>Submit Assessment Request <ArrowRight size={14}/></>}
           </Button>
         </form>}
       </div>
