@@ -79,9 +79,9 @@ export function BookRecommendationPopup() {
             </button>
 
             <div className="bg-[#17283b] px-6 pb-6 pt-7 text-center text-[#fffaf1] sm:px-9 sm:pb-7 sm:pt-8">
-              <div className="mb-3 flex items-center justify-center gap-3 text-[10px] uppercase tracking-[0.24em] text-[#d7b27f]">
+              <p className="mb-3 text-[10px] uppercase tracking-[0.24em] text-[#d7b27f]">
                 A Draft Zenith invitation
-              </div>
+              </p>
               <p className="mb-1 text-[13px] uppercase tracking-[0.18em] text-[#e5c99f]">Free offer for 14 days</p>
               <h2 id="dz-popup-title" className="mx-auto max-w-[410px] text-[34px] font-bold leading-[1.04] tracking-[-0.02em] sm:text-[42px]" style={{ fontFamily: '"Times New Roman", Times, serif', fontWeight: 700 }}>
                 14 Days of Free International Book Recommendations
@@ -89,6 +89,7 @@ export function BookRecommendationPopup() {
               <p className="mx-auto max-w-[370px] text-[15px] leading-[1.35] text-[#f1e8d9] sm:text-[16px]">
                 Introduce your book to readers around the world who are interested in its subject and message.
               </p>
+            </div>
 
             <div className="px-5 pb-5 pt-4 sm:px-8 sm:pb-7 sm:pt-5">
               {status === "success" ? (
@@ -142,7 +143,6 @@ export function BookRecommendationPopup() {
                 </>
               )}
             </div>
-            <div className="h-[5px] bg-[#b58a55]" />
           </div>
         </div>
       )}
