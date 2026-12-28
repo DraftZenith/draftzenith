@@ -28,6 +28,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/book-translation", changefreq: "monthly", priority: "0.9" },
           { path: "/services/book-translation", changefreq: "monthly", priority: "0.5" },
           { path: "/portfolio", changefreq: "monthly", priority: "0.8" },
+          { path: "/portfolio/draft-zenith-graphics", changefreq: "monthly", priority: "0.7" },
           { path: "/how-it-works", changefreq: "monthly", priority: "0.8" },
           { path: "/privacy", changefreq: "monthly", priority: "0.3" },
         ];
