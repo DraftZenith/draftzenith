@@ -1,5 +1,5 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { ArrowUpRight } from "lucide-react";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { SiteLayout, SectionEyebrow } from "@/components/site/Layout";
 import { AgencyPageIntro, AssessmentCta } from "@/components/site/AgencyPage";
 import { PORTFOLIO_PROJECTS } from "@/data/services";
@@ -22,32 +22,33 @@ function PortfolioPage() {
 
     <section id="draft-zenith-graphics" className="bg-[#f2ecdf]">
       <div className="container-luxe py-14 md:py-20">
-        <div className="grid gap-8 lg:grid-cols-[0.72fr_1.28fr] lg:items-end">
+        <div className="grid gap-8 lg:grid-cols-[0.82fr_1.18fr] lg:items-center">
           <div>
             <SectionEyebrow>Draft Zenith Graphics</SectionEyebrow>
-            <h2 className="mt-4 font-serif text-3xl leading-tight md:text-4xl">Thoughtful design. Clear presentation. Professional finish.</h2>
+            <h2 className="mt-4 font-serif text-3xl leading-tight text-[#071b2b] md:text-4xl">Draft Zenith Graphics Mockup</h2>
+            <p className="mt-4 max-w-xl text-sm leading-relaxed text-[#555f59]">A selected visual collection spanning book mockups, cover presentation, educational cards, flashcards, product branding and packaging.</p>
+            <Link to="/portfolio/draft-zenith-graphics" className="mt-7 inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#071b2b] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#159b94]">
+              Explore the graphics portfolio <ArrowRight size={16}/>
+            </Link>
           </div>
-          <div>
-            <p className="max-w-2xl text-sm leading-relaxed text-[#555f59]">A selected collection of visual work across book mockups and presentation, educational cards and flashcards, and coordinated card and product systems. Each example is presented as part of the Draft Zenith Graphics portfolio.</p>
-            <div className="mt-5 flex flex-wrap gap-2 text-xs text-[#5d625a]">
-              <span className="border border-[#d7cbb7] bg-[#fffaf1] px-3 py-2">Book mockups &amp; presentation</span>
-              <span className="border border-[#d7cbb7] bg-[#fffaf1] px-3 py-2">Educational cards &amp; flashcards</span>
-              <span className="border border-[#d7cbb7] bg-[#fffaf1] px-3 py-2">Card systems &amp; product presentation</span>
+          <div className="grid grid-cols-2 gap-3">
+            <div className="bg-[#071b2b] p-6 text-white">
+              <span className="text-[10px] uppercase tracking-[0.2em] text-[#25aaa2]">01 / Books</span>
+              <p className="mt-5 font-serif text-2xl leading-tight">Mockups &amp; presentation</p>
+            </div>
+            <div className="bg-[#159b94] p-6 text-white">
+              <span className="text-[10px] uppercase tracking-[0.2em] text-white/75">02 / Learning</span>
+              <p className="mt-5 font-serif text-2xl leading-tight">Cards &amp; flashcards</p>
+            </div>
+            <div className="bg-[#e7edf0] p-6 text-[#071b2b]">
+              <span className="text-[10px] uppercase tracking-[0.2em] text-[#159b94]">03 / Packaging</span>
+              <p className="mt-5 font-serif text-2xl leading-tight">Product branding</p>
+            </div>
+            <div className="bg-[#172c43] p-6 text-white">
+              <span className="text-[10px] uppercase tracking-[0.2em] text-[#25aaa2]">04 / Systems</span>
+              <p className="mt-5 font-serif text-2xl leading-tight">Layouts &amp; product design</p>
             </div>
           </div>
-        </div>
-        <div className="mt-9 overflow-hidden border border-[#d7cbb7] bg-white shadow-sm">
-          <iframe
-            src="https://www.canva.com/design/DAHekCee4zg/view?embed"
-            title="Draft Zenith Graphics and Branding Portfolio — 9-page visual portfolio"
-            loading="lazy"
-            allowFullScreen
-            className="block h-[760px] w-full md:h-[1050px]"
-          />
-        </div>
-        <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
-          <p className="text-xs leading-relaxed text-[#626660]">Browse all nine pages in the embedded portfolio. The full presentation can also be opened separately.</p>
-          <a href="https://www.canva.com/d/lg9qNvHg4QvT_Pd" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 border-b border-[#a45d47] pb-1 text-sm font-medium text-[#4a302b] hover:text-[#a45d47]">Open full graphics portfolio <ArrowUpRight size={15}/></a>
         </div>
       </div>
     </section>
