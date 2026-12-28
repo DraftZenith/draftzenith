@@ -9,7 +9,6 @@ import {
   Package,
 } from "lucide-react";
 import { SiteLayout, SectionEyebrow } from "@/components/site/Layout";
-import { AssessmentCta } from "@/components/site/AgencyPage";
 
 export const Route = createFileRoute("/portfolio/draft-zenith-graphics")({
   head: () => ({
@@ -205,7 +204,7 @@ function DraftZenithGraphicsPage() {
                 flashcard concepts, packaging examples and the project design approach.
               </p>
               <a
-                href="https://www.canva.com/d/lg9qNvHg4QvT_Pd"
+                href="https://www.canva.com/d/TWvwLDLLDSEMMd9"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-4 inline-flex items-center gap-2 border-b border-[#159b94] pb-1 text-sm font-semibold text-[#071b2b] transition-colors hover:text-[#159b94]"
@@ -274,7 +273,6 @@ function DraftZenithGraphicsPage() {
         </div>
       </section>
 
-      <AssessmentCta title="Have another project you would like us to look at?" />
     </SiteLayout>
   );
 }
