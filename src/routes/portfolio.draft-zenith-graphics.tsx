@@ -82,8 +82,12 @@ const projectSteps = [
 ];
 
 function DraftZenithGraphicsPage() {
+  return <SiteLayout><DraftZenithGraphicsContent /></SiteLayout>;
+}
+
+export function DraftZenithGraphicsContent() {
   return (
-    <SiteLayout>
+    <>
       <section className="overflow-hidden bg-[#071b2b] text-[#fffdf8]">
         <div className="container-luxe pb-16 pt-36 md:pb-20 md:pt-44">
           <Link
@@ -272,6 +276,6 @@ function DraftZenithGraphicsPage() {
         </div>
       </section>
 
-    </SiteLayout>
+    </>
   );
 }
