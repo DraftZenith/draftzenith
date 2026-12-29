@@ -263,13 +263,12 @@ function DraftZenithGraphicsPage() {
               Share your product idea, current materials and intended audience to discuss a suitable design scope.
             </p>
           </div>
-          <Link
-            to="/get-started"
-            search={{ service: "Draft Zenith Graphics" }}
+          <a
+            href="#visual-portfolio"
             className="inline-flex min-h-12 items-center justify-center gap-3 self-start rounded-full bg-[#25aaa2] px-6 py-3 text-sm font-semibold text-[#071b2b] transition-colors hover:bg-[#fffdf8]"
           >
-            Discuss a graphics project <ArrowRight size={16} />
-          </Link>
+            Explore the designs <ArrowRight size={16} />
+          </a>
         </div>
       </section>
 
