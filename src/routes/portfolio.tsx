@@ -3,6 +3,7 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { SiteLayout, SectionEyebrow } from "@/components/site/Layout";
 import { AgencyPageIntro, AssessmentCta } from "@/components/site/AgencyPage";
 import { PORTFOLIO_PROJECTS } from "@/data/services";
+import { DraftZenithGraphicsContent } from "./portfolio.draft-zenith-graphics";
 
 export const Route = createFileRoute("/portfolio")({
   head: () => ({ meta: [
@@ -19,39 +20,12 @@ export const Route = createFileRoute("/portfolio")({
 function PortfolioPage() {
   return <SiteLayout>
     <AgencyPageIntro eyebrow="Selected work" title="Selected project work." description="These examples show campaign design, Pinterest activity and reader discussion from selected projects. Results vary by book, audience and timing." />
+    <div className="container-luxe -mt-5 pb-8">
+      <a href="#draft-zenith-graphics" className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#071b2b] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#159b94]">
+        Explore Draft Zenith Graphics <ArrowRight size={16}/>
+      </a>
+    </div>
 
-    <section id="draft-zenith-graphics" className="bg-[#f2ecdf]">
-      <div className="container-luxe py-14 md:py-20">
-        <div className="grid gap-8 lg:grid-cols-[0.82fr_1.18fr] lg:items-center">
-          <div>
-            <SectionEyebrow>Draft Zenith Graphics</SectionEyebrow>
-            <h2 className="mt-4 font-serif text-3xl leading-tight text-[#071b2b] md:text-4xl">Draft Zenith Graphics Mockup</h2>
-            <p className="mt-4 max-w-xl text-sm leading-relaxed text-[#555f59]">A selected visual collection spanning book mockups, cover presentation, educational cards, flashcards, product branding and packaging.</p>
-            <a href="/portfolio/draft-zenith-graphics#visual-portfolio" className="mt-7 inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#071b2b] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#159b94]">
-              Explore the graphics portfolio <ArrowRight size={16}/>
-            </a>
-          </div>
-          <div className="grid grid-cols-2 gap-3">
-            <div className="bg-[#071b2b] p-6 text-white">
-              <span className="text-[10px] uppercase tracking-[0.2em] text-[#25aaa2]">01 / Books</span>
-              <p className="mt-5 font-serif text-2xl leading-tight">Mockups &amp; presentation</p>
-            </div>
-            <div className="bg-[#159b94] p-6 text-white">
-              <span className="text-[10px] uppercase tracking-[0.2em] text-white/75">02 / Learning</span>
-              <p className="mt-5 font-serif text-2xl leading-tight">Cards &amp; flashcards</p>
-            </div>
-            <div className="bg-[#e7edf0] p-6 text-[#071b2b]">
-              <span className="text-[10px] uppercase tracking-[0.2em] text-[#159b94]">03 / Packaging</span>
-              <p className="mt-5 font-serif text-2xl leading-tight">Product branding</p>
-            </div>
-            <div className="bg-[#172c43] p-6 text-white">
-              <span className="text-[10px] uppercase tracking-[0.2em] text-[#25aaa2]">04 / Systems</span>
-              <p className="mt-5 font-serif text-2xl leading-tight">Layouts &amp; product design</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <section className="bg-[#f2ecdf]">
       <div className="container-luxe grid gap-6 py-14 md:grid-cols-12 md:gap-10 md:py-20">
@@ -146,6 +120,9 @@ function PortfolioPage() {
         </ol>
       </div>
     </section>
+    <div id="draft-zenith-graphics">
+      <DraftZenithGraphicsContent />
+    </div>
     <AssessmentCta title="Have a project you would like us to look at?"/>
   </SiteLayout>;
 }
