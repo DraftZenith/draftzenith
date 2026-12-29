@@ -27,9 +27,9 @@ function PortfolioPage() {
             <SectionEyebrow>Draft Zenith Graphics</SectionEyebrow>
             <h2 className="mt-4 font-serif text-3xl leading-tight text-[#071b2b] md:text-4xl">Draft Zenith Graphics Mockup</h2>
             <p className="mt-4 max-w-xl text-sm leading-relaxed text-[#555f59]">A selected visual collection spanning book mockups, cover presentation, educational cards, flashcards, product branding and packaging.</p>
-            <Link to="/portfolio/draft-zenith-graphics" className="mt-7 inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#071b2b] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#159b94]">
+            <a href="/portfolio/draft-zenith-graphics#visual-portfolio" className="mt-7 inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#071b2b] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#159b94]">
               Explore the graphics portfolio <ArrowRight size={16}/>
-            </Link>
+            </a>
           </div>
           <div className="grid grid-cols-2 gap-3">
             <div className="bg-[#071b2b] p-6 text-white">
