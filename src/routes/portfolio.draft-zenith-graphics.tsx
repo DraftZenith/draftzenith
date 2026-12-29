@@ -2,7 +2,6 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import {
   ArrowLeft,
   ArrowRight,
-  ArrowUpRight,
   BookOpen,
   GraduationCap,
   Layers3,
@@ -204,33 +203,76 @@ export function DraftZenithGraphicsContent() {
             </div>
             <div>
               <p className="max-w-2xl text-sm leading-relaxed text-[#596572]">
-                Browse the complete nine-page presentation, including book mockups, card and
-                flashcard concepts, packaging examples and the project design approach.
+                Browse all nine pages directly below. The graphics are displayed on this page, without opening a Canva viewer or sending visitors away from Draft Zenith.
               </p>
-              <a
-                href="https://www.canva.com/d/TWvwLDLLDSEMMd9"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-4 inline-flex items-center gap-2 border-b border-[#159b94] pb-1 text-sm font-semibold text-[#071b2b] transition-colors hover:text-[#159b94]"
-              >
-                Open the full graphics portfolio <ArrowUpRight size={15} />
-              </a>
             </div>
           </div>
 
-          <div className="mt-9 overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_18px_55px_rgba(7,27,43,0.10)]">
-            <iframe
-              src="https://www.canva.com/design/DAHekCee4zg/view?embed"
-              title="Draft Zenith Graphics Mockup — complete nine-page visual portfolio"
-              loading="lazy"
-              allowFullScreen
-              className="block h-[720px] w-full md:h-[1120px]"
-            />
+          <div className="mt-9 grid gap-5">
+            <figure key="01" className="overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_12px_35px_rgba(7,27,43,0.08)]">
+              <figcaption className="border-b border-[#e5eaec] px-4 py-3">
+                <span className="mr-3 text-xs font-semibold tracking-[0.18em] text-[#159b94]">01</span>
+                <span className="text-sm font-semibold text-[#071b2b]">Draft Zenith Graphics — overview</span>
+              </figcaption>
+              <img src="https://media.canva.com/v2/document-image/hash:701440173/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAACpyD0YOTzTbvpHdJLjSLGU0pYaDq1Z6kEDhz7lMtwtx&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAABvEMorwQmJLLQ557hIPHh8BJElPyrpbTNgZwUF6K1u-&page=1&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Draft Zenith Graphics — overview" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full max-w-[760px] object-contain"/>
+            </figure>
+            <figure key="02" className="overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_12px_35px_rgba(7,27,43,0.08)]">
+              <figcaption className="border-b border-[#e5eaec] px-4 py-3">
+                <span className="mr-3 text-xs font-semibold tracking-[0.18em] text-[#159b94]">02</span>
+                <span className="text-sm font-semibold text-[#071b2b]">Design portfolio</span>
+              </figcaption>
+              <img src="https://media.canva.com/v2/document-image/hash:1176774226/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAADeuzFURPdnbn2XfTR_gl1JZSF3L4fd0lWvqIsygl9eQ&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAKLIM-LKR58CyRkq0lAq6P12utprHL5OQmzoR_xFUBCE&page=2&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Design portfolio" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full max-w-[760px] object-contain"/>
+            </figure>
+            <figure key="03" className="overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_12px_35px_rgba(7,27,43,0.08)]">
+              <figcaption className="border-b border-[#e5eaec] px-4 py-3">
+                <span className="mr-3 text-xs font-semibold tracking-[0.18em] text-[#159b94]">03</span>
+                <span className="text-sm font-semibold text-[#071b2b]">What we do</span>
+              </figcaption>
+              <img src="https://media.canva.com/v2/document-image/hash:-784667545/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAABJ6NqKH0EobOSq4vjOAr8OCNwijPl0qBuvf84T6nzjz&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAF4-3Sin2YI59wCwNVjN9YYIZ7wDUb2KZiTN8tlkvWIP&page=3&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="What we do" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full max-w-[760px] object-contain"/>
+            </figure>
+            <figure key="04" className="overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_12px_35px_rgba(7,27,43,0.08)]">
+              <figcaption className="border-b border-[#e5eaec] px-4 py-3">
+                <span className="mr-3 text-xs font-semibold tracking-[0.18em] text-[#159b94]">04</span>
+                <span className="text-sm font-semibold text-[#071b2b]">Book mockups and presentation</span>
+              </figcaption>
+              <img src="https://media.canva.com/v2/document-image/hash:-201076804/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAAC5Y0Gud-bL2weWxj8tEat6jFo2NU-f23zneMYFjdA3Y&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAGyMQWdyQPinRPqZPv2whDwkYdbn-Py0Cum4ucN-JTj1&page=4&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Book mockups and presentation" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full max-w-[760px] object-contain"/>
+            </figure>
+            <figure key="05" className="overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_12px_35px_rgba(7,27,43,0.08)]">
+              <figcaption className="border-b border-[#e5eaec] px-4 py-3">
+                <span className="mr-3 text-xs font-semibold tracking-[0.18em] text-[#159b94]">05</span>
+                <span className="text-sm font-semibold text-[#071b2b]">Additional book-cover presentation</span>
+              </figcaption>
+              <img src="https://media.canva.com/v2/document-image/hash:-369565589/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAAElCM90z7IRlALY8DCLqckhdsZPqs1rMwnkpGahipn5y&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAJexjQfHivqRPsee3ufxJiCD7zw37SxRTkTbgc30dVCp&page=5&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Additional book-cover presentation" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full max-w-[760px] object-contain"/>
+            </figure>
+            <figure key="06" className="overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_12px_35px_rgba(7,27,43,0.08)]">
+              <figcaption className="border-b border-[#e5eaec] px-4 py-3">
+                <span className="mr-3 text-xs font-semibold tracking-[0.18em] text-[#159b94]">06</span>
+                <span className="text-sm font-semibold text-[#071b2b]">Educational cards and flashcards</span>
+              </figcaption>
+              <img src="https://media.canva.com/v2/document-image/hash:-449530796/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAAFLBiVDZwGjVHHvSCwd7ixJLBXQRICqXjUiLXfCqWJ4f&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAMuEj6UnkDWyTArQXTHLmlgz28AmVoTBoH5H4KFkqNdV&page=6&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Educational cards and flashcards" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full max-w-[760px] object-contain"/>
+            </figure>
+            <figure key="07" className="overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_12px_35px_rgba(7,27,43,0.08)]">
+              <figcaption className="border-b border-[#e5eaec] px-4 py-3">
+                <span className="mr-3 text-xs font-semibold tracking-[0.18em] text-[#159b94]">07</span>
+                <span className="text-sm font-semibold text-[#071b2b]">Vocabulary and alphabet learning cards</span>
+              </figcaption>
+              <img src="https://media.canva.com/v2/document-image/hash:90508610/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAAOv_s12WhOWb-ohtLcovt-2JOdv3sY6hgvudtwVIscZe&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAL4ugiuOg4CoNbDLMQHaJQT2GExZAuxbQX2xrSQ1sgZQ&page=7&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Vocabulary and alphabet learning cards" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full max-w-[760px] object-contain"/>
+            </figure>
+            <figure key="08" className="overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_12px_35px_rgba(7,27,43,0.08)]">
+              <figcaption className="border-b border-[#e5eaec] px-4 py-3">
+                <span className="mr-3 text-xs font-semibold tracking-[0.18em] text-[#159b94]">08</span>
+                <span className="text-sm font-semibold text-[#071b2b]">Card systems and product presentation</span>
+              </figcaption>
+              <img src="https://media.canva.com/v2/document-image/hash:-1300222879/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAAIHkMmB0G8wEYYwMK-bzp9RC5nWGD-uRZgXZwkonQ0Ys&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAABlvkE1gzubcSxCEGuK9qsY7V4iRpxLVaRUaojVr-ZpT&page=8&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Card systems and product presentation" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full max-w-[760px] object-contain"/>
+            </figure>
+            <figure key="09" className="overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_12px_35px_rgba(7,27,43,0.08)]">
+              <figcaption className="border-b border-[#e5eaec] px-4 py-3">
+                <span className="mr-3 text-xs font-semibold tracking-[0.18em] text-[#159b94]">09</span>
+                <span className="text-sm font-semibold text-[#071b2b]">Project approach and delivery</span>
+              </figcaption>
+              <img src="https://media.canva.com/v2/document-image/hash:613565818/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAAELODIvAYF9I_AZjOU-Cp7-__1bE40dGB6tK7WRK6roE&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAOMS-e9ZrpvviGjPOmLh3MUicZhLIEuxosbhuq1UHQ6W&page=9&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Project approach and delivery" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full max-w-[760px] object-contain"/>
+            </figure>
           </div>
-          <p className="mt-4 text-xs leading-relaxed text-[#64717b]">
-            The embedded presentation contains the complete visual sample collection.
-          </p>
-        </div>
       </section>
 
       <section className="bg-white">
