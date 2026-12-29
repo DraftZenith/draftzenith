@@ -141,58 +141,7 @@ export function DraftZenithGraphicsContent() {
             <span>Product presentation</span>
           </div>
         </div>
-      </section>
-
-      <section className="bg-white">
-        <div className="container-luxe py-14 md:py-20">
-          <div className="grid gap-6 md:grid-cols-[0.8fr_1.2fr] md:items-end">
-            <div>
-              <SectionEyebrow>What the portfolio covers</SectionEyebrow>
-              <h2 className="mt-4 max-w-xl font-serif text-3xl leading-tight text-[#071b2b] md:text-4xl">
-                Visual work shaped around the finished product.
-              </h2>
-            </div>
-            <p className="max-w-2xl text-sm leading-relaxed text-[#596572]">
-              The collection brings together presentation concepts for books and educational
-              products. Each area focuses on how the design works as a complete, recognisable
-              product—not only as an isolated graphic.
-            </p>
-          </div>
-
-          <div className="mt-10 grid gap-4 sm:grid-cols-2">
-            {categories.map((category) => {
-              const Icon = category.icon;
-              return (
-                <article
-                  key={category.number}
-                  className="flex h-full flex-col border border-[#e0e7e9] bg-[#f5f8f9] p-6 md:p-7"
-                >
-                  <div className="flex items-start justify-between gap-4">
-                    <span className="font-serif text-3xl text-[#159b94]">{category.number}</span>
-                    <Icon size={23} strokeWidth={1.5} className="text-[#159b94]" />
-                  </div>
-                  <h3 className="mt-5 font-serif text-2xl leading-tight text-[#071b2b]">
-                    {category.title}
-                  </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-[#596572]">
-                    {category.description}
-                  </p>
-                  <ul className="mt-5 space-y-2 border-t border-[#dce5e7] pt-4">
-                    {category.points.map((point) => (
-                      <li key={point} className="flex items-start gap-2 text-xs leading-relaxed text-[#43515d]">
-                        <span className="mt-[6px] size-1.5 shrink-0 rounded-full bg-[#159b94]" />
-                        {point}
-                      </li>
-                    ))}
-                  </ul>
-                </article>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      <section id="visual-portfolio" className="bg-[#eef3f5]">
+      </section><section id="visual-portfolio" className="bg-[#eef3f5]">
         <div className="container-luxe py-14 md:py-20">
           <div className="grid gap-6 md:grid-cols-[0.82fr_1.18fr] md:items-end">
             <div>
@@ -211,17 +160,17 @@ export function DraftZenithGraphicsContent() {
           <div className="mt-10 space-y-14">
           <section className="space-y-4">
             <div className="max-w-3xl">
-              <h3 className="font-serif text-2xl text-[#071b2b] md:text-3xl">Product branding & packaging</h3>
-              <p className="mt-2 text-sm leading-relaxed text-[#596572]">Coordinated visual identity, branded packaging and product presentation.</p>
-            </div>
-            <figure className="overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_12px_35px_rgba(7,27,43,0.08)]"><img src="https://media.canva.com/v2/document-image/hash:1176774226/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAADeuzFURPdnbn2XfTR_gl1JZSF3L4fd0lWvqIsygl9eQ&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAKLIM-LKR58CyRkq0lAq6P12utprHL5OQmzoR_xFUBCE&page=2&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Product branding and packaging design examples" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full object-contain max-w-[900px]"/></figure>
-          </section>
-          <section className="space-y-4">
-            <div className="max-w-3xl">
               <h3 className="font-serif text-2xl text-[#071b2b] md:text-3xl">Book mockups & cover presentation</h3>
               <p className="mt-2 text-sm leading-relaxed text-[#596572]">Hardcover concepts, 3D book views, cover and spine presentation.</p>
             </div>
             <div className="grid gap-5 md:grid-cols-2"><figure className="overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_12px_35px_rgba(7,27,43,0.08)]"><img src="https://media.canva.com/v2/document-image/hash:-201076804/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAAC5Y0Gud-bL2weWxj8tEat6jFo2NU-f23zneMYFjdA3Y&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAGyMQWdyQPinRPqZPv2whDwkYdbn-Py0Cum4ucN-JTj1&page=4&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Book mockups and cover presentation" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full object-contain max-w-[760px]"/></figure><figure className="overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_12px_35px_rgba(7,27,43,0.08)]"><img src="https://media.canva.com/v2/document-image/hash:-369565589/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAAElCM90z7IRlALY8DCLqckhdsZPqs1rMwnkpGahipn5y&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAJexjQfHivqRPsee3ufxJiCD7zw37SxRTkTbgc30dVCp&page=5&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Additional book cover and spine mockups" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full object-contain max-w-[760px]"/></figure></div>
+          </section>
+          <section className="space-y-4">
+            <div className="max-w-3xl">
+              <h3 className="font-serif text-2xl text-[#071b2b] md:text-3xl">Product branding & packaging</h3>
+              <p className="mt-2 text-sm leading-relaxed text-[#596572]">Coordinated visual identity, branded packaging and product presentation.</p>
+            </div>
+            <figure className="overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_12px_35px_rgba(7,27,43,0.08)]"><img src="https://media.canva.com/v2/document-image/hash:1176774226/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAADeuzFURPdnbn2XfTR_gl1JZSF3L4fd0lWvqIsygl9eQ&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAKLIM-LKR58CyRkq0lAq6P12utprHL5OQmzoR_xFUBCE&page=2&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Product branding and packaging design examples" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full object-contain max-w-[900px]"/></figure>
           </section>
           <section className="space-y-4">
             <div className="max-w-3xl">
