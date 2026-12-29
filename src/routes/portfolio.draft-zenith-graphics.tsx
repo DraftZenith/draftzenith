@@ -87,112 +87,45 @@ function DraftZenithGraphicsPage() {
 export function DraftZenithGraphicsContent() {
   return (
     <>
-      <section className="overflow-hidden bg-[#071b2b] text-[#fffdf8]">
-        <div className="container-luxe pb-16 pt-36 md:pb-20 md:pt-44">
-          <Link
-            to="/portfolio"
-            className="inline-flex items-center gap-2 text-sm text-[#d7e2e5] transition-colors hover:text-[#25aaa2]"
-          >
-            <ArrowLeft size={15} /> Back to portfolio
-          </Link>
-
-          <div className="mt-10 grid gap-10 lg:grid-cols-[1.08fr_0.92fr] lg:items-end">
-            <div>
-              <SectionEyebrow tone="light">Draft Zenith Graphics · Selected visual work</SectionEyebrow>
-              <h1 className="mt-5 max-w-3xl font-serif text-4xl leading-[1.08] sm:text-5xl md:text-6xl">
-                Draft Zenith Graphics <span className="text-[#25aaa2]">Mockup</span>
-              </h1>
-              <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#e0e8e8] md:text-lg">
-                Thoughtful design. Clear presentation. Professional finish.
-              </p>
-              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#c2d0d3]">
-                A selected collection of visual samples across book mockups, educational cards,
-                flashcards and coordinated product packaging.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-2 gap-3">
-              <div className="border border-white/15 bg-[#f3f6f7] p-5 text-[#071b2b]">
-                <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#178f89]">01 / Books</span>
-                <p className="mt-4 font-serif text-2xl leading-tight">Cover concepts &amp; 3D views</p>
-                <div className="mt-5 h-1 w-14 bg-[#178f89]" />
-              </div>
-              <div className="border border-white/15 bg-[#178f89] p-5 text-white">
-                <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/75">02 / Learning</span>
-                <p className="mt-4 font-serif text-2xl leading-tight">Cards &amp; flashcards</p>
-                <div className="mt-5 h-1 w-14 bg-white/80" />
-              </div>
-              <div className="border border-white/15 bg-[#172c43] p-5 text-white">
-                <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#65c6bd]">03 / Packaging</span>
-                <p className="mt-4 font-serif text-2xl leading-tight">Product identity &amp; boxes</p>
-                <div className="mt-5 h-1 w-14 bg-[#25aaa2]" />
-              </div>
-              <div className="border border-white/15 bg-[#e9eef1] p-5 text-[#071b2b]">
-                <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#178f89]">04 / Systems</span>
-                <p className="mt-4 font-serif text-2xl leading-tight">Layouts &amp; presentation</p>
-                <div className="mt-5 h-1 w-14 bg-[#178f89]" />
-              </div>
-            </div>
-          </div>
-
-          <div className="mt-10 flex flex-wrap gap-3 text-[11px] uppercase tracking-[0.15em] text-[#d7e2e5]">
-            <span>Book mockups</span><span className="text-[#25aaa2]">•</span>
-            <span>Educational flashcards</span><span className="text-[#25aaa2]">•</span>
-            <span>Product presentation</span>
-          </div>
-        </div>
-      </section><section id="visual-portfolio" className="bg-[#eef3f5]">
+      <section className="bg-[#eef3f5]">
         <div className="container-luxe py-14 md:py-20">
-          <div className="grid gap-6 md:grid-cols-[0.82fr_1.18fr] md:items-end">
-            <div>
-              <SectionEyebrow>Selected visual portfolio</SectionEyebrow>
-              <h2 className="mt-4 font-serif text-3xl leading-tight text-[#071b2b] md:text-4xl">
-                Explore the graphics collection.
-              </h2>
-            </div>
-            <div>
-              <p className="max-w-2xl text-sm leading-relaxed text-[#596572]">
-                Browse all nine pages directly below. The graphics are displayed on this page, without opening a Canva viewer or sending visitors away from Draft Zenith.
-              </p>
-            </div>
+          <div className="mb-12 max-w-3xl">
+            <SectionEyebrow>Draft Zenith Graphics · Selected visual work</SectionEyebrow>
+            <h1 className="mt-4 font-serif text-4xl leading-tight text-[#071b2b] md:text-5xl">Design that brings ideas to life.</h1>
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#596572]">A selection of book mockups, branded products and educational card designs, presented category by category.</p>
           </div>
 
-          <div className="mt-10 space-y-14">
-          <section className="space-y-4">
-            <div className="max-w-3xl">
-              <h3 className="font-serif text-2xl text-[#071b2b] md:text-3xl">Book mockups & cover presentation</h3>
-              <p className="mt-2 text-sm leading-relaxed text-[#596572]">Hardcover concepts, 3D book views, cover and spine presentation.</p>
-            </div>
-            <div className="grid gap-5 md:grid-cols-2"><figure className="overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_12px_35px_rgba(7,27,43,0.08)]"><img src="https://media.canva.com/v2/document-image/hash:-201076804/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAAC5Y0Gud-bL2weWxj8tEat6jFo2NU-f23zneMYFjdA3Y&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAGyMQWdyQPinRPqZPv2whDwkYdbn-Py0Cum4ucN-JTj1&page=4&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Book mockups and cover presentation" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full object-contain max-w-[760px]"/></figure><figure className="overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_12px_35px_rgba(7,27,43,0.08)]"><img src="https://media.canva.com/v2/document-image/hash:-369565589/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAAElCM90z7IRlALY8DCLqckhdsZPqs1rMwnkpGahipn5y&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAJexjQfHivqRPsee3ufxJiCD7zw37SxRTkTbgc30dVCp&page=5&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Additional book cover and spine mockups" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full object-contain max-w-[760px]"/></figure></div>
-          </section>
-          <section className="space-y-4">
-            <div className="max-w-3xl">
-              <h3 className="font-serif text-2xl text-[#071b2b] md:text-3xl">Product branding & packaging</h3>
-              <p className="mt-2 text-sm leading-relaxed text-[#596572]">Coordinated visual identity, branded packaging and product presentation.</p>
-            </div>
-            <figure className="overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_12px_35px_rgba(7,27,43,0.08)]"><img src="https://media.canva.com/v2/document-image/hash:1176774226/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAADeuzFURPdnbn2XfTR_gl1JZSF3L4fd0lWvqIsygl9eQ&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAKLIM-LKR58CyRkq0lAq6P12utprHL5OQmzoR_xFUBCE&page=2&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Product branding and packaging design examples" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full object-contain max-w-[900px]"/></figure>
-          </section>
-          <section className="space-y-4">
-            <div className="max-w-3xl">
-              <h3 className="font-serif text-2xl text-[#071b2b] md:text-3xl">Educational flashcards & learning decks</h3>
-              <p className="mt-2 text-sm leading-relaxed text-[#596572]">Illustrated learning cards, card-deck concepts and packaging for educational products.</p>
-            </div>
-            <figure className="overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_12px_35px_rgba(7,27,43,0.08)]"><img src="https://media.canva.com/v2/document-image/hash:-449530796/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAAFLBiVDZwGjVHHvSCwd7ixJLBXQRICqXjUiLXfCqWJ4f&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAMuEj6UnkDWyTArQXTHLmlgz28AmVoTBoH5H4KFkqNdV&page=6&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Educational flashcards and learning card deck designs" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full object-contain max-w-[900px]"/></figure>
-          </section>
-          <section className="space-y-4">
-            <div className="max-w-3xl">
-              <h3 className="font-serif text-2xl text-[#071b2b] md:text-3xl">Vocabulary & alphabet cards</h3>
-              <p className="mt-2 text-sm leading-relaxed text-[#596572]">Child-friendly illustrated vocabulary cards and alphabet learning sets.</p>
-            </div>
-            <figure className="overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_12px_35px_rgba(7,27,43,0.08)]"><img src="https://media.canva.com/v2/document-image/hash:90508610/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAAOv_s12WhOWb-ohtLcovt-2JOdv3sY6hgvudtwVIscZe&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAL4ugiuOg4CoNbDLMQHaJQT2GExZAuxbQX2xrSQ1sgZQ&page=7&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Vocabulary and alphabet flashcard designs" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full object-contain max-w-[900px]"/></figure>
-          </section>
-          <section className="space-y-4">
-            <div className="max-w-3xl">
-              <h3 className="font-serif text-2xl text-[#071b2b] md:text-3xl">Card systems & product presentation</h3>
-              <p className="mt-2 text-sm leading-relaxed text-[#596572]">Complete card systems, structured layouts and finished product mockups.</p>
-            </div>
-            <figure className="overflow-hidden border border-[#d7e0e3] bg-white shadow-[0_12px_35px_rgba(7,27,43,0.08)]"><img src="https://media.canva.com/v2/document-image/hash:-1300222879/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAAIHkMmB0G8wEYYwMK-bzp9RC5nWGD-uRZgXZwkonQ0Ys&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAABlvkE1gzubcSxCEGuK9qsY7V4iRpxLVaRUaojVr-ZpT&page=8&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Card systems and product presentation designs" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full object-contain max-w-[900px]"/></figure>
-          </section>
+          <div className="space-y-16">
+            <section className="space-y-6">
+              <div className="flex items-baseline gap-4 border-b border-[#cbd7dc] pb-4">
+                <span className="font-serif text-3xl text-[#159b94]">01</span>
+                <div><h2 className="font-serif text-2xl text-[#071b2b] md:text-3xl">Book mockups &amp; cover presentation</h2><p className="mt-2 text-sm text-[#596572]">Hardcover concepts, 3D book views, cover and spine presentation.</p></div>
+              </div>
+              <div className="grid gap-5 md:grid-cols-2">
+                <figure className="overflow-hidden border border-[#d7e0e3] bg-white p-3 shadow-[0_12px_35px_rgba(7,27,43,0.08)]"><img src="https://media.canva.com/v2/document-image/hash:-201076804/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAAC5Y0Gud-bL2weWxj8tEat6jFo2NU-f23zneMYFjdA3Y&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%3A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAGyMQWdyQPinRPqZPv2whDwkYdbn-Py0Cum4ucN-JTj1&page=4&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Book mockup and cover design examples" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full object-contain max-w-[760px]"/></figure>
+                <figure className="overflow-hidden border border-[#d7e0e3] bg-white p-3 shadow-[0_12px_35px_rgba(7,27,43,0.08)]"><img src="https://media.canva.com/v2/document-image/hash:-369565589/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAAElCM90z7IRlALY8DCLqckhdsZPqs1rMwnkpGahipn5y&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%3A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAJexjQfHivqRPsee3ufxJiCD7zw37SxRTkTbgc30dVCp&page=5&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Book cover and spine presentation" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full object-contain max-w-[760px]"/></figure>
+              </div>
+            </section>
+
+            <section className="space-y-6">
+              <div className="flex items-baseline gap-4 border-b border-[#cbd7dc] pb-4"><span className="font-serif text-3xl text-[#159b94]">02</span><div><h2 className="font-serif text-2xl text-[#071b2b] md:text-3xl">Product branding &amp; packaging</h2><p className="mt-2 text-sm text-[#596572]">Distinctive product identity, packaging artwork and coordinated presentation.</p></div></div>
+              <figure className="overflow-hidden border border-[#d7e0e3] bg-white p-3 shadow-[0_12px_35px_rgba(7,27,43,0.08)]"><img src="https://media.canva.com/v2/document-image/hash:1176774226/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAADeuzFURPdnbn2XfTR_gl1JZSF3L4fd0lWvqIsygl9eQ&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%3A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAKLIM-LKR58CyRkq0lAq6P12utprHL5OQmzoR_xFUBCE&page=2&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Product branding and packaging mockups" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full object-contain max-w-[900px]"/></figure>
+            </section>
+
+            <section className="space-y-6">
+              <div className="flex items-baseline gap-4 border-b border-[#cbd7dc] pb-4"><span className="font-serif text-3xl text-[#159b94]">03</span><div><h2 className="font-serif text-2xl text-[#071b2b] md:text-3xl">Educational cards &amp; flashcards</h2><p className="mt-2 text-sm text-[#596572]">Learning decks, illustrated cards and thoughtfully packaged educational sets.</p></div></div>
+              <figure className="overflow-hidden border border-[#d7e0e3] bg-white p-3 shadow-[0_12px_35px_rgba(7,27,43,0.08)]"><img src="https://media.canva.com/v2/document-image/hash:-449530796/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAAFLBiVDZwGjVHHvSCwd7ixJLBXQRICqXjUiLXfCqWJ4f&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%3A01%3A23%20GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAMuEj6UnkDWyTArQXTHLmlgz28AmVoTBoH5H4KFkqNdV&page=6&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Educational card and flashcard designs" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full object-contain max-w-[900px]"/></figure>
+            </section>
+
+            <section className="space-y-6">
+              <div className="flex items-baseline gap-4 border-b border-[#cbd7dc] pb-4"><span className="font-serif text-3xl text-[#159b94]">04</span><div><h2 className="font-serif text-2xl text-[#071b2b] md:text-3xl">Vocabulary &amp; alphabet cards</h2><p className="mt-2 text-sm text-[#596572]">Illustrated vocabulary and alphabet learning cards for young learners.</p></div></div>
+              <figure className="overflow-hidden border border-[#d7e0e3] bg-white p-3 shadow-[0_12px_35px_rgba(7,27,43,0.08)]"><img src="https://media.canva.com/v2/document-image/hash:90508610/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAAOv_s12WhOWb-ohtLcovt-2JOdv3sY6hgvudtwVIscZe&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%3A01%3A23%20GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAL4ugiuOg4CoNbDLMQHaJQT2GExZAuxbQX2xrSQ1sgZQ&page=7&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Vocabulary and alphabet card examples" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full object-contain max-w-[900px]"/></figure>
+            </section>
+
+            <section className="space-y-6">
+              <div className="flex items-baseline gap-4 border-b border-[#cbd7dc] pb-4"><span className="font-serif text-3xl text-[#159b94]">05</span><div><h2 className="font-serif text-2xl text-[#071b2b] md:text-3xl">Card systems &amp; product presentation</h2><p className="mt-2 text-sm text-[#596572]">Complete deck concepts, information layouts and finished product mockups.</p></div></div>
+              <figure className="overflow-hidden border border-[#d7e0e3] bg-white p-3 shadow-[0_12px_35px_rgba(7,27,43,0.08)]"><img src="https://media.canva.com/v2/document-image/hash:-1300222879/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAAIHkMmB0G8wEYYwMK-bzp9RC5nWGD-uRZgXZwkonQ0Ys&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%3A01%3A23%20GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAABlvkE1gzubcSxCEGuK9qsY7V4iRpxLVaRUaojVr-ZpT&page=8&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Card systems and product presentation designs" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full object-contain max-w-[900px]"/></figure>
+            </section>
           </div>
         </div>
       </section>
@@ -220,25 +153,7 @@ export function DraftZenithGraphicsContent() {
         </div>
       </section>
 
-      <section className="bg-[#071b2b] text-white">
-        <div className="container-luxe flex flex-col gap-6 py-12 md:flex-row md:items-center md:justify-between md:py-16">
-          <div>
-            <SectionEyebrow tone="light">Draft Zenith Graphics</SectionEyebrow>
-            <h2 className="mt-3 max-w-2xl font-serif text-3xl leading-tight md:text-4xl">
-              Let’s build something clear, useful and memorable.
-            </h2>
-            <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#c2d0d3]">
-              Share your product idea, current materials and intended audience to discuss a suitable design scope.
-            </p>
-          </div>
-          <a
-            href="#visual-portfolio"
-            className="inline-flex min-h-12 items-center justify-center gap-3 self-start rounded-full bg-[#25aaa2] px-6 py-3 text-sm font-semibold text-[#071b2b] transition-colors hover:bg-[#fffdf8]"
-          >
-            Explore the designs <ArrowRight size={16} />
-          </a>
-        </div>
-      </section>
+
 
     </>
   );
