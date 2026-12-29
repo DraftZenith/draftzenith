@@ -273,6 +273,7 @@ export function DraftZenithGraphicsContent() {
               <img src="https://media.canva.com/v2/document-image/hash:613565818/height:508/id:DAHekCee4zg/type:B/width:393?brand=BAHS_M-AB9Y&csig=AAAAAAAAAAAAAAAAAAAAAELODIvAYF9I_AZjOU-Cp7-__1bE40dGB6tK7WRK6roE&exp=1798525981&fallback=https%3A%2F%2Fs3.amazonaws.com%2Fstatic.canva.com%2Fdefault_thumbnail.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Credential%3DAKIAQYCGKMUH3A453UCI%252F20261228%252Fus-east-1%252Fs3%252Faws4_request%26X-Amz-Date%3D20261228T192734Z%26X-Amz-Expires%3D38029%26X-Amz-Signature%3D7df8a1d07fb8fcba597d9d666d75171d78b4fb21b1d99b7cd245b0871cebee56%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DTue%252C%252029%2520Dec%25202026%252006%253A01%253A23%2520GMT&fallbackstale=T&osig=AAAAAAAAAAAAAAAAAAAAAOMS-e9ZrpvviGjPOmLh3MUicZhLIEuxosbhuq1UHQ6W&page=9&signed=brand%2Cfallback%2Cfallbackstale%2Cpage%2Cversion&signer=document-rpc&version=1" alt="Project approach and delivery" width="393" height="508" loading="lazy" decoding="async" className="mx-auto block h-auto w-full max-w-[760px] object-contain"/>
             </figure>
           </div>
+        </div>
       </section>
 
       <section className="bg-white">
