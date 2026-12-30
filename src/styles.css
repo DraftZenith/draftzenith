@@ -549,3 +549,51 @@ a.dz-conversion-cta:hover svg,
   .dz-hero-story-copy > p { font-size: 15px; }
   .dz-hero-art-credit { right: 18px; bottom: 16px; font-size: 8px; }
 }
+
+
+/* Reliable hero artwork layer: keep the illustration visible even when legacy
+   white-section background overrides are applied later in the stylesheet. */
+.dz-hero-story {
+  isolation: isolate;
+  background-color: #061a2d !important;
+  background-image: none !important;
+}
+.dz-hero-story > .dz-hero-art {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center center;
+  pointer-events: none;
+}
+.dz-hero-story > .dz-hero-art-overlay {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, rgba(3,17,30,.99) 0%, rgba(3,17,30,.94) 30%, rgba(3,17,30,.70) 47%, rgba(3,17,30,.10) 78%);
+}
+.dz-hero-story .dz-hero-story-grid,
+.dz-hero-story .dz-hero-art-credit {
+  position: relative;
+  z-index: 2;
+}
+@media (max-width: 900px) {
+  .dz-hero-story > .dz-hero-art { object-position: 66% center; }
+  .dz-hero-story > .dz-hero-art-overlay {
+    background: linear-gradient(90deg, rgba(3,17,30,.98) 0%, rgba(3,17,30,.89) 42%, rgba(3,17,30,.48) 100%);
+  }
+}
+@media (max-width: 600px) {
+  .dz-hero-story > .dz-hero-art {
+    object-position: 74% center;
+    opacity: .92;
+  }
+  .dz-hero-story > .dz-hero-art-overlay {
+    background: linear-gradient(90deg, rgba(3,17,30,.96) 0%, rgba(3,17,30,.84) 58%, rgba(3,17,30,.58) 100%);
+  }
+}
