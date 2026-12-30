@@ -21,6 +21,65 @@ function PortfolioPage() {
     <AgencyPageIntro eyebrow="Selected work" title="Selected project work." description="These examples show campaign design, Pinterest activity and reader discussion from selected projects. Results vary by book, audience and timing." />
 
     <section className="bg-[#f2ecdf]">
+      <div className="container-luxe py-14 md:py-20">
+        <div className="mb-9 max-w-3xl">
+          <SectionEyebrow>Books &amp; digital projects</SectionEyebrow>
+          <h2 className="mt-4 font-serif text-3xl leading-tight text-[#203a36] md:text-5xl">A closer look at selected work.</h2>
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#5b625b]">Explore selected books, reader-engagement examples and website projects. Each preview links to the relevant book discussion or live project where available.</p>
+        </div>
+        <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          <article className="group overflow-hidden border border-[#ded4c4] bg-[#fffaf1] shadow-sm">
+            <a href="https://www.goodreads.com/topic/show/24779734-the-land-doesn-t-know-you-how-do-you-learn-to-belong" target="_blank" rel="noopener noreferrer" className="flex h-72 items-center justify-center bg-[#e8dfd0] p-5">
+              <img src="https://static.wixstatic.com/media/eb7cff_d2d84344ddd7452697cc6bf34bb6a36e~mv2.png/v1/fill/w_980%2Ch_647%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_auto/eb7cff_d2d84344ddd7452697cc6bf34bb6a36e~mv2.png" alt="Outback Odyssey by Paul Rushworth-Brown book cover artwork" loading="lazy" decoding="async" className="max-h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]"/>
+            </a>
+            <div className="p-5">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#a45d47]">Reader discussion · Pinterest</p>
+              <h3 className="mt-2 font-serif text-2xl text-[#203a36]">Outback Odyssey</h3>
+              <p className="mt-2 text-xs text-[#6a6b63]">Paul Rushworth-Brown</p>
+              <p className="mt-3 text-sm leading-relaxed text-[#5b625b]">Book-focused reader discussion exploring migration, identity and belonging, supported by Pinterest distribution.</p>
+              <a href="https://www.goodreads.com/topic/show/24779734-the-land-doesn-t-know-you-how-do-you-learn-to-belong" target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center gap-2 border-b border-[#607961] pb-1 text-sm font-medium text-[#263d36]">View reader discussion <ArrowUpRight size={14}/></a>
+            </div>
+          </article>
+
+          <article className="group overflow-hidden border border-[#ded4c4] bg-[#fffaf1] shadow-sm">
+            <a href="https://women-gone-wild-reader-experience.pages.dev" target="_blank" rel="noopener noreferrer" className="flex h-72 items-center justify-center overflow-hidden bg-[#f4ece7] p-3">
+              <img src="/dz-home/portfolio-women-gone-wild.jpg" alt="Women Gone WILD book and reader-experience website preview, with the book cover prominently displayed" loading="lazy" decoding="async" className="max-h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]"/>
+            </a>
+            <div className="p-5">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#a45d47]">Book presentation · Reader experience</p>
+              <h3 className="mt-2 font-serif text-2xl text-[#203a36]">Women Gone WILD</h3>
+              <p className="mt-3 text-sm leading-relaxed text-[#5b625b]">A dedicated book experience presenting the title, its message and a clear route for readers to explore it.</p>
+              <a href="https://women-gone-wild-reader-experience.pages.dev" target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center gap-2 border-b border-[#607961] pb-1 text-sm font-medium text-[#263d36]">View book experience <ArrowUpRight size={14}/></a>
+            </div>
+          </article>
+
+          <article className="group overflow-hidden border border-[#ded4c4] bg-[#fffaf1] shadow-sm">
+            <a href="https://kanfmaticagency.online" target="_blank" rel="noopener noreferrer" className="flex h-72 items-center justify-center overflow-hidden bg-[#e6edf5] p-3">
+              <img src="/dz-home/portfolio-kanfmatic-agency.jpg" alt="Kanfmatic Agency website homepage preview" loading="lazy" decoding="async" className="max-h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]"/>
+            </a>
+            <div className="p-5">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#a45d47]">Website design · Digital presentation</p>
+              <h3 className="mt-2 font-serif text-2xl text-[#203a36]">Kanfmatic Agency</h3>
+              <p className="mt-3 text-sm leading-relaxed text-[#5b625b]">A live agency website preview showing the brand presentation, service structure and digital experience.</p>
+              <a href="https://kanfmaticagency.online" target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center gap-2 border-b border-[#607961] pb-1 text-sm font-medium text-[#263d36]">Visit live website <ArrowUpRight size={14}/></a>
+            </div>
+          </article>
+
+          <article className="group overflow-hidden border border-[#ded4c4] bg-[#fffaf1] shadow-sm">
+            <div className="flex h-72 items-center justify-center overflow-hidden bg-white p-3">
+              <img src="/dz-home/portfolio-goodreads-discovery.jpg" alt="Goodreads Listopia screenshot showing Lead by Legendary Example in a leadership books list" loading="lazy" decoding="async" className="max-h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]"/>
+            </div>
+            <div className="p-5">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#a45d47]">Goodreads · Book discovery</p>
+              <h3 className="mt-2 font-serif text-2xl text-[#203a36]">Lead by Legendary Example</h3>
+              <p className="mt-3 text-sm leading-relaxed text-[#5b625b]">A book-discovery example showing the title presented within a relevant Goodreads leadership list.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section className="bg-[#f2ecdf]">
       <div className="container-luxe grid gap-6 py-14 md:grid-cols-12 md:gap-10 md:py-20">
         <div className="md:col-span-4"><SectionEyebrow>Pinterest campaign</SectionEyebrow><h2 className="mt-4 font-serif text-3xl md:text-4xl">Outback Odyssey</h2><p className="mt-3 text-sm text-[#65675f]">Paul Rushworth-Brown</p></div>
         <div className="md:col-span-8">
