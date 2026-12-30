@@ -2,7 +2,6 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ArrowUpRight } from "lucide-react";
 import { SiteLayout, SectionEyebrow } from "@/components/site/Layout";
 import { AgencyPageIntro, AssessmentCta } from "@/components/site/AgencyPage";
-import { PORTFOLIO_PROJECTS } from "@/data/services";
 
 export const Route = createFileRoute("/portfolio")({
   head: () => ({ meta: [
@@ -162,14 +161,18 @@ function PortfolioPage() {
 
     <section className="bg-[#f1dfd5]">
       <div className="container-luxe py-14 md:py-20">
-        <div className="mb-8"><SectionEyebrow>Other projects</SectionEyebrow><h2 className="mt-3 font-serif text-3xl md:text-4xl">More projects.</h2></div>
-        <ol className="border-t border-[#d6b9aa]">
-          {PORTFOLIO_PROJECTS.map((project,i)=><li key={project.name} className="grid gap-3 border-b border-[#d6b9aa] py-6 sm:grid-cols-[4rem_1fr_auto] sm:items-center sm:gap-6">
-            <span className="font-serif text-2xl text-[#a45d47]">0{i+1}</span>
-            <div><h3 className="font-serif text-2xl md:text-3xl">{project.name}</h3><p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#715b53]">{project.description}</p></div>
-            {project.href && <a href={project.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 justify-self-start text-sm font-medium text-[#4a302b] underline underline-offset-4 hover:text-[#a45d47] sm:justify-self-end">Open project <ArrowUpRight size={15}/></a>}
-          </li>)}
-        </ol>
+        <div className="grid gap-6 md:grid-cols-[0.8fr_1.2fr] md:items-start">
+          <div className="border border-[#d6b9aa] bg-[#fffaf1] p-6">
+            <SectionEyebrow>Goodreads · Reader discovery</SectionEyebrow>
+            <h2 className="mt-4 font-serif text-3xl leading-tight text-[#203a36] md:text-4xl">Goodreads Reader Discovery</h2>
+            <p className="mt-3 text-sm leading-relaxed text-[#5b625b]">We researched relevant Goodreads discovery opportunities and developed reader-engagement activity to help books appear in contexts where readers are already exploring related subjects and titles.</p>
+            <p className="mt-3 text-sm leading-relaxed text-[#5b625b]">The project brings together relevant list research, book presentation and discussion-led engagement, giving readers a clearer opportunity to encounter the work and explore it further.</p>
+            <a href="https://robert-henry-reader-engagement.pages.dev" target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-2 border-b border-[#607961] pb-1 text-sm font-medium text-[#263d36] hover:text-[#607961]">View reader-engagement project <ArrowUpRight size={15}/></a>
+          </div>
+          <a href="https://robert-henry-reader-engagement.pages.dev" target="_blank" rel="noopener noreferrer" className="group flex min-h-64 items-center justify-center overflow-hidden border border-[#d6b9aa] bg-white p-4">
+            <img src="/dz-home/portfolio-goodreads-discovery.jpg" alt="Goodreads reader discovery project screenshot showing a book in a relevant leadership list" loading="lazy" decoding="async" className="max-h-[420px] w-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"/>
+          </a>
+        </div>
       </div>
     </section>
     <AssessmentCta title="Have a project you would like us to look at?"/>
