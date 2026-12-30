@@ -40,6 +40,8 @@ function HomePage() {
   return <SiteLayout>
     <div className="dz-home">
       <section className="dz-hero dz-hero-story">
+        <img className="dz-hero-art" src="/dz-home/hero-author-reader.svg" alt="" aria-hidden="true" fetchPriority="high" />
+        <div className="dz-hero-art-overlay" aria-hidden="true" />
         <div className="container-luxe dz-hero-grid dz-hero-story-grid">
           <div className="dz-hero-story-copy">
             <span className="dz-hero-kicker">BOOKS · READERS · GLOBAL REACH</span>
