@@ -463,3 +463,89 @@ a.dz-conversion-cta:hover svg,
   .dz-actions { align-items: stretch; }
   .dz-actions a { width: 100% !important; min-width: 0 !important; }
 }
+
+
+/* Full-bleed illustrated homepage hero */
+.dz-hero-story {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: min(790px, calc(100svh - 72px));
+  padding: 118px 0 92px;
+  overflow: hidden;
+  color: #fff;
+  background-color: #061a2d;
+  background-image:
+    linear-gradient(90deg, rgba(3,17,30,.99) 0%, rgba(3,17,30,.94) 30%, rgba(3,17,30,.70) 47%, rgba(3,17,30,.10) 78%),
+    url("/dz-home/hero-author-reader.svg");
+  background-size: cover;
+  background-position: center center;
+}
+.dz-hero-story-grid { display: block; width: 100%; }
+.dz-hero-story-copy { max-width: 650px; position: relative; z-index: 1; }
+.dz-hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #f2cc91;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .19em;
+}
+.dz-hero-story h1 {
+  max-width: 660px;
+  margin: 22px 0;
+  color: #fff;
+  font-size: clamp(44px, 5.5vw, 76px);
+  line-height: 1.02;
+  text-wrap: balance;
+}
+.dz-hero-story-copy > p {
+  max-width: 570px;
+  color: rgba(255,255,255,.86);
+  font-size: 16px;
+  line-height: 1.85;
+}
+.dz-hero-story .dz-primary {
+  background: #f0c98e !important;
+  color: #071b2b !important;
+  border: 1px solid #f0c98e !important;
+}
+.dz-hero-story .dz-outline {
+  color: #fff !important;
+  border: 1px solid rgba(255,255,255,.72) !important;
+  background: rgba(3,17,30,.25) !important;
+}
+.dz-hero-story .dz-note { color: rgba(255,255,255,.76); }
+.dz-hero-story .dz-note b { background: #f0c98e; }
+.dz-hero-art-credit {
+  position: absolute;
+  right: max(24px, calc((100vw - 1280px) / 2 + 40px));
+  bottom: 24px;
+  color: rgba(255,255,255,.66);
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+@media (max-width: 900px) {
+  .dz-hero-story {
+    min-height: 720px;
+    background-position: 60% center;
+    background-image:
+      linear-gradient(90deg, rgba(3,17,30,.98) 0%, rgba(3,17,30,.89) 42%, rgba(3,17,30,.48) 100%),
+      url("/dz-home/hero-author-reader.svg");
+  }
+}
+@media (max-width: 600px) {
+  .dz-hero-story {
+    min-height: 760px;
+    padding: 116px 0 76px;
+    background-position: 58% center;
+    background-image:
+      linear-gradient(90deg, rgba(3,17,30,.96) 0%, rgba(3,17,30,.84) 58%, rgba(3,17,30,.58) 100%),
+      url("/dz-home/hero-author-reader.svg");
+  }
+  .dz-hero-story h1 { font-size: clamp(40px, 11vw, 52px); }
+  .dz-hero-story-copy > p { font-size: 15px; }
+  .dz-hero-art-credit { right: 18px; bottom: 16px; font-size: 8px; }
+}
