@@ -39,22 +39,33 @@ const faqs = [
 function HomePage() {
   return <SiteLayout>
     <div className="dz-home">
-      <section className="dz-hero dz-hero-story">
-        <img className="dz-hero-art" src="/dz-home/hero-author-reader.svg" alt="" aria-hidden="true" fetchPriority="high" />
-        <div className="dz-hero-art-overlay" aria-hidden="true" />
+      <section className="dz-hero dz-hero-story dz-hero-book">
+        <div className="dz-book-scene" aria-hidden="true">
+          <div className="dz-book-glow" />
+          <div className="dz-book-shadow" />
+          <div className="dz-open-book">
+            <div className="dz-book-cover dz-book-cover-back" />
+            <div className="dz-book-pages dz-book-pages-left" />
+            <div className="dz-book-pages dz-book-pages-right" />
+            <div className="dz-book-spine" />
+            <div className="dz-book-sheet dz-book-sheet-1" />
+            <div className="dz-book-sheet dz-book-sheet-2" />
+            <div className="dz-book-sheet dz-book-sheet-3" />
+            <div className="dz-book-sheet dz-book-sheet-4" />
+            <div className="dz-book-sheet dz-book-sheet-5" />
+            <div className="dz-book-cover dz-book-cover-front" />
+          </div>
+        </div>
         <div className="container-luxe dz-hero-grid dz-hero-story-grid">
           <div className="dz-hero-story-copy">
-            <span className="dz-hero-kicker">BOOKS · READERS · GLOBAL REACH</span>
             <h1>Give Your Book a Stronger Presence. Reach More Readers.</h1>
             <p>Draft Zenith helps authors present their books professionally, connect with relevant readers and expand into new language markets.</p>
             <div className="dz-actions">
               <Link to="/services" className="dz-btn dz-primary dz-conversion-cta">Explore Our Services <ArrowRight size={16}/></Link>
               <Link to="/get-started" className="dz-btn dz-outline dz-conversion-secondary">Get Your Free Author Assessment</Link>
             </div>
-            <div className="dz-note">Professional presentation <b/> Reader reach <b/> International support</div>
           </div>
         </div>
-        <span className="dz-hero-art-credit" aria-hidden="true">A stronger journey from author to reader</span>
       </section>
 
       <section className="dz-intro">
