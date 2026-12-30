@@ -19,7 +19,11 @@ function Metric({ value, label }: { value: string; label: string }) {
   return <div className="bg-[#fffaf1] p-4 md:p-5"><p className="font-serif text-3xl text-[#a45d47] tabular-nums md:text-4xl">{value}</p><p className="mt-2 text-xs leading-relaxed text-[#626660]">{label}</p></div>;
 }
 
-function ServiceRibbon({ children }: { children: string }) {\n  return <div className="relative inline-flex min-w-[230px] items-center bg-primary px-6 py-3 pr-12 text-sm font-semibold uppercase tracking-[0.12em] text-white [clip-path:polygon(0_0,calc(100%-22px)_0,100%_50%,calc(100%-22px)_100%,0_100%)]">{children}</div>;\n}\n\nfunction EvidenceImage({ src, alt, className = "" }: { src: string; alt: string; className?: string }) {
+function ServiceRibbon({ children }: { children: string }) {
+  return <div className="relative inline-flex min-w-[230px] items-center bg-primary px-6 py-3 pr-12 text-sm font-semibold uppercase tracking-[0.12em] text-white [clip-path:polygon(0_0,calc(100%-22px)_0,100%_50%,calc(100%-22px)_100%,0_100%)]">{children}</div>;
+}
+
+function EvidenceImage({ src, alt, className = "" }: { src: string; alt: string; className?: string }) {
   return <figure className={`mt-7 overflow-hidden border border-[#ded4c4] bg-white p-3 md:p-5 ${className}`}><img src={src} alt={alt} loading="lazy" decoding="async" className="block h-auto max-h-[620px] w-full object-contain"/></figure>;
 }
 
