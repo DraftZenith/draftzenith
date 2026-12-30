@@ -23,6 +23,16 @@ function EvidenceImage({ src, alt, className = "" }: { src: string; alt: string;
   return <figure className={`mt-7 overflow-hidden border border-[#ded4c4] bg-white p-3 md:p-5 ${className}`}><img src={src} alt={alt} loading="lazy" decoding="async" className="block h-auto max-h-[620px] w-full object-contain"/></figure>;
 }
 
+function BookMockup({ src, alt, title }: { src: string; alt: string; title: string }) {
+  return <div className="my-6 flex min-h-[260px] items-center justify-center overflow-hidden rounded-sm bg-gradient-to-br from-[#e8e0d2] via-[#f8f4eb] to-[#d6cbbb] px-6 py-8">
+    <div className="relative w-[min(230px,72%)] -rotate-2 transition-transform duration-500 hover:rotate-0 hover:scale-[1.03]">
+      <div className="absolute -left-3 top-2 h-[98%] w-4 -skew-y-2 rounded-l-sm bg-[#a9a092] shadow-inner"/>
+      <img src={src} alt={alt} loading="lazy" decoding="async" className="relative z-10 block max-h-[340px] w-full rounded-r-sm object-contain shadow-[12px_18px_24px_rgba(36,30,22,0.28)]"/>
+      <p className="mt-4 text-center font-serif text-sm tracking-wide text-[#45524a]">{title}</p>
+    </div>
+  </div>;
+}
+
 function PortfolioPage() {
   return <SiteLayout>
     <AgencyPageIntro eyebrow="Selected work" title="Selected project work." description="A selection of book campaigns and digital projects, with the work, recorded activity and supporting examples presented together. Figures are snapshots from specific campaigns, not promises of future results." />
@@ -41,23 +51,28 @@ function PortfolioPage() {
             </div>
           </div>
           <div>
-            <div className="grid grid-cols-2 gap-px bg-[#d7cbb7] sm:grid-cols-4">
-              <Metric value="~24" label="Goodreads discussion comments shown"/>
-              <Metric value="~5" label="Readers expressing interest"/>
+            <div className="border-b border-[#cbbda9] pb-3">
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#8d5945]">Book Recommendations</p>
+              <p className="mt-1 text-sm text-[#555f59]">Pinterest reach · two book-specific pins</p>
+            </div>
+            <div className="mt-3 grid grid-cols-2 gap-px bg-[#d7cbb7]">
+              <Metric value="541" label="Pin A · Views"/>
+              <Metric value="266" label="Pin A · Saves"/>
+              <Metric value="468" label="Pin B · Views"/>
+              <Metric value="257" label="Pin B · Saves"/>
+            </div>
+            <div className="mt-7 border-b border-[#cbbda9] pb-3">
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#8d5945]">Readers Discussion</p>
+              <p className="mt-1 text-sm text-[#555f59]">Goodreads Listopia placement and reader engagement</p>
+            </div>
+            <div className="mt-3 grid grid-cols-2 gap-px bg-[#d7cbb7] sm:grid-cols-3">
               <Metric value="#1" label="Australian Historical Fiction"/>
               <Metric value="#3" label="Historical Fiction: Australia"/>
-            </div>
-            <div className="mt-5 grid grid-cols-2 gap-px bg-[#d7cbb7] sm:grid-cols-4">
-              <Metric value="530" label="Pin A · Views"/>
-              <Metric value="265" label="Pin A · Saves"/>
-              <Metric value="27" label="Pin A · Clicks"/>
-              <Metric value="460" label="Pin B · Views"/>
-              <Metric value="256" label="Pin B · Saves"/>
-              <Metric value="36" label="Pin B · Clicks"/>
               <Metric value="#1" label="Outback Australian Mystery"/>
-              <Metric value="2" label="Pinterest creatives recorded"/>
+              <Metric value="~24" label="Discussion comments shown"/>
+              <Metric value="~5" label="Readers expressing interest"/>
             </div>
-            <p className="mt-4 text-xs leading-relaxed text-[#626660]">These are reported campaign snapshots. List positions can change. Views, saves, clicks, discussion, reader interest and book sales are different measures; none should be read as a guaranteed result.</p>
+            <p className="mt-4 text-xs leading-relaxed text-[#626660]">Figures are recorded campaign snapshots. Goodreads list positions can change, and reader discussion, Pinterest activity and book sales are separate measures.</p>
           </div>
         </div>
         <EvidenceImage src="https://static.wixstatic.com/media/eb7cff_d2d84344ddd7452697cc6bf34bb6a36e~mv2.png/v1/fill/w_980%2Ch_647%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_auto/eb7cff_d2d84344ddd7452697cc6bf34bb6a36e~mv2.png" alt="Outback Odyssey by Paul Rushworth-Brown book cover artwork"/>
@@ -74,7 +89,10 @@ function PortfolioPage() {
             <p className="mt-5 text-sm leading-relaxed text-[#536056]">We researched a relevant Goodreads leadership list and positioned the book within that subject context, giving it an opportunity to be encountered by readers already exploring leadership titles. The work focused on relevance between the book’s subject and the readers browsing the list.</p>
             <p className="mt-3 text-xs leading-relaxed text-[#626660]">The screenshot below documents the Goodreads placement. List positions and reader activity can change over time.</p>
           </div>
-          <EvidenceImage src="/dz-home/portfolio-goodreads-discovery.jpg" alt="Goodreads Listopia screenshot showing Lead by Legendary Example in a leadership books list" className="mt-0"/>
+          <div>
+            <BookMockup src="https://static.wixstatic.com/media/8414f8_0cf5da86126d43a8b198c3e87f9a8818~mv2.jpg/v1/fill/w_980%2Ch_1309%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/8414f8_0cf5da86126d43a8b198c3e87f9a8818~mv2.jpg" alt="Lead by Legendary Example by Jay Jacobson book cover" title="Lead by Legendary Example"/>
+            <EvidenceImage src="/dz-home/portfolio-goodreads-discovery.jpg" alt="Goodreads Listopia screenshot showing Lead by Legendary Example in a leadership books list" className="mt-0"/>
+          </div>
         </div>
       </div>
     </section>
@@ -94,9 +112,12 @@ function PortfolioPage() {
               <Metric value="131" label="Second capture · Ratings"/>
             </div>
           </div>
-          <div className="grid gap-5 sm:grid-cols-2">
-            <EvidenceImage src="/dz-home/goodreads-photography-design-before.png" alt="Original Goodreads Photography and Design Books shelf screenshot, first capture" className="mt-0"/>
-            <EvidenceImage src="/dz-home/goodreads-photography-design-after.png" alt="Original Goodreads Photography and Design Books shelf screenshot, second capture" className="mt-0"/>
+          <div>
+            <BookMockup src="https://media.fds.fi/product_image/2000/PHA9781838661908_atlas-of-brutalist-architecture.jpg" alt="Atlas of Brutalist Architecture book cover" title="Atlas of Brutalist Architecture"/>
+            <div className="grid gap-5 sm:grid-cols-2">
+              <EvidenceImage src="/dz-home/goodreads-photography-design-before.png" alt="Original Goodreads Photography and Design Books shelf screenshot, first capture" className="mt-0"/>
+              <EvidenceImage src="/dz-home/goodreads-photography-design-after.png" alt="Original Goodreads Photography and Design Books shelf screenshot, second capture" className="mt-0"/>
+            </div>
           </div>
         </div>
       </div>
@@ -121,9 +142,12 @@ function PortfolioPage() {
             </div>
             <p className="mt-4 text-xs leading-relaxed text-[#626660]">Figures are transcribed from the supplied Goodreads screenshots. They are not presented as guaranteed or independently attributable results.</p>
           </div>
-          <div className="grid gap-5">
-            <EvidenceImage src="/dz-home/goodreads-photobook-before.png" alt="Original Goodreads list screenshot for Through the Lens, first capture" className="mt-0"/>
-            <EvidenceImage src="/dz-home/goodreads-photobook-after.png" alt="Original Goodreads list screenshot for Through the Lens, second capture" className="mt-0"/>
+          <div>
+            <BookMockup src="https://i.etsystatic.com/14632810/r/il/3f147e/2880052712/il_fullxfull.2880052712_6ib3.jpg" alt="Through the Lens: National Geographic Greatest Photographs book cover" title="Through the Lens"/>
+            <div className="grid gap-5">
+              <EvidenceImage src="/dz-home/goodreads-photobook-before.png" alt="Original Goodreads list screenshot for Through the Lens, first capture" className="mt-0"/>
+              <EvidenceImage src="/dz-home/goodreads-photobook-after.png" alt="Original Goodreads list screenshot for Through the Lens, second capture" className="mt-0"/>
+            </div>
           </div>
         </div>
       </div>
