@@ -29,6 +29,7 @@ export type Database = {
           project_description: string
           service_of_interest: string
         }
+        ComputedFields: never
         Insert: {
           author_website?: string | null
           book_title?: string | null
