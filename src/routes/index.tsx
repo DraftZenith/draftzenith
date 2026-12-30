@@ -39,22 +39,20 @@ const faqs = [
 function HomePage() {
   return <SiteLayout>
     <div className="dz-home">
-      <section className="dz-hero">
-        <div className="container-luxe dz-hero-grid">
-          <div>
+      <section className="dz-hero dz-hero-story">
+        <div className="container-luxe dz-hero-grid dz-hero-story-grid">
+          <div className="dz-hero-story-copy">
+            <span className="dz-hero-kicker">BOOKS · READERS · GLOBAL REACH</span>
             <h1>Give Your Book a Stronger Presence. Reach More Readers.</h1>
-            <p>Draft Zenith helps authors present their books professionally, reach relevant readers and expand into new language markets.</p>
+            <p>Draft Zenith helps authors present their books professionally, connect with relevant readers and expand into new language markets.</p>
             <div className="dz-actions">
               <Link to="/services" className="dz-btn dz-primary dz-conversion-cta">Explore Our Services <ArrowRight size={16}/></Link>
               <Link to="/get-started" className="dz-btn dz-outline dz-conversion-secondary">Get Your Free Author Assessment</Link>
             </div>
             <div className="dz-note">Professional presentation <b/> Reader reach <b/> International support</div>
           </div>
-          <div className="dz-hero-photo">
-            <img src="/dz-home/hero-editorial.jpg" alt="A book and laptop arranged in an editorial workspace"/>
-            <div><small>Draft Zenith</small><strong>Helping good books find their readers.</strong></div>
-          </div>
         </div>
+        <span className="dz-hero-art-credit" aria-hidden="true">A stronger journey from author to reader</span>
       </section>
 
       <section className="dz-intro">
