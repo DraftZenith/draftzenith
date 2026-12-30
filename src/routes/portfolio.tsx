@@ -1,16 +1,15 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { createFileRoute } from "@tanstack/react-router";
+import { ArrowUpRight } from "lucide-react";
 import { SiteLayout, SectionEyebrow } from "@/components/site/Layout";
 import { AgencyPageIntro, AssessmentCta } from "@/components/site/AgencyPage";
 import { PORTFOLIO_PROJECTS } from "@/data/services";
-import { DraftZenithGraphicsContent } from "./portfolio.draft-zenith-graphics";
 
 export const Route = createFileRoute("/portfolio")({
   head: () => ({ meta: [
     { title: "Selected Work | Draft Zenith" },
-    { name: "description", content: "Explore Draft Zenith author-support projects, reader engagement case studies, and Draft Zenith Graphics book mockups, educational cards and product presentation." },
+    { name: "description", content: "Explore selected Draft Zenith book campaigns, reader engagement and author-support projects." },
     { property: "og:title", content: "Selected Work | Draft Zenith" },
-    { property: "og:description", content: "Selected author-support work and Draft Zenith Graphics visual design, book mockups, educational cards and product presentation." },
+    { property: "og:description", content: "Selected Draft Zenith book campaigns and author-support projects." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },
   ] }),
@@ -20,13 +19,6 @@ export const Route = createFileRoute("/portfolio")({
 function PortfolioPage() {
   return <SiteLayout>
     <AgencyPageIntro eyebrow="Selected work" title="Selected project work." description="These examples show campaign design, Pinterest activity and reader discussion from selected projects. Results vary by book, audience and timing." />
-    <div className="container-luxe -mt-5 pb-8">
-      <a href="#draft-zenith-graphics" className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#071b2b] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#159b94]">
-        Explore Draft Zenith Graphics <ArrowRight size={16}/>
-      </a>
-    </div>
-
-
     <section className="bg-[#f2ecdf]">
       <div className="container-luxe grid gap-6 py-14 md:grid-cols-12 md:gap-10 md:py-20">
         <div className="md:col-span-4"><SectionEyebrow>Pinterest campaign</SectionEyebrow><h2 className="mt-4 font-serif text-3xl md:text-4xl">Outback Odyssey</h2><p className="mt-3 text-sm text-[#65675f]">Paul Rushworth-Brown</p></div>
@@ -120,9 +112,6 @@ function PortfolioPage() {
         </ol>
       </div>
     </section>
-    <div id="draft-zenith-graphics">
-      <DraftZenithGraphicsContent />
-    </div>
     <AssessmentCta title="Have a project you would like us to look at?"/>
   </SiteLayout>;
 }
