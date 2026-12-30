@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowUpRight } from "lucide-react";
-import { SiteLayout, SectionEyebrow } from "@/components/site/Layout";
+import { SiteLayout } from "@/components/site/Layout";
 import { AgencyPageIntro, AssessmentCta } from "@/components/site/AgencyPage";
 
 export const Route = createFileRoute("/portfolio")({
@@ -19,7 +19,7 @@ function Metric({ value, label }: { value: string; label: string }) {
   return <div className="bg-[#fffaf1] p-4 md:p-5"><p className="font-serif text-3xl text-[#a45d47] tabular-nums md:text-4xl">{value}</p><p className="mt-2 text-xs leading-relaxed text-[#626660]">{label}</p></div>;
 }
 
-function EvidenceImage({ src, alt, className = "" }: { src: string; alt: string; className?: string }) {
+function ServiceRibbon({ children }: { children: string }) {\n  return <div className="relative inline-flex min-w-[230px] items-center bg-primary px-6 py-3 pr-12 text-sm font-semibold uppercase tracking-[0.12em] text-white [clip-path:polygon(0_0,calc(100%-22px)_0,100%_50%,calc(100%-22px)_100%,0_100%)]">{children}</div>;\n}\n\nfunction EvidenceImage({ src, alt, className = "" }: { src: string; alt: string; className?: string }) {
   return <figure className={`mt-7 overflow-hidden border border-[#ded4c4] bg-white p-3 md:p-5 ${className}`}><img src={src} alt={alt} loading="lazy" decoding="async" className="block h-auto max-h-[620px] w-full object-contain"/></figure>;
 }
 
@@ -39,7 +39,7 @@ function PortfolioPage() {
 
     <section id="outback-odyssey" className="bg-[#f2ecdf]">
       <div className="container-luxe py-14 md:py-20">
-        <SectionEyebrow>Case study 01 · Pinterest &amp; Goodreads</SectionEyebrow>
+        
         <div className="mt-4 grid gap-7 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
           <div>
             <h2 className="font-serif text-4xl leading-tight text-[#203a36] md:text-5xl">Outback Odyssey</h2>
@@ -81,7 +81,7 @@ function PortfolioPage() {
 
     <section className="bg-[#e4e9df]">
       <div className="container-luxe py-14 md:py-20">
-        <SectionEyebrow>Case study 02 · Goodreads book discovery</SectionEyebrow>
+        
         <div className="mt-4 grid gap-7 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
           <div>
             <h2 className="font-serif text-4xl leading-tight text-[#203a36] md:text-5xl">Lead by Legendary Example</h2>
@@ -99,7 +99,7 @@ function PortfolioPage() {
 
     <section className="bg-[#f2ecdf]">
       <div className="container-luxe py-14 md:py-20">
-        <SectionEyebrow>Case study 03 · Goodreads book presentation</SectionEyebrow>
+        
         <div className="mt-4 grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
           <div>
             <h2 className="font-serif text-3xl leading-tight text-[#203a36] md:text-4xl">Goodreads Photobook Transformation</h2>
@@ -125,7 +125,7 @@ function PortfolioPage() {
 
     <section className="bg-[#e4e9df]">
       <div className="container-luxe py-14 md:py-20">
-        <SectionEyebrow>Case study 04 · Goodreads book discovery</SectionEyebrow>
+        
         <div className="mt-4 grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
           <div>
             <h2 className="font-serif text-3xl leading-tight text-[#203a36] md:text-4xl">Through the Lens: National Geographic Greatest Photographs</h2>
@@ -155,7 +155,7 @@ function PortfolioPage() {
 
     <section className="bg-[#f2ecdf]">
       <div className="container-luxe py-14 md:py-20">
-        <SectionEyebrow>Case study 05 · Book presentation</SectionEyebrow>
+        
         <div className="mt-4 grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
           <div>
             <h2 className="font-serif text-4xl leading-tight text-[#203a36] md:text-5xl">Women Gone WILD</h2>
@@ -169,7 +169,7 @@ function PortfolioPage() {
 
     <section className="bg-[#e4e9df]">
       <div className="container-luxe py-14 md:py-20">
-        <SectionEyebrow>Case study 06 · Website design</SectionEyebrow>
+        
         <div className="mt-4 grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
           <div>
             <h2 className="font-serif text-4xl leading-tight text-[#203a36] md:text-5xl">Kanfmatic Agency</h2>
