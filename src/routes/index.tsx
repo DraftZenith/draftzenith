@@ -51,7 +51,7 @@ function HomePage() {
             <div className="dz-note">Professional presentation <b/> Reader reach <b/> International support</div>
           </div>
           <div className="dz-hero-photo">
-            <img src="/dz-home/hero-editorial.jpg" alt="A book and laptop arranged in an editorial workspace"/>
+            <BookFlow />
             <div><small>Draft Zenith</small><strong>Helping good books find their readers.</strong></div>
           </div>
         </div>
@@ -117,4 +117,44 @@ function HomePage() {
       <section className="dz-cta"><div className="container-luxe"><SectionEyebrow tone="light">Start here</SectionEyebrow><h2>Let's Give Your Book a Clearer Route to Readers.</h2><p>Tell us about your book and the result you want to achieve.</p><Link to="/get-started" className="dz-btn dz-gold dz-conversion-cta">Get Your Free Author Assessment <ArrowRight size={16}/></Link></div></section>
     </div>
   </SiteLayout>;
+}
+
+const bookLanes = [
+  ["cover-a-01.webp", "cover-b-05.webp", "cover-a-07.webp", "cover-b-12.webp", "cover-a-10.webp", "cover-b-02.webp"],
+  ["cover-a-08.webp", "cover-b-01.webp", "cover-a-03.webp", "cover-b-09.webp", "cover-a-12.webp", "cover-b-04.webp"],
+  ["cover-b-11.webp", "cover-a-05.webp", "cover-b-03.webp", "cover-a-09.webp", "cover-b-07.webp", "cover-a-02.webp"],
+  ["cover-a-06.webp", "cover-b-10.webp", "cover-a-11.webp", "cover-b-06.webp", "cover-a-04.webp", "cover-b-08.webp"],
+];
+
+function BookFlow() {
+  return (
+    <div className="dz-book-flow" aria-label="A moving collection of book covers across fiction, memoir, children's books, art, photography and personal development">
+      <div className="dz-book-flow__lanes" aria-hidden="true">
+        {bookLanes.map((lane, laneIndex) => (
+          <div className={`dz-book-flow__lane dz-book-flow__lane--${laneIndex + 1}`} key={laneIndex}>
+            <div className="dz-book-flow__track">
+              {[0, 1].map((loop) => (
+                <div className="dz-book-flow__set" key={loop}>
+                  {lane.map((cover, coverIndex) => (
+                    <span className="dz-book-flow__book" key={`${loop}-${cover}`}>
+                      <img
+                        className="dz-book-flow__cover"
+                        src={`/dz-home/books/${cover}`}
+                        alt=""
+                        width="420"
+                        height="560"
+                        loading={laneIndex === 0 && coverIndex < 2 && loop === 0 ? "eager" : "lazy"}
+                        decoding="async"
+                      />
+                    </span>
+                  ))}
+                </div>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+      <span className="sr-only">Original, varied book covers move upward in four continuous lanes.</span>
+    </div>
+  );
 }
